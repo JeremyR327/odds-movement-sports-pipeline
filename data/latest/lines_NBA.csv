@@ -29,3 +29,18 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2026-11-28T09:59-05:00,401910058,Sun 11-29 06:00 PM,New Orleans Pelicans,Portland Trail Blazers,NO,POR,,,,,,,,,,,,3,22,,no_spread
 2026-11-28T09:59-05:00,401910059,Sun 11-29 08:30 PM,LA Clippers,Golden State Warriors,LAC,GS,,,,,,,,,,,,12,9,,no_spread
 2026-11-28T09:59-05:00,401910060,Sun 11-29 09:00 PM,Minnesota Timberwolves,Sacramento Kings,MIN,SAC,,,,,,,,,,,,16,23,,no_spread
+2026-11-28T12:39-05:00,401910046,Sat 11-28 05:00 PM,Orlando Magic,Washington Wizards,ORL,WSH,DraftKings,-3.5,-3.5,-115.0,218.5,218.5,-163.0,-173.0,137.0,145.0,,19,27,-3.5,ok
+2026-11-28T12:39-05:00,401910047,Sat 11-28 06:00 PM,Brooklyn Nets,Charlotte Hornets,BKN,CHA,DraftKings,5.5,6.5,-115.0,213.5,212.5,186.0,216.0,-224.0,-263.0,,17,30,5.5,ok
+2026-11-28T12:39-05:00,401910048,Sat 11-28 08:00 PM,Indiana Pacers,Chicago Bulls,IND,CHI,DraftKings,2.5,2.5,-117.0,236.5,233.5,119.0,110.0,-141.0,-130.0,,11,4,2.5,ok
+2026-11-28T12:39-05:00,401910049,Sat 11-28 08:00 PM,Oklahoma City Thunder,Milwaukee Bucks,OKC,MIL,DraftKings,-11.5,-12.5,-106.0,228.5,228.5,-521.0,-561.0,395.0,420.0,,25,15,-11.5,ok
+2026-11-28T12:39-05:00,401910050,Sat 11-28 08:30 PM,Philadelphia 76ers,Houston Rockets,PHI,HOU,DraftKings,11.5,13.5,-116.0,220.5,219.5,373.0,411.0,-486.0,-545.0,,20,10,11.5,ok
+2026-11-28T12:39-05:00,401910054,Sun 11-29 03:30 PM,Miami Heat,Cleveland Cavaliers,MIA,CLE,,,,,,,,,,,,14,5,,no_spread
+2026-11-28T12:39-05:00,401910051,Sun 11-29 04:00 PM,Los Angeles Lakers,Memphis Grizzlies,LAL,MEM,,,,,,,,,,,,13,29,,no_spread
+2026-11-28T12:39-05:00,401910052,Sun 11-29 04:00 PM,Boston Celtics,San Antonio Spurs,BOS,SA,,,,,,,,,,,,2,24,,no_spread
+2026-11-28T12:39-05:00,401910053,Sun 11-29 05:00 PM,Phoenix Suns,Utah Jazz,PHX,UTAH,,,,,,,,,,,,21,26,,no_spread
+2026-11-28T12:39-05:00,401910055,Sun 11-29 06:00 PM,Orlando Magic,Detroit Pistons,ORL,DET,,,,,,,,,,,,19,8,,no_spread
+2026-11-28T12:39-05:00,401910056,Sun 11-29 06:00 PM,Atlanta Hawks,New York Knicks,ATL,NY,,,,,,,,,,,,1,18,,no_spread
+2026-11-28T12:39-05:00,401910057,Sun 11-29 06:00 PM,Denver Nuggets,Toronto Raptors,DEN,TOR,,,,,,,,,,,,7,28,,no_spread
+2026-11-28T12:39-05:00,401910058,Sun 11-29 06:00 PM,New Orleans Pelicans,Portland Trail Blazers,NO,POR,,,,,,,,,,,,3,22,,no_spread
+2026-11-28T12:39-05:00,401910059,Sun 11-29 08:30 PM,LA Clippers,Golden State Warriors,LAC,GS,,,,,,,,,,,,12,9,,no_spread
+2026-11-28T12:39-05:00,401910060,Sun 11-29 09:00 PM,Minnesota Timberwolves,Sacramento Kings,MIN,SAC,,,,,,,,,,,,16,23,,no_spread
