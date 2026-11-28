@@ -148,3 +148,30 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2026-11-28T12:39-05:00,401860928,Sat 11-28 09:30 PM,Texas State Bobcats,Utah State Aggies,TXST,USU,DraftKings,-7.5,-7.5,102.0,53.5,53.5,-285.0,-290.0,230.0,235.0,,326,328,-7.5,ok
 2026-11-28T12:39-05:00,401860927,Sat 11-28 10:00 PM,Oregon State Beavers,Fresno State Bulldogs,ORST,FRES,DraftKings,1.5,2.5,-108.0,56.5,59.5,-108.0,110.0,-112.0,-130.0,,204,278,1.5,ok
 2026-11-28T12:39-05:00,401864547,Sat 11-28 11:00 PM,Sacramento State Hornets,Hawai'i Rainbow Warriors,SAC,HAW,DraftKings,14.5,13.5,-108.0,44.5,39.5,455.0,425.0,-625.0,-575.0,,16,62,14.5,ok
+2026-11-28T15:29-05:00,401856760,Sat 11-28 03:30 PM,Georgia Tech Yellow Jackets,Georgia Bulldogs,GT,UGA,DraftKings,35.5,37.5,-108.0,55.5,55.5,4000.0,2200.0,-50000.0,-8000.0,,59,61,35.5,ok
+2026-11-28T15:29-05:00,401858312,Sat 11-28 03:30 PM,Duke Blue Devils,Wake Forest Demon Deacons,DUKE,WAKE,DraftKings,10.5,14.0,-108.0,52.5,54.5,280.0,470.0,-355.0,-650.0,,150,154,10.5,ok
+2026-11-28T15:29-05:00,401858543,Sat 11-28 03:30 PM,USC Trojans,UCLA Bruins,USC,UCLA,DraftKings,-11.5,-4.5,-110.0,55.5,45.5,-425.0,-198.0,330.0,164.0,,30,26,-11.5,ok
+2026-11-28T15:29-05:00,401856876,Sat 11-28 03:30 PM,Cincinnati Bearcats,BYU Cougars,CIN,BYU,DraftKings,12.5,17.5,-112.0,56.5,53.5,380.0,600.0,-500.0,-900.0,,2132,252,12.5,ok
+2026-11-28T15:29-05:00,401858316,Sat 11-28 03:30 PM,SMU Mustangs,Stanford Cardinal,SMU,STAN,DraftKings,-10.0,-7.0,-115.0,60.5,59.5,-340.0,-285.0,270.0,230.0,,2567,24,-10.0,ok
+2026-11-28T15:29-05:00,401858539,Sat 11-28 03:30 PM,Penn State Nittany Lions,Maryland Terrapins,PSU,MD,DraftKings,-7.5,-9.5,-112.0,49.5,47.5,-290.0,-340.0,235.0,270.0,,213,120,-7.5,ok
+2026-11-28T15:29-05:00,401862839,Sat 11-28 03:30 PM,Tulane Green Wave,South Florida Bulls,TULN,USF,DraftKings,8.5,7.0,-112.0,45.5,45.5,245.0,225.0,-305.0,-278.0,,2655,58,8.5,ok
+2026-11-28T15:29-05:00,401864550,Sat 11-28 03:30 PM,UTEP Miners,Northern Illinois Huskies,UTEP,NIU,DraftKings,4.5,5.5,-108.0,49.5,51.5,154.0,180.0,-185.0,-218.0,,2638,2459,4.5,ok
+2026-11-28T15:29-05:00,401866475,Sat 11-28 03:30 PM,Massachusetts Minutemen,Bowling Green Falcons,MASS,BGSU,DraftKings,1.5,4.0,-115.0,43.5,39.5,-102.0,150.0,-118.0,-180.0,,113,189,1.5,ok
+2026-11-28T15:29-05:00,401871062,Sat 11-28 03:30 PM,Jacksonville State Gamecocks,Delaware Blue Hens,JXST,DEL,DraftKings,1.5,3.0,-112.0,57.5,57.5,-105.0,124.0,-115.0,-148.0,,55,48,1.5,ok
+2026-11-28T15:29-05:00,401862843,Sat 11-28 04:00 PM,UAB Blazers,North Texas Mean Green,UAB,UNT,DraftKings,4.5,2.5,-108.0,48.5,44.5,150.0,114.0,-180.0,-135.0,,5,249,4.5,ok
+2026-11-28T15:29-05:00,401856763,Sat 11-28 04:15 PM,Oklahoma Sooners,Missouri Tigers,OU,MIZ,DraftKings,1.5,-1.5,102.0,42.5,41.5,-102.0,-112.0,-118.0,-108.0,,201,142,1.5,ok
+2026-11-28T15:29-05:00,401858542,Sat 11-28 04:15 PM,Michigan State Spartans,Rutgers Scarlet Knights,MSU,RUTG,DraftKings,-3.5,-2.5,-112.0,48.5,46.5,-142.0,-135.0,120.0,114.0,,127,164,-3.5,ok
+2026-11-28T15:29-05:00,401860926,Sat 11-28 06:00 PM,Boise State Broncos,Colorado State Rams,BOIS,CSU,DraftKings,-21.0,-21.0,-115.0,75.5,76.5,-1800.0,-1800.0,1000.0,1000.0,,68,36,-21.0,ok
+2026-11-28T15:29-05:00,401856877,Sat 11-28 06:15 PM,Kansas Jayhawks,Oklahoma State Cowboys,KU,OKST,DraftKings,6.5,5.5,-110.0,67.5,65.5,185.0,185.0,-225.0,-225.0,,2305,197,6.5,ok
+2026-11-28T15:29-05:00,401860929,Sat 11-28 06:30 PM,San Diego State Aztecs,Washington State Cougars,SDSU,WSU,DraftKings,-3.0,3.5,-115.0,46.5,46.5,-148.0,136.0,124.0,-162.0,,21,265,-3.0,ok
+2026-11-28T15:29-05:00,401856765,Sat 11-28 07:00 PM,Tennessee Volunteers,Vanderbilt Commodores,TENN,VAN,DraftKings,-3.0,-13.5,-110.0,57.5,42.5,-155.0,-550.0,130.0,410.0,,2633,238,-3.0,ok
+2026-11-28T15:29-05:00,401858538,Sat 11-28 07:00 PM,Purdue Boilermakers,Indiana Hoosiers,PUR,IU,DraftKings,22.5,23.5,-108.0,52.5,52.5,750.0,1200.0,-1200.0,-2400.0,,2509,84,22.5,ok
+2026-11-28T15:29-05:00,401856757,Sat 11-28 07:30 PM,Auburn Tigers,Alabama Crimson Tide,AUB,ALA,DraftKings,10.0,14.0,-108.0,52.5,51.5,320.0,490.0,-410.0,-675.0,,2,333,10.0,ok
+2026-11-28T15:29-05:00,401858541,Sat 11-28 07:30 PM,Washington Huskies,Oregon Ducks,WASH,ORE,DraftKings,15.5,13.5,-102.0,54.5,51.5,455.0,440.0,-625.0,-600.0,,264,2483,15.5,ok
+2026-11-28T15:29-05:00,401858315,Sat 11-28 07:30 PM,Pittsburgh Panthers,California Golden Bears,PITT,CAL,DraftKings,7.5,-9.5,-115.0,47.5,47.5,235.0,-355.0,-290.0,280.0,,221,25,7.5,ok
+2026-11-28T15:29-05:00,401856873,Sat 11-28 09:00 PM,Arizona State Sun Devils,Arizona Wildcats,ASU,ARIZ,DraftKings,4.5,9.5,-112.0,52.5,53.5,180.0,260.0,-218.0,-325.0,,9,12,4.5,ok
+2026-11-28T15:29-05:00,401864548,Sat 11-28 09:00 PM,Nevada Wolf Pack,UNLV Rebels,NEV,UNLV,DraftKings,4.5,4.5,-110.0,45.5,44.5,154.0,170.0,-185.0,-205.0,,2440,2439,4.5,ok
+2026-11-28T15:29-05:00,401856874,Sat 11-28 09:30 PM,Baylor Bears,Houston Cougars,BAY,HOU,DraftKings,4.5,3.5,-120.0,54.5,56.5,154.0,136.0,-185.0,-162.0,,239,248,4.5,ok
+2026-11-28T15:29-05:00,401860928,Sat 11-28 09:30 PM,Texas State Bobcats,Utah State Aggies,TXST,USU,DraftKings,-7.5,-7.5,102.0,53.5,53.5,-285.0,-290.0,230.0,235.0,,326,328,-7.5,ok
+2026-11-28T15:29-05:00,401860927,Sat 11-28 10:00 PM,Oregon State Beavers,Fresno State Bulldogs,ORST,FRES,DraftKings,1.5,1.5,-112.0,56.5,59.5,-108.0,100.0,-112.0,-120.0,,204,278,1.5,ok
+2026-11-28T15:29-05:00,401864547,Sat 11-28 11:00 PM,Sacramento State Hornets,Hawai'i Rainbow Warriors,SAC,HAW,DraftKings,14.5,13.5,-108.0,44.5,39.5,455.0,425.0,-625.0,-575.0,,16,62,14.5,ok
