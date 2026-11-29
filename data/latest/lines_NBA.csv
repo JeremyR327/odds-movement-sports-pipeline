@@ -86,3 +86,13 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2026-11-28T19:44-05:00,401910058,Sun 11-29 06:00 PM,New Orleans Pelicans,Portland Trail Blazers,NO,POR,,,,,,,,,,,,3,22,,no_spread
 2026-11-28T19:44-05:00,401910059,Sun 11-29 08:30 PM,LA Clippers,Golden State Warriors,LAC,GS,,,,,,,,,,,,12,9,,no_spread
 2026-11-28T19:44-05:00,401910060,Sun 11-29 09:00 PM,Minnesota Timberwolves,Sacramento Kings,MIN,SAC,,,,,,,,,,,,16,23,,no_spread
+2026-11-28T22:41-05:00,401910054,Sun 11-29 03:30 PM,Miami Heat,Cleveland Cavaliers,MIA,CLE,DraftKings,1.5,1.5,-110.0,238.5,238.5,101.0,101.0,-119.0,-119.0,,14,5,1.5,ok
+2026-11-28T22:41-05:00,401910051,Sun 11-29 04:00 PM,Los Angeles Lakers,Memphis Grizzlies,LAL,MEM,DraftKings,-3.5,-3.5,-114.0,229.5,230.5,-171.0,-174.0,144.0,146.0,,13,29,-3.5,ok
+2026-11-28T22:41-05:00,401910052,Sun 11-29 04:00 PM,Boston Celtics,San Antonio Spurs,BOS,SA,DraftKings,5.5,4.5,-105.0,211.5,213.5,167.0,166.0,-200.0,-199.0,,2,24,5.5,ok
+2026-11-28T22:41-05:00,401910053,Sun 11-29 05:00 PM,Phoenix Suns,Utah Jazz,PHX,UTAH,DraftKings,-5.5,-4.5,-114.0,224.5,223.5,-218.0,-205.0,181.0,171.0,,21,26,-5.5,ok
+2026-11-28T22:41-05:00,401910055,Sun 11-29 06:00 PM,Orlando Magic,Detroit Pistons,ORL,DET,DraftKings,5.5,5.5,-110.0,208.5,208.5,163.0,163.0,-195.0,-195.0,,19,8,5.5,ok
+2026-11-28T22:41-05:00,401910056,Sun 11-29 06:00 PM,Atlanta Hawks,New York Knicks,ATL,NY,DraftKings,7.5,6.5,-112.0,218.5,216.5,203.0,203.0,-246.0,-246.0,,1,18,7.5,ok
+2026-11-28T22:41-05:00,401910057,Sun 11-29 06:00 PM,Denver Nuggets,Toronto Raptors,DEN,TOR,DraftKings,-3.5,-3.5,-110.0,221.5,223.5,-169.0,-169.0,142.0,142.0,,7,28,-3.5,ok
+2026-11-28T22:41-05:00,401910058,Sun 11-29 06:00 PM,New Orleans Pelicans,Portland Trail Blazers,NO,POR,DraftKings,9.5,9.5,-110.0,230.5,228.5,300.0,331.0,-378.0,-423.0,,3,22,9.5,ok
+2026-11-28T22:41-05:00,401910059,Sun 11-29 08:30 PM,LA Clippers,Golden State Warriors,LAC,GS,DraftKings,2.5,2.5,-102.0,216.5,215.5,121.0,130.0,-144.0,-155.0,,12,9,2.5,ok
+2026-11-28T22:41-05:00,401910060,Sun 11-29 09:00 PM,Minnesota Timberwolves,Sacramento Kings,MIN,SAC,DraftKings,-7.5,-7.5,-110.0,220.5,220.5,-356.0,-356.0,284.0,284.0,,16,23,-7.5,ok

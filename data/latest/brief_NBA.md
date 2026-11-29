@@ -1,19 +1,16 @@
-# NBA lines — DraftKings via ESPN, pull 19:44 ET (first pull today 09:09 ET)
+# NBA lines — DraftKings via ESPN, pull 22:41 ET (first pull today 09:09 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Indiana Pacers @ Chicago Bulls | Sat 11-28 08:00 PM | +2.5 → +3.5 → -2.5 | 236.5 → 234.5 → 230.5 | +119 → -135 | -141 → +114 | STEAM away 5; FLIP; TOTAL down 6; TODAY spr -6; TODAY tot -4 |
-| Oklahoma City Thunder @ Milwaukee Bucks | Sat 11-28 08:00 PM | -11.5 → -11.5 → -13.5 | 228.5 → 228.5 → 222.5 | -521 → -640 | +395 → +467 | STEAM away 2; TOTAL down 6; TODAY spr -2; TODAY tot -6 |
-| Philadelphia 76ers @ Houston Rockets | Sat 11-28 08:30 PM | +11.5 → +12.5 → +13.5 | 220.5 → 219.5 → 220.5 | +373 → +453 | -486 → -620 | STEAM home 2; TODAY spr +1; TODAY tot +1 |
-| Miami Heat @ Cleveland Cavaliers | Sun 11-29 03:30 PM | +1.5 → - → +1.5 | 238.5 → - → 239.5 | +101 → +105 | -119 → -124 | - |
-| Los Angeles Lakers @ Memphis Grizzlies | Sun 11-29 04:00 PM | -3.5 → - → -3.5 | 229.5 → - → 229.5 | -171 → -171 | +144 → +144 | - |
-| Boston Celtics @ San Antonio Spurs | Sun 11-29 04:00 PM | +5.5 → - → +5.5 | 211.5 → - → 211.5 | +167 → +166 | -200 → -199 | - |
-| Phoenix Suns @ Utah Jazz | Sun 11-29 05:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Orlando Magic @ Detroit Pistons | Sun 11-29 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Atlanta Hawks @ New York Knicks | Sun 11-29 06:00 PM | +7.5 → - → +7.5 | 218.5 → - → 218.5 | +203 → +203 | -246 → -246 | - |
+| Miami Heat @ Cleveland Cavaliers | Sun 11-29 03:30 PM | +1.5 → - → +1.5 | 238.5 → - → 238.5 | +101 → +101 | -119 → -119 | - |
+| Los Angeles Lakers @ Memphis Grizzlies | Sun 11-29 04:00 PM | -3.5 → - → -3.5 | 229.5 → - → 230.5 | -171 → -174 | +144 → +146 | - |
+| Boston Celtics @ San Antonio Spurs | Sun 11-29 04:00 PM | +5.5 → - → +4.5 | 211.5 → - → 213.5 | +167 → +166 | -200 → -199 | TOTAL up 2 |
+| Phoenix Suns @ Utah Jazz | Sun 11-29 05:00 PM | -5.5 → - → -4.5 | 224.5 → - → 223.5 | -218 → -205 | +181 → +171 | - |
+| Orlando Magic @ Detroit Pistons | Sun 11-29 06:00 PM | +5.5 → - → +5.5 | 208.5 → - → 208.5 | +163 → +163 | -195 → -195 | - |
+| Atlanta Hawks @ New York Knicks | Sun 11-29 06:00 PM | +7.5 → - → +6.5 | 218.5 → - → 216.5 | +203 → +203 | -246 → -246 | TOTAL down 2 |
 | Denver Nuggets @ Toronto Raptors | Sun 11-29 06:00 PM | -3.5 → - → -3.5 | 221.5 → - → 223.5 | -169 → -169 | +142 → +142 | TOTAL up 2 |
-| New Orleans Pelicans @ Portland Trail Blazers | Sun 11-29 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| LA Clippers @ Golden State Warriors | Sun 11-29 08:30 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Minnesota Timberwolves @ Sacramento Kings | Sun 11-29 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| New Orleans Pelicans @ Portland Trail Blazers | Sun 11-29 06:00 PM | +9.5 → - → +9.5 | 230.5 → - → 228.5 | +300 → +331 | -378 → -423 | TOTAL down 2 |
+| LA Clippers @ Golden State Warriors | Sun 11-29 08:30 PM | +2.5 → - → +2.5 | 216.5 → - → 215.5 | +121 → +130 | -144 → -155 | - |
+| Minnesota Timberwolves @ Sacramento Kings | Sun 11-29 09:00 PM | -7.5 → - → -7.5 | 220.5 → - → 220.5 | -356 → -356 | +284 → +284 | - |
