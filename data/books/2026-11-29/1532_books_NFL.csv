@@ -1,0 +1,39 @@
+pulled_et,event_id,commence_et,away,home,book,last_update,spread_away,spread_away_price,spread_home_price,total,over_price,under_price
+2026-11-29T15:32-05:00,c64ceba13ede564e8658693e3171e7f9,2026-11-29T16:05-05:00,New England Patriots,Los Angeles Chargers,draftkings,2026-11-29T20:31:26Z,-3.0,-117,-102,36.5,-104,-115
+2026-11-29T15:32-05:00,c64ceba13ede564e8658693e3171e7f9,2026-11-29T16:05-05:00,New England Patriots,Los Angeles Chargers,fanduel,2026-11-29T20:32:03Z,-3.0,-116,-104,36.5,-106,-114
+2026-11-29T15:32-05:00,c64ceba13ede564e8658693e3171e7f9,2026-11-29T16:05-05:00,New England Patriots,Los Angeles Chargers,lowvig,2026-11-29T20:32:02Z,-3.0,-115,104,36.5,-108,-106
+2026-11-29T15:32-05:00,c64ceba13ede564e8658693e3171e7f9,2026-11-29T16:05-05:00,New England Patriots,Los Angeles Chargers,betonlineag,2026-11-29T20:31:59Z,-3.0,-120,100,36.5,-111,-109
+2026-11-29T15:32-05:00,c64ceba13ede564e8658693e3171e7f9,2026-11-29T16:05-05:00,New England Patriots,Los Angeles Chargers,novig,2026-11-29T20:32:05Z,-3.5,113,-115,36.5,-102,100
+2026-11-29T15:32-05:00,c64ceba13ede564e8658693e3171e7f9,2026-11-29T16:05-05:00,New England Patriots,Los Angeles Chargers,pinnacle,2026-11-29T20:31:25Z,-3.5,113,-125,36.5,-105,-107
+2026-11-29T15:32-05:00,69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T16:25-05:00,Washington Commanders,Arizona Cardinals,draftkings,2026-11-29T20:31:26Z,-6.0,-114,-106,42.5,-105,-114
+2026-11-29T15:32-05:00,69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T16:25-05:00,Washington Commanders,Arizona Cardinals,kalshi,2026-11-29T20:32:00Z,-6.5,104,-108,42.5,104,-108
+2026-11-29T15:32-05:00,69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T16:25-05:00,Washington Commanders,Arizona Cardinals,fanduel,2026-11-29T20:32:03Z,-6.5,-110,-110,41.5,-115,-105
+2026-11-29T15:32-05:00,69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T16:25-05:00,Washington Commanders,Arizona Cardinals,lowvig,2026-11-29T20:32:02Z,-6.5,-102,-108,42.0,-110,-104
+2026-11-29T15:32-05:00,69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T16:25-05:00,Washington Commanders,Arizona Cardinals,betonlineag,2026-11-29T20:31:59Z,-6.5,-107,-113,42.0,-113,-107
+2026-11-29T15:32-05:00,69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T16:25-05:00,Washington Commanders,Arizona Cardinals,novig,2026-11-29T20:32:05Z,-6.5,104,-106,41.5,-102,100
+2026-11-29T15:32-05:00,69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T16:25-05:00,Washington Commanders,Arizona Cardinals,pinnacle,2026-11-29T20:31:25Z,-6.5,102,-113,41.5,-114,101
+2026-11-29T15:32-05:00,d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T16:25-05:00,Seattle Seahawks,San Francisco 49ers,draftkings,2026-11-29T20:31:26Z,-1.5,-108,-111,40.5,-108,-111
+2026-11-29T15:32-05:00,d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T16:25-05:00,Seattle Seahawks,San Francisco 49ers,kalshi,2026-11-29T20:32:00Z,-1.5,104,-108,40.5,100,-104
+2026-11-29T15:32-05:00,d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T16:25-05:00,Seattle Seahawks,San Francisco 49ers,fanduel,2026-11-29T20:32:03Z,-1.5,-108,-112,40.5,-110,-110
+2026-11-29T15:32-05:00,d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T16:25-05:00,Seattle Seahawks,San Francisco 49ers,lowvig,2026-11-29T20:32:02Z,-1.0,-107,-103,40.5,-102,-113
+2026-11-29T15:32-05:00,d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T16:25-05:00,Seattle Seahawks,San Francisco 49ers,betonlineag,2026-11-29T20:31:59Z,-1.0,-115,-105,40.5,-105,-115
+2026-11-29T15:32-05:00,d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T16:25-05:00,Seattle Seahawks,San Francisco 49ers,novig,2026-11-29T20:32:05Z,-1.5,106,-108,40.5,102,-106
+2026-11-29T15:32-05:00,d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T16:25-05:00,Seattle Seahawks,San Francisco 49ers,pinnacle,2026-11-29T20:31:25Z,-1.0,-108,-102,41.0,102,-115
+2026-11-29T15:32-05:00,eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-29T20:20-05:00,Las Vegas Raiders,Cleveland Browns,draftkings,2026-11-29T20:31:26Z,6.0,-110,-109,37.5,-113,-106
+2026-11-29T15:32-05:00,eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-29T20:20-05:00,Las Vegas Raiders,Cleveland Browns,kalshi,2026-11-29T20:32:00Z,6.5,-113,108,37.5,-104,100
+2026-11-29T15:32-05:00,eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-29T20:20-05:00,Las Vegas Raiders,Cleveland Browns,fanduel,2026-11-29T20:32:03Z,6.5,-120,100,38.5,100,-120
+2026-11-29T15:32-05:00,eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-29T20:20-05:00,Las Vegas Raiders,Cleveland Browns,betonlineag,2026-11-29T20:31:59Z,6.0,-110,-110,38.0,-105,-115
+2026-11-29T15:32-05:00,eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-29T20:20-05:00,Las Vegas Raiders,Cleveland Browns,lowvig,2026-11-29T20:32:02Z,6.0,-107,-103,38.0,-102,-113
+2026-11-29T15:32-05:00,eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-29T20:20-05:00,Las Vegas Raiders,Cleveland Browns,novig,2026-11-29T20:32:05Z,5.5,108,-111,37.5,-102,100
+2026-11-29T15:32-05:00,eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-29T20:20-05:00,Las Vegas Raiders,Cleveland Browns,pinnacle,2026-11-29T20:31:25Z,6.0,-107,-103,38.0,-104,-108
+2026-11-29T15:32-05:00,2cdaecba7c0bff9b58a48a82e6ee17a7,2026-11-30T20:15-05:00,Carolina Panthers,Tampa Bay Buccaneers,draftkings,2026-11-29T20:31:26Z,3.0,-107,-112,43.5,-110,-109
+2026-11-29T15:32-05:00,2cdaecba7c0bff9b58a48a82e6ee17a7,2026-11-30T20:15-05:00,Carolina Panthers,Tampa Bay Buccaneers,kalshi,2026-11-29T20:32:00Z,3.5,-122,117,43.5,-108,100
+2026-11-29T15:32-05:00,2cdaecba7c0bff9b58a48a82e6ee17a7,2026-11-30T20:15-05:00,Carolina Panthers,Tampa Bay Buccaneers,fanduel,2026-11-29T20:32:03Z,3.0,-110,-110,43.5,-115,-105
+2026-11-29T15:32-05:00,2cdaecba7c0bff9b58a48a82e6ee17a7,2026-11-30T20:15-05:00,Carolina Panthers,Tampa Bay Buccaneers,lowvig,2026-11-29T20:32:02Z,3.0,-102,-108,43.5,-107,-107
+2026-11-29T15:32-05:00,2cdaecba7c0bff9b58a48a82e6ee17a7,2026-11-30T20:15-05:00,Carolina Panthers,Tampa Bay Buccaneers,betonlineag,2026-11-29T20:31:59Z,3.0,-107,-113,43.5,-110,-110
+2026-11-29T15:32-05:00,2cdaecba7c0bff9b58a48a82e6ee17a7,2026-11-30T20:15-05:00,Carolina Panthers,Tampa Bay Buccaneers,novig,2026-11-29T20:32:05Z,3.5,-122,117,43.5,-108,104
+2026-11-29T15:32-05:00,2cdaecba7c0bff9b58a48a82e6ee17a7,2026-11-30T20:15-05:00,Carolina Panthers,Tampa Bay Buccaneers,pinnacle,2026-11-29T20:31:25Z,3.0,-104,-108,43.5,-114,-101
+2026-11-29T15:32-05:00,06e52a676b516186989e3b181a37c8a7,2026-12-03T20:15-05:00,Kansas City Chiefs,Los Angeles Rams,draftkings,2026-11-29T20:31:26Z,-1.5,-107,-112,43.5,-106,-113
+2026-11-29T15:32-05:00,06e52a676b516186989e3b181a37c8a7,2026-12-03T20:15-05:00,Kansas City Chiefs,Los Angeles Rams,kalshi,2026-11-29T20:32:00Z,-1.5,-104,-104,43.5,-104,-104
+2026-11-29T15:32-05:00,06e52a676b516186989e3b181a37c8a7,2026-12-03T20:15-05:00,Kansas City Chiefs,Los Angeles Rams,novig,2026-11-29T20:32:05Z,-1.5,-106,-102,43.5,-106,-102
+2026-11-29T15:32-05:00,06e52a676b516186989e3b181a37c8a7,2026-12-03T20:15-05:00,Kansas City Chiefs,Los Angeles Rams,pinnacle,2026-11-29T20:31:25Z,-1.5,-107,-105,43.5,-108,-106
