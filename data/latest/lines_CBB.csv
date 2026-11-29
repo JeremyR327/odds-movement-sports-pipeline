@@ -228,3 +228,22 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2026-11-29T15:29-05:00,401921010,Mon 11-30 08:00 PM,Peru State PERU STATE,Kansas City Roos,PSC,KC,,,,,,,,,,,,596,140,,no_spread
 2026-11-29T15:29-05:00,401919737,Mon 11-30 08:00 PM,Chicago State Cougars,Evansville Purple Aces,CHST,EVAN,,,,,,,,,,,,2130,339,,no_spread
 2026-11-29T15:29-05:00,401921735,Mon 11-30 09:00 PM,Montana Grizzlies,Arizona State Sun Devils,MONT,ASU,DraftKings,23.5,22.5,-110.0,140.5,142.5,2200.0,,-8000.0,,,149,9,23.5,ok
+2026-11-29T17:39-05:00,401929182,Sun 11-29 06:00 PM,South Dakota State Jackrabbits,Fresno State Bulldogs,SDST,FRES,Draft Kings,2.5,1.5,-108.0,151.5,150.5,110.0,105.0,-130.0,-125.0,neutral,2571,278,2.5,ok
+2026-11-29T17:39-05:00,401925830,Sun 11-29 06:30 PM,North Texas Mean Green,Drake Bulldogs,UNT,DRKE,Draft Kings,-1.5,-1.5,-104.0,140.5,141.5,-115.0,-118.0,-105.0,-102.0,neutral,249,2181,-1.5,ok
+2026-11-29T17:39-05:00,401925898,Sun 11-29 07:30 PM,Norfolk State Spartans,Washington Huskies,NORF,WASH,Draft Kings,22.5,21.5,-112.0,146.5,143.5,1800.0,1800.0,-5000.0,-5000.0,,2450,264,22.5,ok
+2026-11-29T17:39-05:00,401911348,Sun 11-29 08:00 PM,Incarnate Word Cardinals,Grand Canyon Lopes,UIW,GCU,Draft Kings,33.5,30.5,-112.0,155.5,152.5,,,,,,2916,2253,33.5,no_ml
+2026-11-29T17:39-05:00,401925100,Mon 11-30 12:00 PM,Southwestern Adventist Knights,Texas A&M-Corpus Christi Islanders,SWA,AMCC,,,,,,,,,,,,2903,357,,no_spread
+2026-11-29T17:39-05:00,401920687,Mon 11-30 06:30 PM,Rider Broncs,UConn Huskies,RID,CONN,Draft Kings,43.5,43.5,-110.0,138.5,137.5,,,,,,2520,41,43.5,no_ml
+2026-11-29T17:39-05:00,401926789,Mon 11-30 07:00 PM,Florida A&M Rattlers,Kennesaw State Owls,FAMU,KENN,Draft Kings,24.5,24.5,-111.0,154.5,151.5,,,,,,50,338,24.5,no_ml
+2026-11-29T17:39-05:00,401925633,Mon 11-30 07:00 PM,Central Penn Knights,Coppin State Eagles,CPC,COPP,,,,,,,,,,,,3164,2154,,no_spread
+2026-11-29T17:39-05:00,401921267,Mon 11-30 07:00 PM,Hartwick Hawks,Loyola Maryland Greyhounds,HRTW,L-MD,,,,,,,,,,,,173,2352,,no_spread
+2026-11-29T17:39-05:00,401911280,Mon 11-30 07:00 PM,Binghamton Bearcats,Fairleigh Dickinson Knights,BING,FDU,Draft Kings,1.5,2.5,-110.0,136.5,137.5,114.0,,-135.0,,,2066,161,1.5,ok
+2026-11-29T17:39-05:00,401929596,Mon 11-30 07:30 PM,Champion Christian Tigers,McNeese Cowboys,CHCC,MCN,,,,,,,,,,,,3134,2377,,no_spread
+2026-11-29T17:39-05:00,401919034,Mon 11-30 07:30 PM,Southeast Missouri State Redhawks,Wichita State Shockers,SEMO,WICH,Draft Kings,19.5,19.5,-104.0,149.5,149.5,,,,,,2546,2724,19.5,no_ml
+2026-11-29T17:39-05:00,401928625,Mon 11-30 08:00 PM,Lindenwood Lions,Missouri State Bears,LIN,MOST,Draft Kings,9.5,7.5,-112.0,141.5,140.5,320.0,280.0,-410.0,-355.0,,2815,2623,9.5,ok
+2026-11-29T17:39-05:00,401927383,Mon 11-30 08:00 PM,Washington State Cougars,Murray State Racers,WSU,MUR,Draft Kings,9.5,10.5,-106.0,156.5,155.5,,,,,,265,93,9.5,no_ml
+2026-11-29T17:39-05:00,401925881,Mon 11-30 08:00 PM,Montana State Bobcats,South Dakota Coyotes,MTST,SDAK,Draft Kings,-4.5,-4.5,-114.0,146.5,145.5,-198.0,-218.0,164.0,180.0,,147,233,-4.5,ok
+2026-11-29T17:39-05:00,401924954,Mon 11-30 08:00 PM,Western Illinois Leathernecks,Houston Christian Huskies,WIU,HCU,Draft Kings,14.5,14.5,-109.0,135.5,134.5,,,,,,2710,2277,14.5,no_ml
+2026-11-29T17:39-05:00,401921010,Mon 11-30 08:00 PM,Peru State PERU STATE,Kansas City Roos,PSC,KC,,,,,,,,,,,,596,140,,no_spread
+2026-11-29T17:39-05:00,401919737,Mon 11-30 08:00 PM,Chicago State Cougars,Evansville Purple Aces,CHST,EVAN,Draft Kings,7.5,8.5,-111.0,132.5,132.5,,,,,,2130,339,7.5,no_ml
+2026-11-29T17:39-05:00,401921735,Mon 11-30 09:00 PM,Montana Grizzlies,Arizona State Sun Devils,MONT,ASU,Draft Kings,23.5,22.5,-106.0,140.5,142.5,2200.0,,-8000.0,,,149,9,23.5,ok
