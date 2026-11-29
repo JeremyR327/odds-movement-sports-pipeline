@@ -1,59 +1,59 @@
-# CBB lines — DraftKings via ESPN, pull 09:09 ET (first pull today 09:09 ET)
+# CBB lines — DraftKings via ESPN, pull 09:59 ET (first pull today 09:09 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
 | Niagara Purple Eagles @ Maine Black Bears (neutral) | Sun 11-29 12:00 PM | +2.5 → +3.5 → +3.5 | 135.5 → 136.5 → 136.5 | +120 → +140 | -142 → -166 | - |
-| Merrimack Warriors @ Colgate Raiders (neutral) | Sun 11-29 12:00 PM | +3.5 → +1.5 → +1.5 | 129.5 → 128.5 → 128.5 | +120 → -102 | -142 → -118 | STEAM away 2 |
-| Memphis Tigers @ Dayton Flyers (neutral) | Sun 11-29 01:00 PM | -6.5 → -5.5 → -5.5 | 154.5 → 153.5 → 153.5 | -310 → -270 | +250 → +220 | - |
+| Merrimack Warriors @ Colgate Raiders (neutral) | Sun 11-29 12:00 PM | +3.5 → +1.5 → -1.5 | 129.5 → 128.5 → 128.5 | +120 → -108 | -142 → -112 | STEAM away 5; FLIP; TODAY spr -3 |
+| Memphis Tigers @ Dayton Flyers (neutral) | Sun 11-29 01:00 PM | -6.5 → -5.5 → -5.5 | 154.5 → 153.5 → 152.5 | -310 → -258 | +250 → +210 | TOTAL down 2; TODAY tot -1 |
 | Mitchell Mariners @ New Haven Chargers | Sun 11-29 01:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Loyola Chicago Ramblers @ Massachusetts Minutemen | Sun 11-29 01:00 PM | -1.5 → -1.5 → -1.5 | 145.5 → 144.5 → 144.5 | -115 → -122 | -105 → +102 | - |
-| Radford Highlanders @ UMass Lowell River Hawks (neutral) | Sun 11-29 01:00 PM | +2.5 → +1.5 → +1.5 | 139.5 → 140.5 → 140.5 | - → - | - → - | - |
-| Dartmouth Big Green @ App State Mountaineers | Sun 11-29 01:00 PM | +11.5 → +8.5 → +8.5 | 138.5 → 138.5 → 138.5 | +390 → +390 | -520 → -520 | STEAM away 3 |
+| Radford Highlanders @ UMass Lowell River Hawks (neutral) | Sun 11-29 01:00 PM | +2.5 → +1.5 → +1.5 | 139.5 → 140.5 → 138.5 | - → - | - → - | TODAY tot -2 |
+| Dartmouth Big Green @ App State Mountaineers | Sun 11-29 01:00 PM | +11.5 → +8.5 → +9.5 | 138.5 → 138.5 → 138.5 | +390 → +390 | -520 → -520 | STEAM away 2; TODAY spr +1 |
 | Canisius Golden Griffins @ UIC Flames | Sun 11-29 01:30 PM | +22.5 → +22.5 → +22.5 | 136.5 → 137.5 → 137.5 | +1800 → +2000 | -5000 → -6500 | - |
 | Georgia Southern-East Georgia Golden Eagles @ Mercer Bears | Sun 11-29 02:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | North Dakota Fighting Hawks @ Green Bay Phoenix | Sun 11-29 02:00 PM | +9.5 → +9.5 → +9.5 | 147.5 → 148.5 → 148.5 | +350 → +360 | -455 → -470 | - |
-| Howard Bison @ Charleston Cougars | Sun 11-29 02:00 PM | +8.5 → +8.5 → +8.5 | 155.5 → 156.5 → 156.5 | +260 → +295 | -325 → -375 | - |
+| Howard Bison @ Charleston Cougars | Sun 11-29 02:00 PM | +8.5 → +8.5 → +8.5 | 155.5 → 156.5 → 156.5 | +260 → +310 | -325 → -395 | - |
 | IU Indianapolis Jaguars @ Tulsa Golden Hurricane | Sun 11-29 02:00 PM | +14.5 → +14.5 → +14.5 | 156.5 → 157.5 → 157.5 | +800 → +800 | -1350 → -1350 | - |
-| Utah State Aggies @ New Mexico Lobos | Sun 11-29 02:00 PM | -4.5 → -1.5 → -1.5 | 162.5 → 163.5 → 163.5 | -175 → -125 | +145 → +105 | STEAM home 3 |
+| Utah State Aggies @ New Mexico Lobos | Sun 11-29 02:00 PM | -4.5 → -1.5 → -1.5 | 162.5 → 163.5 → 162.5 | -175 → -118 | +145 → -102 | STEAM home 3; TODAY tot -1 |
 | Central Connecticut Blue Devils @ Fairfield Stags | Sun 11-29 02:00 PM | +9.5 → +8.5 → +8.5 | 129.5 → 133.5 → 133.5 | +310 → +310 | -395 → -395 | TOTAL up 4 |
-| Quinnipiac Bobcats @ Yale Bulldogs | Sun 11-29 02:00 PM | +9.5 → +9.5 → +9.5 | 141.5 → 140.5 → 140.5 | +400 → +400 | -535 → -535 | - |
+| Quinnipiac Bobcats @ Yale Bulldogs | Sun 11-29 02:00 PM | +9.5 → +9.5 → +9.5 | 141.5 → 140.5 → 139.5 | +400 → +400 | -535 → -535 | TOTAL down 2; TODAY tot -1 |
 | Davidson Wildcats @ Florida Atlantic Owls | Sun 11-29 02:00 PM | -2.5 → -1.5 → -1.5 | 145.5 → 144.5 → 144.5 | -162 → -120 | +136 → +100 | - |
-| New Hampshire Wildcats @ Holy Cross Crusaders | Sun 11-29 02:00 PM | -4.5 → -4.5 → -4.5 | 136.5 → 140.5 → 140.5 | -175 → -192 | +145 → +160 | TOTAL up 4 |
-| Rice Owls @ Arkansas State Red Wolves | Sun 11-29 02:00 PM | +5.5 → +6.5 → +6.5 | 169.5 → 170.5 → 170.5 | +230 → +230 | -285 → -285 | - |
-| NJIT Highlanders @ Sacred Heart Pioneers | Sun 11-29 02:00 PM | +9.5 → +7.5 → +7.5 | 148.5 → 149.5 → 149.5 | +320 → +270 | -410 → -340 | STEAM away 2 |
-| UL Monroe Warhawks @ Tulane Green Wave | Sun 11-29 02:00 PM | +11.5 → +9.5 → +9.5 | 151.5 → 150.5 → 150.5 | +425 → +400 | -575 → -535 | STEAM away 2 |
+| New Hampshire Wildcats @ Holy Cross Crusaders | Sun 11-29 02:00 PM | -4.5 → -4.5 → -3.5 | 136.5 → 140.5 → 139.5 | -175 → -175 | +145 → +145 | TOTAL up 3; TODAY spr +1; TODAY tot -1 |
+| Rice Owls @ Arkansas State Red Wolves | Sun 11-29 02:00 PM | +5.5 → +6.5 → +6.5 | 169.5 → 170.5 → 169.5 | +230 → +230 | -285 → -285 | TODAY tot -1 |
+| NJIT Highlanders @ Sacred Heart Pioneers | Sun 11-29 02:00 PM | +9.5 → +7.5 → +6.5 | 148.5 → 149.5 → 149.5 | +320 → +245 | -410 → -305 | STEAM away 3; TODAY spr -1 |
+| UL Monroe Warhawks @ Tulane Green Wave | Sun 11-29 02:00 PM | +11.5 → +9.5 → +9.5 | 151.5 → 150.5 → 150.5 | +425 → +380 | -575 → -500 | STEAM away 2 |
 | West Georgia Wolves @ South Carolina Upstate Spartans | Sun 11-29 02:00 PM | +1.5 → +1.5 → +1.5 | 148.5 → 149.5 → 149.5 | -108 → +100 | -120 → -120 | - |
 | Milwaukee Panthers @ Oregon State Beavers | Sun 11-29 02:30 PM | +19.5 → +17.5 → +17.5 | 158.5 → 157.5 → 157.5 | +1500 → +1200 | -3600 → -2400 | STEAM away 2 |
-| Vermont Catamounts @ Hofstra Pride | Sun 11-29 02:30 PM | +2.5 → +1.5 → +1.5 | 132.5 → 130.5 → 130.5 | +120 → +105 | -142 → -125 | TOTAL down 2 |
-| Le Moyne Dolphins @ Lafayette Leopards | Sun 11-29 02:30 PM | +5.5 → +6.5 → +6.5 | 142.5 → 144.5 → 144.5 | +200 → +205 | -245 → -250 | TOTAL up 2 |
+| Vermont Catamounts @ Hofstra Pride | Sun 11-29 02:30 PM | +2.5 → +1.5 → +1.5 | 132.5 → 130.5 → 129.5 | +120 → +102 | -142 → -122 | TOTAL down 3; TODAY tot -1 |
+| Le Moyne Dolphins @ Lafayette Leopards | Sun 11-29 02:30 PM | +5.5 → +6.5 → +6.5 | 142.5 → 144.5 → 143.5 | +200 → +215 | -245 → -265 | TODAY tot -1 |
 | Malone Pioneers @ Kent State Golden Flashes | Sun 11-29 03:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Western Carolina Catamounts @ Charlotte 49ers | Sun 11-29 03:00 PM | +12.5 → +11.5 → +11.5 | 144.5 → 146.5 → 146.5 | +550 → +550 | -800 → -800 | TOTAL up 2 |
-| West Florida Argonauts @ Florida State Seminoles (neutral) | Sun 11-29 03:00 PM | +28.5 → +28.5 → +28.5 | 153.5 → 152.5 → 152.5 | +4000 → +3500 | -50000 → -20000 | - |
+| West Florida Argonauts @ Florida State Seminoles (neutral) | Sun 11-29 03:00 PM | +28.5 → +28.5 → +26.5 | 153.5 → 152.5 → 152.5 | +4000 → +3500 | -50000 → -20000 | STEAM away 2; TODAY spr -2 |
 | Maryland Eastern Shore Hawks @ Longwood Lancers | Sun 11-29 03:00 PM | +14.5 → +14.5 → +14.5 | 140.5 → 139.5 → 139.5 | - → - | - → - | - |
-| Eastern Washington Eagles @ Wyoming Cowboys | Sun 11-29 03:00 PM | +13.5 → +13.5 → +13.5 | 148.5 → 150.5 → 150.5 | +700 → +700 | -1100 → -1100 | TOTAL up 2 |
-| Tennessee State Tigers @ Oklahoma State Cowboys | Sun 11-29 03:00 PM | +24.5 → +23.5 → +23.5 | 172.5 → 170.5 → 170.5 | +1800 → +2000 | -5000 → -6500 | TOTAL down 2 |
+| Eastern Washington Eagles @ Wyoming Cowboys | Sun 11-29 03:00 PM | +13.5 → +13.5 → +13.5 | 148.5 → 150.5 → 151.5 | +700 → +675 | -1100 → -1050 | TOTAL up 3; TODAY tot +1 |
+| Tennessee State Tigers @ Oklahoma State Cowboys | Sun 11-29 03:00 PM | +24.5 → +23.5 → +23.5 | 172.5 → 170.5 → 169.5 | +1800 → +2000 | -5000 → -6500 | TOTAL down 3; TODAY tot -1 |
 | South Florida Bulls @ Saint Louis Billikens (neutral) | Sun 11-29 03:30 PM | +3.5 → +5.5 → +5.5 | 165.5 → 166.5 → 166.5 | +160 → +180 | -192 → -218 | STEAM home 2 |
 | Queens University Royals @ Houston Cougars | Sun 11-29 04:00 PM | +39.5 → +36.5 → +36.5 | 161.5 → 154.5 → 154.5 | - → - | - → - | STEAM away 3; TOTAL down 7 |
-| Tarleton State Texans @ Texas Southern Tigers | Sun 11-29 04:00 PM | -6.5 → -6.5 → -6.5 | 155.5 → 151.5 → 151.5 | -225 → -278 | +185 → +225 | TOTAL down 4 |
+| Tarleton State Texans @ Texas Southern Tigers | Sun 11-29 04:00 PM | -6.5 → -6.5 → -5.5 | 155.5 → 151.5 → 150.5 | -225 → -250 | +185 → +205 | TOTAL down 5; TODAY spr +1; TODAY tot -1 |
 | Grambling Tigers @ Southern Miss Golden Eagles | Sun 11-29 04:00 PM | +8.5 → +8.5 → +8.5 | 151.5 → 152.5 → 152.5 | +280 → +310 | -355 → -395 | - |
-| UTSA Roadrunners @ SIU Edwardsville Cougars | Sun 11-29 04:00 PM | +1.5 → -1.5 → -1.5 | 143.5 → 143.5 → 143.5 | +102 → -118 | -122 → -102 | STEAM away 3; FLIP |
-| North Dakota State Bison @ Boise State Broncos (neutral) | Sun 11-29 04:00 PM | +9.5 → +10.5 → +10.5 | 152.5 → 155.5 → 155.5 | +455 → +470 | -625 → -650 | TOTAL up 3 |
+| UTSA Roadrunners @ SIU Edwardsville Cougars | Sun 11-29 04:00 PM | +1.5 → -1.5 → -1.5 | 143.5 → 143.5 → 142.5 | +102 → -118 | -122 → -102 | STEAM away 3; FLIP; TODAY tot -1 |
+| North Dakota State Bison @ Boise State Broncos (neutral) | Sun 11-29 04:00 PM | +9.5 → +10.5 → +11.5 | 152.5 → 155.5 → 155.5 | +455 → +470 | -625 → -650 | STEAM home 2; TOTAL up 3; TODAY spr +1 |
 | Arkansas Monticello Boll Weevils @ Alabama State Hornets | Sun 11-29 04:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Iona Gaels @ Bryant Bulldogs | Sun 11-29 04:00 PM | +1.5 → +1.5 → +1.5 | 127.5 → 127.5 → 127.5 | -105 → +105 | -115 → -125 | - |
-| Morehead State Eagles @ East Tennessee State Buccaneers | Sun 11-29 04:00 PM | +13.5 → +12.5 → +12.5 | 135.5 → 138.5 → 138.5 | +675 → +675 | -1050 → -1050 | TOTAL up 3 |
+| Iona Gaels @ Bryant Bulldogs | Sun 11-29 04:00 PM | +1.5 → +1.5 → +1.5 | 127.5 → 127.5 → 127.5 | -105 → -102 | -115 → -118 | - |
+| Morehead State Eagles @ East Tennessee State Buccaneers | Sun 11-29 04:00 PM | +13.5 → +12.5 → +12.5 | 135.5 → 138.5 → 139.5 | +675 → +675 | -1050 → -1050 | TOTAL up 4; TODAY tot +1 |
 | William & Mary Tribe @ James Madison Dukes | Sun 11-29 04:00 PM | +6.5 → +6.5 → +6.5 | 160.5 → 159.5 → 159.5 | +245 → +230 | -305 → -285 | - |
 | Portland Pilots @ Stanford Cardinal | Sun 11-29 04:00 PM | +16.5 → +16.5 → +16.5 | 148.5 → 146.5 → 146.5 | +1300 → +1100 | -2800 → -2100 | TOTAL down 2 |
-| Hampton Pirates @ American University Eagles | Sun 11-29 04:00 PM | +9.5 → +8.5 → +8.5 | 133.5 → 132.5 → 132.5 | +350 → +310 | -455 → -395 | - |
+| Hampton Pirates @ American University Eagles | Sun 11-29 04:00 PM | +9.5 → +8.5 → +7.5 | 133.5 → 132.5 → 132.5 | +350 → +310 | -455 → -395 | STEAM away 2; TODAY spr -1 |
 | Point Skyhawks @ Samford Bulldogs | Sun 11-29 05:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Nicholls Colonels @ Texas State Bobcats | Sun 11-29 05:00 PM | +20.5 → +19.5 → +19.5 | 141.5 → 140.5 → 140.5 | - → - | - → - | - |
-| Florida Gulf Coast Eagles @ LSU New Orleans Privateers | Sun 11-29 05:00 PM | -1.5 → -1.5 → -1.5 | 147.5 → 147.5 → 147.5 | -135 → -135 | +114 → +114 | - |
-| Lipscomb Bisons @ Ohio State Buckeyes | Sun 11-29 05:30 PM | +25.5 → +24.5 → +24.5 | 162.5 → 162.5 → 162.5 | +3000 → +2500 | -10000 → -9000 | - |
+| Nicholls Colonels @ Texas State Bobcats | Sun 11-29 05:00 PM | +20.5 → +19.5 → +18.5 | 141.5 → 140.5 → 141.5 | - → - | - → - | STEAM away 2; TODAY spr -1; TODAY tot +1 |
+| Florida Gulf Coast Eagles @ LSU New Orleans Privateers | Sun 11-29 05:00 PM | -1.5 → -1.5 → -2.5 | 147.5 → 147.5 → 147.5 | -135 → -155 | +114 → +130 | TODAY spr -1 |
+| Lipscomb Bisons @ Ohio State Buckeyes | Sun 11-29 05:30 PM | +25.5 → +24.5 → +24.5 | 162.5 → 162.5 → 161.5 | +3000 → +2500 | -10000 → -9000 | TODAY tot -1 |
 | South Dakota State Jackrabbits @ Fresno State Bulldogs (neutral) | Sun 11-29 06:00 PM | +2.5 → +2.5 → +2.5 | 151.5 → 149.5 → 149.5 | +110 → +114 | -130 → -135 | TOTAL down 2 |
-| Drake Bulldogs @ North Texas Mean Green (neutral) | Sun 11-29 06:30 PM | +1.5 → +1.5 → +1.5 | 140.5 → 140.5 → 140.5 | -105 → -110 | -115 → -110 | - |
-| Norfolk State Spartans @ Washington Huskies | Sun 11-29 07:30 PM | +22.5 → +23.5 → +23.5 | 146.5 → 144.5 → 144.5 | +1800 → +2500 | -5000 → -9000 | TOTAL down 2 |
-| Incarnate Word Cardinals @ Grand Canyon Lopes | Sun 11-29 08:00 PM | +33.5 → +32.5 → +32.5 | 155.5 → 154.5 → 154.5 | - → - | - → - | - |
+| Drake Bulldogs @ North Texas Mean Green (neutral) | Sun 11-29 06:30 PM | +1.5 → +1.5 → +1.5 | 140.5 → 140.5 → 140.5 | -105 → -102 | -115 → -118 | - |
+| Norfolk State Spartans @ Washington Huskies | Sun 11-29 07:30 PM | +22.5 → +23.5 → +22.5 | 146.5 → 144.5 → 144.5 | +1800 → +2500 | -5000 → -9000 | TOTAL down 2; TODAY spr -1 |
+| Incarnate Word Cardinals @ Grand Canyon Lopes | Sun 11-29 08:00 PM | +33.5 → +32.5 → +31.5 | 155.5 → 154.5 → 154.5 | - → - | - → - | STEAM away 2; TODAY spr -1 |
 | Southwestern Adventist Knights @ Texas A&M-Corpus Christi Islanders | Mon 11-30 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Rider Broncs @ UConn Huskies | Mon 11-30 06:30 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Florida A&M Rattlers @ Kennesaw State Owls | Mon 11-30 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
