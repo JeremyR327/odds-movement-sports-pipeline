@@ -1,0 +1,19 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-11-30T15:29-05:00,Mon 11/30 6:30 PM,Rider,UConn,401920687,2520,43.5,44.5,138.5,138.5,ESPN open,43.5,138.5,Rider +44.5,95,76,5,24,100,69,,,,,PUB Rider +44.5 76%; SHARP Rider +44.5 +19; RLM UConn -44.5 (+43.5→+44.5),6
+2026-11-30T15:29-05:00,Mon 11/30 7:00 PM,Binghamton,Fairleigh Dickinson,401911280,2066,1.5,3.5,136.5,137.5,ESPN open,1.5,136.5,Binghamton +3.5,100,78,0,22,2,25,51,31,,,STEAM home 2; PUB Under 75%; SHARP Under +23; THIN spread sample,4
+2026-11-30T15:29-05:00,Mon 11/30 7:00 PM,Florida A&M,Kennesaw State,401926789,50,24.5,24.5,154.5,155.5,ESPN open,24.5,154.5,Florida A&M +24.5,9,57,91,43,6,27,96,29,,,SHARP Kennesaw State -24.5 +48; PUB Under 73%; SHARP Under +21,5
+2026-11-30T15:29-05:00,Mon 11/30 7:30 PM,SE Missouri State,Wichita State,401919034,2546,19.5,20.5,149.5,151.5,ESPN open,19.5,149.5,SE Missouri State +20.5,29,43,71,57,41,50,95,24,,,,0
+2026-11-30T15:29-05:00,Mon 11/30 8:00 PM,Washington State,Murray State,401927383,265,9.5,11.5,156.5,159.5,ESPN open,9.5,156.5,Washington State +11.5,73,61,27,39,99,71,68,15,,,RLM Murray State -11.5 (+9.5→+11.5); STEAM home 2; PUB Over 71%; SHARP Over +28; TOTAL up 3,8
+2026-11-30T15:29-05:00,Mon 11/30 8:00 PM,Lindenwood,Missouri State,401928625,2815,9.5,8.5,141.5,140.5,ESPN open,9.5,141.5,Lindenwood +8.5,1,12,99,88,22,50,2,3,,,PUB Missouri State -8.5 88%; RLM Lindenwood +8.5 (+9.5→+8.5); SHARP Under +28,6
+2026-11-30T15:29-05:00,Mon 11/30 8:00 PM,Montana State,South Dakota,401925881,147,-4.5,-5.5,146.5,146.5,ESPN open,-4.5,146.5,Montana State -5.5,70,70,30,30,73,60,31,69,,,PUB Montana State -5.5 70%,1
+2026-11-30T15:29-05:00,Mon 11/30 8:00 PM,Chicago State,Evansville,401919737,2130,7.5,7.5,132.5,133.5,ESPN open,7.5,132.5,Chicago State +7.5,77,27,23,73,96,83,12,10,,,PUB Evansville -7.5 73%; SHARP Chicago State +7.5 +50; PUB Over 83%,4
+2026-11-30T15:29-05:00,Mon 11/30 8:00 PM,Western Illinois,Houston Christian,401924954,2710,14.5,13.5,135.5,136.5,ESPN open,14.5,135.5,Western Illinois +13.5,64,50,36,50,100,63,0,0,,,,0
+2026-11-30T15:29-05:00,Mon 11/30 9:00 PM,Montana,Arizona State,401921735,149,23.5,22.5,140.5,142.5,ESPN open,23.5,140.5,Montana +22.5,100,85,0,15,73,64,73,14,,,THIN spread sample,0
+2026-11-30T15:29-05:00,Tue 12/1 7:00 PM,Auburn,Clemson,401918077,2,-4.5,-4.5,147.5,147.5,ESPN open,-4.5,147.5,,,,,,,,100,100,,,,0
+2026-11-30T15:29-05:00,Tue 12/1 8:00 PM,North Alabama,DePaul,401909507,2453,27.5,26.5,137.5,137.5,ESPN open,27.5,137.5,,,,,,100,100,,,,,,0
+2026-11-30T15:29-05:00,Tue 12/1 9:00 PM,Texas,Louisville,401906870,251,4.5,4.5,162.5,161.5,ESPN open,4.5,162.5,Texas +4.5,0,50,100,50,0,0,100,100,6.0,157.4,THIN spread sample,0
+2026-11-30T15:29-05:00,Tue 12/1 9:00 PM,Syracuse,Oklahoma,401906808,183,4.5,4.5,147.5,147.5,ESPN open,4.5,147.5,,,,,,,,90,50,,,,0
+2026-11-30T15:29-05:00,Tue 12/1 9:00 PM,Ole Miss,Virginia Tech,401920383,145,-1.5,-1.5,151.5,149.5,ESPN open,-1.5,151.5,Ole Miss -1.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-11-30T15:29-05:00,Tue 12/1 9:00 PM,Wisconsin,Northwestern,401921876,275,-6.5,-6.5,137.5,137.5,ESPN open,-6.5,137.5,,,,,,,,100,100,,,,0
+2026-11-30T15:29-05:00,Tue 12/1 9:30 PM,Duke,Florida,401906775,150,3.5,4.5,155.5,155.5,ESPN open,3.5,155.5,Duke +4.5,0,50,100,50,0,0,,,,,THIN spread sample,0
+2026-11-30T15:29-05:00,Tue 12/1 10:00 PM,Oregon,UCLA,401921875,2483,11.5,12.5,149.5,148.5,ESPN open,11.5,149.5,,,,,,,,0,0,,,,0
