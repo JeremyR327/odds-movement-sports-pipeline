@@ -1,0 +1,11 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-11-30T09:09-05:00,Fri 12/4 6:00 PM,Jacksonville State,Liberty,401869535,55,13.5,13.5,51.5,51.5,first pull 11-30 0909,12.5,52.5,Jacksonville State +13.5,45,14,55,86,100,100,91,14,,,PUB Liberty -13.5 86%; SHARP Jacksonville State +13.5 +31,3
+2026-11-30T09:09-05:00,Fri 12/4 7:00 PM,Louisiana Tech,Georgia Southern,401869546,2348,3.0,3.0,51.5,51.5,first pull 11-30 0909,3.5,49.5,Louisiana Tech +3,95,60,5,40,100,100,26,23,,,SHARP Louisiana Tech +3 +35,2
+2026-11-30T09:09-05:00,Fri 12/4 8:00 PM,Texas Tech,Utah,401869533,2641,2.5,2.5,61.5,61.5,first pull 11-30 0909,2.5,56.5,Texas Tech +2.5,3,6,97,94,17,50,13,13,,,PUB Utah -2.5 94%; SHARP Under +33,3
+2026-11-30T09:09-05:00,Fri 12/4 8:00 PM,San Diego State,Boise State,401869542,21,16.5,16.5,57.5,57.5,first pull 11-30 0909,15.5,57.5,San Diego State +16.5,31,25,69,75,96,50,4,6,,,PUB Boise State -16.5 75%; SHARP Over +46,3
+2026-11-30T09:09-05:00,Fri 12/4 9:00 PM,North Dakota State,New Mexico,401874049,2449,7.0,7.0,39.5,39.5,first pull 11-30 0909,7.5,43.5,North Dakota State +7,87,67,13,33,1,50,54,30,,,PUB North Dakota State +7 67%; SHARP North Dakota State +7 +20; SHARP Under +49,5
+2026-11-30T09:09-05:00,Sat 12/5 12:00 PM,Wake Forest,Miami FL,401858318,154,3.0,3.0,58.5,58.5,first pull 11-30 0909,3.0,56.5,Wake Forest +3,19,31,81,69,72,67,90,33,,,PUB Miami FL -3 69%; PUB Over 67%,2
+2026-11-30T09:09-05:00,Sat 12/5 12:00 PM,Toledo,Buffalo,401869536,2649,-7.5,-7.5,49.5,49.5,first pull 11-30 0909,-6.0,49.5,Toledo -7.5,77,43,23,57,,,100,100,,,SHARP Toledo -7.5 +34,2
+2026-11-30T09:09-05:00,Sat 12/5 4:00 PM,Texas,Georgia,401869545,251,9.5,9.5,44.5,44.5,first pull 11-30 0909,9.5,44.5,Texas +9.5,7,12,93,88,42,25,7,13,,,PUB Georgia -9.5 88%; PUB Under 75%; SHARP Over +17,4
+2026-11-30T09:09-05:00,Sat 12/5 8:00 PM,UCLA,Indiana,,26,,,,,,,,UCLA +13.5,20,46,80,54,100,100,16,6,,,SHARP Indiana -13.5 +26,2
+2026-11-30T09:09-05:00,Sat 12/5 8:00 PM,North Texas,UTSA,401869532,249,7.5,7.5,54.5,54.5,first pull 11-30 0909,7.5,53.5,North Texas +7.5,100,100,0,0,0,0,8,9,,,THIN spread sample,0
