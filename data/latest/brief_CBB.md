@@ -1,21 +1,86 @@
-# CBB lines — DraftKings via ESPN, pull 22:41 ET (first pull today 09:09 ET)
+# CBB lines — DraftKings via ESPN, pull 09:09 ET (first pull today 09:09 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
 | Southwestern Adventist Knights @ Texas A&M-Corpus Christi Islanders | Mon 11-30 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Rider Broncs @ UConn Huskies | Mon 11-30 06:30 PM | +43.5 → - → +44.5 | 138.5 → - → 138.5 | - → - | - → - | - |
-| Florida A&M Rattlers @ Kennesaw State Owls | Mon 11-30 07:00 PM | +24.5 → - → +25.5 | 154.5 → - → 154.5 | - → - | - → - | - |
+| Rider Broncs @ UConn Huskies | Mon 11-30 06:30 PM | +43.5 → +44.5 → +44.5 | 138.5 → 138.5 → 138.5 | - → - | - → - | - |
+| Florida A&M Rattlers @ Kennesaw State Owls | Mon 11-30 07:00 PM | +24.5 → +25.5 → +25.5 | 154.5 → 155.5 → 155.5 | - → - | - → - | - |
 | Central Penn Knights @ Coppin State Eagles | Mon 11-30 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Hartwick Hawks @ Loyola Maryland Greyhounds | Mon 11-30 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Binghamton Bearcats @ Fairleigh Dickinson Knights | Mon 11-30 07:00 PM | +1.5 → - → +3.5 | 136.5 → - → 137.5 | +114 → +130 | -135 → -155 | STEAM home 2 |
+| Binghamton Bearcats @ Fairleigh Dickinson Knights | Mon 11-30 07:00 PM | +1.5 → +2.5 → +2.5 | 136.5 → 136.5 → 136.5 | +114 → +130 | -135 → -155 | - |
 | Champion Christian Tigers @ McNeese Cowboys | Mon 11-30 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Southeast Missouri State Redhawks @ Wichita State Shockers | Mon 11-30 07:30 PM | +19.5 → - → +20.5 | 149.5 → - → 150.5 | +1600 → +1600 | -4000 → -4000 | - |
-| Lindenwood Lions @ Missouri State Bears | Mon 11-30 08:00 PM | +9.5 → - → +7.5 | 141.5 → - → 140.5 | +320 → +280 | -410 → -355 | STEAM away 2 |
-| Washington State Cougars @ Murray State Racers | Mon 11-30 08:00 PM | +9.5 → - → +10.5 | 156.5 → - → 156.5 | +500 → +525 | -700 → -750 | - |
-| Montana State Bobcats @ South Dakota Coyotes | Mon 11-30 08:00 PM | -4.5 → - → -4.5 | 146.5 → - → 146.5 | -198 → -192 | +164 → +160 | - |
-| Western Illinois Leathernecks @ Houston Christian Huskies | Mon 11-30 08:00 PM | +14.5 → - → +13.5 | 135.5 → - → 135.5 | - → - | - → - | - |
+| Southeast Missouri State Redhawks @ Wichita State Shockers | Mon 11-30 07:30 PM | +19.5 → +20.5 → +20.5 | 149.5 → 150.5 → 150.5 | +1600 → +1600 | -4000 → -4000 | - |
+| Lindenwood Lions @ Missouri State Bears | Mon 11-30 08:00 PM | +9.5 → +7.5 → +7.5 | 141.5 → 140.5 → 140.5 | +320 → +280 | -410 → -355 | STEAM away 2 |
+| Washington State Cougars @ Murray State Racers | Mon 11-30 08:00 PM | +9.5 → +10.5 → +10.5 | 156.5 → 156.5 → 156.5 | +500 → +410 | -700 → -550 | - |
+| Montana State Bobcats @ South Dakota Coyotes | Mon 11-30 08:00 PM | -4.5 → -5.5 → -5.5 | 146.5 → 147.5 → 147.5 | -198 → -205 | +164 → +170 | - |
+| Western Illinois Leathernecks @ Houston Christian Huskies | Mon 11-30 08:00 PM | +14.5 → +13.5 → +13.5 | 135.5 → 135.5 → 135.5 | - → - | - → - | - |
 | Peru State PERU STATE @ Kansas City Roos | Mon 11-30 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Chicago State Cougars @ Evansville Purple Aces | Mon 11-30 08:00 PM | +7.5 → - → +7.5 | 132.5 → - → 132.5 | +320 → +300 | -410 → -380 | - |
-| Montana Grizzlies @ Arizona State Sun Devils | Mon 11-30 09:00 PM | +23.5 → - → +23.5 | 140.5 → - → 142.5 | +2200 → +2000 | -8000 → -6500 | TOTAL up 2 |
+| Chicago State Cougars @ Evansville Purple Aces | Mon 11-30 08:00 PM | +7.5 → +8.5 → +8.5 | 132.5 → 132.5 → 132.5 | +320 → +310 | -410 → -395 | - |
+| Montana Grizzlies @ Arizona State Sun Devils | Mon 11-30 09:00 PM | +23.5 → +22.5 → +22.5 | 140.5 → 141.5 → 141.5 | +2200 → +2000 | -8000 → -6500 | - |
+| Southern Indiana Screaming Eagles @ West Georgia Wolves | Tue 12-01 11:00 AM | - → - → - | - → - → - | - → - | - → - | - |
+| Champion Christian Tigers @ Southern Jaguars | Tue 12-01 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Washington Adventist Shock @ North Carolina A&T Aggies | Tue 12-01 04:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Boston College Eagles @ Georgia Bulldogs | Tue 12-01 05:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Vassar Brewers @ Bryant Bulldogs | Tue 12-01 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Maine Augusta Moose @ Maine Black Bears | Tue 12-01 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| UNC Greensboro Spartans @ VMI Keydets | Tue 12-01 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Columbia Lions @ St. John's Red Storm | Tue 12-01 06:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Carolina University Bruins @ App State Mountaineers | Tue 12-01 06:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Ecclesia Royals @ Northwestern State Demons | Tue 12-01 06:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Villanova Wildcats @ Temple Owls | Tue 12-01 06:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Florida State Seminoles @ Tennessee Volunteers | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Mercer Bears @ Georgia State Panthers | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Drexel Dragons @ Old Dominion Monarchs | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Little Rock Trojans @ Jacksonville State Gamecocks | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Furman Paladins @ Troy Trojans | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Virginia Lynchburg Dragons @ East Tennessee State Buccaneers | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Wofford Terriers @ La Salle Explorers | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Iowa Hawkeyes @ Purdue Boilermakers | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Kutztown Golden Bears @ Pennsylvania Quakers | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Alabama A&M Bulldogs @ Chattanooga Mocs | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Jacksonville Dolphins @ UCF Knights | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Mercyhurst Lakers @ West Virginia Mountaineers | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| South Carolina Gamecocks @ NC State Wolfpack | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Winston-Salem State Rams @ William & Mary Tribe | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Auburn Tigers @ Clemson Tigers | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| UAlbany Great Danes @ Penn State Nittany Lions | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| The Citadel Bulldogs @ Charleston Southern Buccaneers | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Brown Bears @ Rhode Island Rams | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Richmond Spiders @ East Carolina Pirates | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| SE Louisiana Lions @ George Washington Revolutionaries | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Boston University Terriers @ Fordham Rams | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Pittsburgh Panthers @ Missouri Tigers | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Stonehill Skyhawks @ Providence Friars | Tue 12-01 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Toccoa Falls Eagles @ North Carolina Central Eagles | Tue 12-01 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| New Haven Chargers @ Delaware State Hornets | Tue 12-01 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Tennessee Tech Golden Eagles @ Middle Tennessee Blue Raiders | Tue 12-01 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Belmont Bruins @ Western Kentucky Hilltoppers | Tue 12-01 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Arkansas Razorbacks @ North Carolina Tar Heels | Tue 12-01 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Wagner Seahawks @ Marquette Golden Eagles | Tue 12-01 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Northern Iowa Panthers @ Kansas Jayhawks | Tue 12-01 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Rutgers Scarlet Knights @ Indiana Hoosiers | Tue 12-01 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Waldorf Warriors @ North Dakota Fighting Hawks | Tue 12-01 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Mount Marty Lancers @ Omaha Mavericks | Tue 12-01 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Loras Duhawks @ Bradley Braves | Tue 12-01 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Mississippi Valley State Delta Devils @ Michigan Wolverines | Tue 12-01 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Alcorn State Braves @ Iowa State Cyclones | Tue 12-01 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Stephen F. Austin Lumberjacks @ SMU Mustangs | Tue 12-01 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Pepperdine Waves @ Abilene Christian Wildcats | Tue 12-01 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| North Alabama Lions @ DePaul Blue Demons | Tue 12-01 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Texas Longhorns @ Louisville Cardinals | Tue 12-01 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| LSU New Orleans Privateers @ Arizona Wildcats | Tue 12-01 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Wake Forest Demon Deacons @ LSU Tigers | Tue 12-01 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| UT Arlington Mavericks @ Colorado State Rams | Tue 12-01 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Wisconsin Badgers @ Northwestern Wildcats | Tue 12-01 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Ole Miss Rebels @ Virginia Tech Hokies | Tue 12-01 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Portland Pilots @ UC Davis Aggies | Tue 12-01 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Denver Pioneers @ Air Force Falcons | Tue 12-01 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| UTEP Miners @ Colorado Buffaloes | Tue 12-01 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Syracuse Orange @ Oklahoma Sooners | Tue 12-01 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Duke Blue Devils @ Florida Gators | Tue 12-01 09:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Hawai'i Rainbow Warriors @ San Diego Toreros | Tue 12-01 09:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Hofstra Pride @ Saint Mary's Gaels | Tue 12-01 09:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Oregon Ducks @ UCLA Bruins | Tue 12-01 10:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Norfolk State Spartans @ Seattle U Redhawks | Tue 12-01 10:00 PM | - → - → - | - → - → - | - → - | - → - | - |
