@@ -1,13 +1,13 @@
 {
   "date": "2026-11-30",
-  "pulled_et": "2026-11-30T10:41-05:00",
+  "pulled_et": "2026-11-30T13:44-05:00",
   "espn": "ok 15 games",
   "torvik": "ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams",
   "tr": "ok 365 teams (2026-11-29 1529)",
   "bpi": "ok 365 teams",
   "espn_lines": "10/10 priced games have ESPN's DraftKings opener",
   "cbbd_lines": "skipped: ESPN has DraftKings open + current (saves the CBBD monthly quota)",
-  "dk_splits": "ok 10 games, pulled 09:09",
+  "dk_splits": "ok 10 games, pulled 12:39",
   "books": "ok 10 games, pulled 10:41",
   "context": "ok 1157 box scores in view (0 fetched this run, 0 still to backfill), 527 teams",
   "check_names": [
@@ -27,7 +27,6 @@
   "fat_flags": 2,
   "alt_flags": 0,
   "unmatched": [
-    "Southwestern Adventist Knights @ Texas A&M-Corpus Christi Islanders",
     "Central Penn Knights @ Coppin State Eagles",
     "Hartwick Hawks @ Loyola Maryland Greyhounds",
     "Champion Christian Tigers @ McNeese Cowboys",
