@@ -1,0 +1,11 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-11-29T22:41-05:00,Fri 12/4 6:00 PM,Jacksonville State,Liberty,,55,,,,,,,,Jacksonville State +13.5,45,14,55,86,,,91,6,,,PUB Liberty -13.5 86%; SHARP Jacksonville State +13.5 +31,3
+2026-11-29T22:41-05:00,Fri 12/4 7:00 PM,Louisiana Tech,Georgia Southern,,2348,,,,,,,,Louisiana Tech +3,96,75,4,25,100,100,2,12,,,PUB Louisiana Tech +3 75%; SHARP Louisiana Tech +3 +21,3
+2026-11-29T22:41-05:00,Fri 12/4 8:00 PM,Texas Tech,Utah,,2641,,,,,,,,Texas Tech +2.5,3,7,97,93,17,50,11,12,,,PUB Utah -2.5 93%; SHARP Under +33,3
+2026-11-29T22:41-05:00,Fri 12/4 8:00 PM,San Diego State,Boise State,,21,,,,,,,,San Diego State +16.5,31,25,69,75,96,50,4,6,,,PUB Boise State -16.5 75%; SHARP Over +46,3
+2026-11-29T22:41-05:00,Fri 12/4 9:00 PM,North Dakota State,New Mexico,,2449,,,,,,,,North Dakota State +7,98,80,2,20,0,0,50,25,,,PUB North Dakota State +7 80%; SHARP North Dakota State +7 +18,3
+2026-11-29T22:41-05:00,Sat 12/5 12:00 PM,Wake Forest,Miami FL,,154,,,,,,,,Wake Forest +3,21,36,79,64,72,67,90,30,,,SHARP Miami FL -3 +15; PUB Over 67%,3
+2026-11-29T22:41-05:00,Sat 12/5 12:00 PM,Toledo,Buffalo,,2649,,,,,,,,Toledo -7.5,76,33,24,67,,,100,100,,,PUB Buffalo +7.5 67%; SHARP Toledo -7.5 +43,3
+2026-11-29T22:41-05:00,Sat 12/5 4:00 PM,Texas,Georgia,,251,,,,,,,,Texas +9.5,8,13,92,87,0,0,1,7,,,PUB Georgia -9.5 87%,1
+2026-11-29T22:41-05:00,Sat 12/5 8:00 PM,UCLA,Indiana,,26,,,,,,,,UCLA +14,18,45,82,55,100,100,16,6,,,SHARP Indiana -14 +27,2
+2026-11-29T22:41-05:00,Sat 12/5 8:00 PM,North Texas,UTSA,,249,,,,,,,,North Texas +7.5,100,100,0,0,,,0,0,,,THIN spread sample,0

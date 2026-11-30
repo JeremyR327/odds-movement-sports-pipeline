@@ -1,0 +1,8 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-11-29T22:41-05:00,401910061,Mon 11-30 07:00 PM,Washington Wizards,Charlotte Hornets,WSH,CHA,Draft Kings,2.5,2.5,-108.0,214.5,214.5,111.0,119.0,-132.0,-141.0,,27,30,2.5,ok
+2026-11-29T22:41-05:00,401910062,Mon 11-30 07:00 PM,Denver Nuggets,Detroit Pistons,DEN,DET,,,,,,,,,,,,7,8,,no_spread
+2026-11-29T22:41-05:00,401910063,Mon 11-30 07:30 PM,Oklahoma City Thunder,Brooklyn Nets,OKC,BKN,Draft Kings,-7.5,-8.5,-105.0,226.5,225.5,-261.0,-331.0,214.0,266.0,,25,17,-7.5,ok
+2026-11-29T22:41-05:00,401910064,Mon 11-30 07:30 PM,Los Angeles Lakers,Houston Rockets,LAL,HOU,Draft Kings,7.5,6.5,-105.0,223.5,223.5,241.0,204.0,-297.0,-248.0,,13,10,7.5,ok
+2026-11-29T22:41-05:00,401910065,Mon 11-30 08:00 PM,Boston Celtics,Dallas Mavericks,BOS,DAL,,,,,,,,,,,,2,6,,no_spread
+2026-11-29T22:41-05:00,401910066,Mon 11-30 08:00 PM,San Antonio Spurs,Milwaukee Bucks,SA,MIL,,,,,,,,,,,,24,15,,no_spread
+2026-11-29T22:41-05:00,401910067,Mon 11-30 10:00 PM,New Orleans Pelicans,Sacramento Kings,NO,SAC,,,,,,,,,,,,3,23,,no_spread
