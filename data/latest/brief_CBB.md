@@ -1,23 +1,22 @@
-# CBB lines — DraftKings via ESPN, pull 09:09 ET (first pull today 09:09 ET)
+# CBB lines — DraftKings via ESPN, pull 12:39 ET (first pull today 09:09 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Southwestern Adventist Knights @ Texas A&M-Corpus Christi Islanders | Mon 11-30 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Rider Broncs @ UConn Huskies | Mon 11-30 06:30 PM | +43.5 → +44.5 → +44.5 | 138.5 → 138.5 → 138.5 | - → - | - → - | - |
-| Florida A&M Rattlers @ Kennesaw State Owls | Mon 11-30 07:00 PM | +24.5 → +25.5 → +25.5 | 154.5 → 155.5 → 155.5 | - → - | - → - | - |
+| Rider Broncs @ UConn Huskies | Mon 11-30 06:30 PM | +43.5 → +44.5 → +44.5 | 138.5 → 138.5 → 139.5 | - → - | - → - | TODAY tot +1 |
+| Florida A&M Rattlers @ Kennesaw State Owls | Mon 11-30 07:00 PM | +24.5 → +25.5 → +24.5 | 154.5 → 155.5 → 155.5 | +2200 → +2200 | -8000 → -8000 | TODAY spr -1 |
 | Central Penn Knights @ Coppin State Eagles | Mon 11-30 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Hartwick Hawks @ Loyola Maryland Greyhounds | Mon 11-30 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Binghamton Bearcats @ Fairleigh Dickinson Knights | Mon 11-30 07:00 PM | +1.5 → +2.5 → +2.5 | 136.5 → 136.5 → 136.5 | +114 → +130 | -135 → -155 | - |
+| Binghamton Bearcats @ Fairleigh Dickinson Knights | Mon 11-30 07:00 PM | +1.5 → +2.5 → +3.5 | 136.5 → 136.5 → 137.5 | +114 → +136 | -135 → -162 | STEAM home 2; TODAY spr +1; TODAY tot +1 |
 | Champion Christian Tigers @ McNeese Cowboys | Mon 11-30 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Southeast Missouri State Redhawks @ Wichita State Shockers | Mon 11-30 07:30 PM | +19.5 → +20.5 → +20.5 | 149.5 → 150.5 → 150.5 | +1600 → +1600 | -4000 → -4000 | - |
+| Southeast Missouri State Redhawks @ Wichita State Shockers | Mon 11-30 07:30 PM | +19.5 → +20.5 → +20.5 | 149.5 → 150.5 → 151.5 | +1600 → +1600 | -4000 → -4000 | TOTAL up 2; TODAY tot +1 |
 | Lindenwood Lions @ Missouri State Bears | Mon 11-30 08:00 PM | +9.5 → +7.5 → +7.5 | 141.5 → 140.5 → 140.5 | +320 → +280 | -410 → -355 | STEAM away 2 |
-| Washington State Cougars @ Murray State Racers | Mon 11-30 08:00 PM | +9.5 → +10.5 → +10.5 | 156.5 → 156.5 → 156.5 | +500 → +410 | -700 → -550 | - |
-| Montana State Bobcats @ South Dakota Coyotes | Mon 11-30 08:00 PM | -4.5 → -5.5 → -5.5 | 146.5 → 147.5 → 147.5 | -198 → -205 | +164 → +170 | - |
-| Western Illinois Leathernecks @ Houston Christian Huskies | Mon 11-30 08:00 PM | +14.5 → +13.5 → +13.5 | 135.5 → 135.5 → 135.5 | - → - | - → - | - |
+| Washington State Cougars @ Murray State Racers | Mon 11-30 08:00 PM | +9.5 → +10.5 → +10.5 | 156.5 → 156.5 → 159.5 | +500 → +410 | -700 → -550 | TOTAL up 3; TODAY tot +3 |
+| Montana State Bobcats @ South Dakota Coyotes | Mon 11-30 08:00 PM | -4.5 → -5.5 → -4.5 | 146.5 → 147.5 → 146.5 | -198 → -205 | +164 → +170 | TODAY spr +1; TODAY tot -1 |
+| Western Illinois Leathernecks @ Houston Christian Huskies | Mon 11-30 08:00 PM | +14.5 → +13.5 → +13.5 | 135.5 → 135.5 → 136.5 | +700 → +675 | -1100 → -1050 | TODAY tot +1 |
 | Peru State PERU STATE @ Kansas City Roos | Mon 11-30 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Chicago State Cougars @ Evansville Purple Aces | Mon 11-30 08:00 PM | +7.5 → +8.5 → +8.5 | 132.5 → 132.5 → 132.5 | +320 → +310 | -410 → -395 | - |
+| Chicago State Cougars @ Evansville Purple Aces | Mon 11-30 08:00 PM | +7.5 → +8.5 → +7.5 | 132.5 → 132.5 → 133.5 | +320 → +285 | -410 → -360 | TODAY spr -1; TODAY tot +1 |
 | Montana Grizzlies @ Arizona State Sun Devils | Mon 11-30 09:00 PM | +23.5 → +22.5 → +22.5 | 140.5 → 141.5 → 141.5 | +2200 → +2000 | -8000 → -6500 | - |
 | Southern Indiana Screaming Eagles @ West Georgia Wolves | Tue 12-01 11:00 AM | - → - → - | - → - → - | - → - | - → - | - |
 | Champion Christian Tigers @ Southern Jaguars | Tue 12-01 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
