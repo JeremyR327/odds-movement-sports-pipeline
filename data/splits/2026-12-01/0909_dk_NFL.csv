@@ -1,0 +1,15 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-01T09:09-05:00,Thu 12/3 8:15 PM,KC Chiefs,LA Rams,,,,,,,,,,KC Chiefs -2.5,69,55,31,45,85,91,77,67,,,PUB Over 91%,1
+2026-12-01T09:09-05:00,Sun 12/6 1:00 PM,DET Lions,ATL Falcons,,,,,,,,,,DET Lions -5.5,92,92,8,8,100,100,81,95,,,PUB DET Lions -5.5 92%,1
+2026-12-01T09:09-05:00,Sun 12/6 1:00 PM,SF 49ers,NY Giants,,,,,,,,,,SF 49ers -6,95,79,5,21,100,100,48,87,,,PUB SF 49ers -6 79%; SHARP SF 49ers -6 +16,3
+2026-12-01T09:09-05:00,Sun 12/6 1:00 PM,GB Packers,NO Saints,,,,,,,,,,GB Packers -7,88,77,12,23,25,83,88,95,,,PUB GB Packers -7 77%; PUB Over 83%; SHARP Under +58,4
+2026-12-01T09:09-05:00,Sun 12/6 1:00 PM,CIN Bengals,CLE Browns,,,,,,,,,,CIN Bengals -7,69,81,31,19,100,91,91,93,,,PUB CIN Bengals -7 81%,1
+2026-12-01T09:09-05:00,Sun 12/6 1:00 PM,JAX Jaguars,CHI Bears,,,,,,,,,,JAX Jaguars +3.5,26,33,74,67,100,100,44,30,,,PUB CHI Bears -3.5 67%,1
+2026-12-01T09:09-05:00,Sun 12/6 1:00 PM,WAS Commanders,TEN Titans,,,,,,,,,,WAS Commanders -5.5,96,81,4,19,73,50,64,89,,,PUB WAS Commanders -5.5 81%; SHARP WAS Commanders -5.5 +15; SHARP Over +23,5
+2026-12-01T09:09-05:00,Sun 12/6 1:00 PM,MIA Dolphins,DEN Broncos,,,,,,,,,,MIA Dolphins +14.5,8,54,92,46,4,57,37,9,,,SHARP DEN Broncos -14.5 +46; SHARP Under +53,4
+2026-12-01T09:09-05:00,Sun 12/6 1:00 PM,LA Chargers,TB Buccaneers,,,,,,,,,,LA Chargers +7,4,7,96,93,6,67,4,6,,,PUB TB Buccaneers -7 93%; PUB Over 67%; SHARP Under +61,4
+2026-12-01T09:09-05:00,Sun 12/6 4:05 PM,PHI Eagles,ARI Cardinals,,,,,,,,,,PHI Eagles -4.5,93,83,7,17,82,92,82,86,,,PUB PHI Eagles -4.5 83%; PUB Over 92%,2
+2026-12-01T09:09-05:00,Sun 12/6 4:25 PM,BUF Bills,NE Patriots,,,,,,,,,,BUF Bills -9.5,54,32,46,68,38,76,52,60,,,PUB NE Patriots +9.5 68%; SHARP BUF Bills -9.5 +22; PUB Over 76%; SHARP Under +38,6
+2026-12-01T09:09-05:00,Sun 12/6 4:25 PM,CAR Panthers,MIN Vikings,,,,,,,,,,CAR Panthers +6.5,1,17,99,83,2,88,12,9,,,PUB MIN Vikings -6.5 83%; SHARP MIN Vikings -6.5 +16; PUB Over 88%; SHARP Under +85,6
+2026-12-01T09:09-05:00,Sun 12/6 8:20 PM,HOU Texans,PIT Steelers,,,,,,,,,,HOU Texans -2.5,93,57,7,43,7,64,52,72,,,SHARP HOU Texans -2.5 +36; SHARP Under +57,4
+2026-12-01T09:09-05:00,Mon 12/7 8:15 PM,DAL Cowboys,SEA Seahawks,,,,,,,,,,DAL Cowboys +6.5,35,36,65,64,37,67,83,43,,,PUB Over 67%; SHARP Under +30,3
