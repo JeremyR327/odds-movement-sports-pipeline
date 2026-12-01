@@ -1,0 +1,366 @@
+team,adjoe,adjde,adjt,rank
+Illinois,132.8,99.1,68.0,1
+Houston,122.1,96.3,68.0,2
+Vanderbilt,115.4,93.0,68.0,3
+USC,119.4,97.3,68.0,4
+Iowa,120.6,98.6,68.0,4
+UCLA,118.8,98.2,68.0,6
+Texas,118.9,98.4,68.0,7
+Utah State,121.6,101.3,68.0,8
+Virginia,120.8,100.5,68.0,8
+Miami,114.5,94.2,68.0,10
+Missouri,119.5,100.3,68.0,11
+Ole Miss,111.5,92.5,68.0,12
+Florida,121.5,103.1,68.0,13
+Kansas,116.5,98.1,68.0,13
+Texas Tech,109.0,90.8,68.0,15
+UConn,117.7,99.6,68.0,16
+St. John's,117.9,99.9,68.0,17
+Louisville,122.6,104.8,68.0,18
+Arizona,121.0,103.5,68.0,19
+Nebraska,117.8,100.2,68.0,19
+Duke,114.4,97.0,68.0,21
+Minnesota,117.1,100.1,68.0,22
+Marquette,111.7,95.1,68.0,23
+Pittsburgh,114.8,98.6,68.0,24
+Texas A&M,116.4,100.3,68.0,25
+DePaul,112.3,96.4,68.0,26
+Cincinnati,116.2,100.6,68.0,27
+Oklahoma State,119.0,103.4,68.0,27
+Saint Mary's,121.3,105.8,68.0,29
+LSU,113.6,98.4,68.0,30
+Gonzaga,116.9,102.0,68.0,31
+Indiana,117.9,103.0,68.0,31
+Texas State,118.4,103.7,68.0,33
+West Virginia,115.5,101.1,68.0,34
+UC Santa Barbara,115.8,101.6,68.0,35
+Florida State,118.0,104.0,68.0,36
+Wyoming,116.7,102.7,68.0,37
+NC State,117.6,104.6,68.0,38
+TCU,117.6,104.5,68.0,38
+Wichita State,113.5,100.7,68.0,40
+Rutgers,119.3,106.6,68.0,41
+Notre Dame,117.6,105.3,68.0,42
+Baylor,112.1,99.9,68.0,43
+Michigan State,113.1,101.1,68.0,44
+BYU,118.7,107.0,68.0,45
+Western Michigan,112.1,100.4,68.0,45
+Butler,115.7,104.2,68.0,47
+Creighton,113.1,101.6,68.0,48
+Wright State,114.9,103.6,68.0,48
+George Washington,110.2,99.0,68.0,50
+Mississippi State,113.6,102.2,68.0,50
+Tennessee,107.4,96.1,68.0,52
+New Mexico,116.0,104.7,68.0,52
+George Mason,109.8,98.7,68.0,54
+Tennessee Tech,117.7,106.9,68.0,55
+Auburn,112.9,102.3,68.0,56
+Seton Hall,109.6,99.1,68.0,57
+California,111.4,101.1,68.0,58
+Davidson,108.2,98.2,68.0,59
+San Diego State,114.5,104.4,68.0,59
+Saint Louis,113.1,103.5,68.0,61
+South Carolina,112.5,103.0,68.0,61
+St. Bonaventure,113.1,103.5,68.0,63
+Grand Canyon,115.9,106.4,68.0,63
+Memphis,114.7,105.3,68.0,65
+Oregon State,115.4,106.1,68.0,66
+South Florida,115.0,105.7,68.0,66
+Oregon,117.7,108.5,68.0,68
+Alabama,115.9,106.9,68.0,69
+Murray State,109.5,100.4,68.0,69
+Iowa State,107.1,98.0,68.0,69
+High Point,110.7,101.8,68.0,72
+Georgia,114.6,105.7,68.0,72
+Wake Forest,112.7,103.9,68.0,74
+Virginia Tech,116.1,107.2,68.0,74
+Lamar,114.1,105.3,68.0,74
+Nevada,110.3,101.5,68.0,74
+Arkansas,112.6,103.9,68.0,78
+Boston College,114.3,105.6,68.0,78
+Miami (OH),113.8,105.1,68.0,78
+Western Kentucky,110.5,101.8,68.0,81
+Xavier,106.7,98.1,68.0,81
+North Carolina,110.1,101.5,68.0,81
+Syracuse,113.3,104.8,68.0,84
+Sam Houston,110.1,101.9,68.0,85
+Ohio State,114.3,106.6,68.0,86
+Rhode Island,112.1,104.6,68.0,87
+Boise State,115.0,107.6,68.0,88
+SMU,112.9,105.5,68.0,88
+Purdue,112.8,105.6,68.0,90
+Georgetown,116.0,108.9,68.0,91
+VCU,113.9,106.9,68.0,92
+Furman,112.3,105.4,68.0,92
+James Madison,111.8,104.9,68.0,92
+Penn State,112.0,105.1,68.0,92
+UT Martin,112.1,105.5,68.0,96
+Old Dominion,110.9,104.3,68.0,97
+Michigan,114.9,108.5,68.0,98
+Northern Illinois,116.8,110.5,68.0,99
+Wisconsin,109.9,103.7,68.0,100
+UTEP,108.5,102.6,68.0,101
+Providence,104.8,99.0,68.0,101
+Villanova,107.0,101.2,68.0,103
+St. Thomas-Minnesota,114.9,109.0,68.0,103
+Maryland,111.2,105.5,68.0,105
+Illinois State,116.2,110.6,68.0,105
+Montana State,110.8,105.3,68.0,107
+Cal State Fullerton,112.3,106.9,68.0,108
+Loyola Chicago,106.1,100.7,68.0,108
+Columbia,109.6,104.2,68.0,108
+Charlotte,110.6,105.4,68.0,111
+Central Arkansas,109.7,104.9,68.0,112
+Chattanooga,113.3,108.6,68.0,113
+Tulsa,108.1,103.5,68.0,114
+Colgate,108.2,103.7,68.0,115
+Houston Christian,111.4,107.2,68.0,116
+UMass Lowell,106.9,102.7,68.0,116
+Arizona State,113.2,109.1,68.0,118
+San Diego,112.9,109.0,68.0,119
+Santa Clara,110.2,106.4,68.0,119
+Kentucky,112.5,108.8,68.0,121
+Seattle U,107.3,103.7,68.0,122
+Akron,106.7,103.4,68.0,123
+UC Irvine,105.3,102.1,68.0,124
+Pacific,108.9,105.9,68.0,125
+Fordham,107.4,104.4,68.0,125
+Washington State,111.2,108.1,68.0,125
+UNC Wilmington,115.6,112.8,68.0,128
+Pepperdine,114.7,111.8,68.0,128
+Saint Joseph's,105.7,102.9,68.0,130
+Charleston,111.4,108.7,68.0,131
+Richmond,111.4,108.8,68.0,132
+Radford,106.4,103.8,68.0,132
+UCF,112.8,110.2,68.0,132
+Liberty,112.5,110.0,68.0,135
+Boston University,109.9,107.6,68.0,136
+Stephen F. Austin,108.9,106.7,68.0,137
+Stanford,108.9,106.9,68.0,138
+Marshall,104.1,102.1,68.0,138
+McNeese,110.2,108.4,68.0,140
+Colorado,106.3,104.4,68.0,140
+Portland State,109.4,107.6,68.0,142
+Princeton,105.3,103.7,68.0,143
+San José State,113.5,111.7,68.0,143
+Utah Valley,110.3,108.6,68.0,145
+Howard,108.1,106.5,68.0,145
+Massachusetts,102.5,100.9,68.0,145
+Oklahoma,108.9,107.5,68.0,148
+William & Mary,110.8,109.4,68.0,148
+Washington,109.1,107.8,68.0,150
+Cornell,108.1,106.8,68.0,150
+Rice,109.0,107.7,68.0,150
+Towson,103.7,102.6,68.0,153
+Valparaiso,109.6,108.6,68.0,153
+Texas A&M-Corpus Christi,106.7,105.8,68.0,155
+Duquesne,107.8,106.9,68.0,155
+Siena,113.3,112.3,68.0,155
+South Dakota State,110.1,109.2,68.0,155
+Georgia State,109.9,109.1,68.0,159
+App State,106.5,105.7,68.0,159
+Clemson,113.5,112.9,68.0,161
+Cal State Bakersfield,107.3,106.7,68.0,162
+UNLV,109.1,109.1,68.0,163
+Ohio,110.7,110.7,68.0,163
+Elon,108.4,108.5,68.0,165
+UT Arlington,106.7,106.8,68.0,165
+Austin Peay,103.2,103.4,68.0,167
+Northwestern,106.1,106.2,68.0,167
+Drexel,107.2,107.7,68.0,169
+American University,106.9,107.3,68.0,169
+Campbell,112.3,112.7,68.0,169
+UC Riverside,101.3,102.0,68.0,172
+Pennsylvania,107.5,108.1,68.0,172
+Stony Brook,108.1,108.8,68.0,174
+Bethune-Cookman,110.8,111.5,68.0,174
+Oral Roberts,108.5,109.2,68.0,174
+Florida Gulf Coast,112.2,113.0,68.0,177
+Northern Arizona,113.4,114.2,68.0,177
+Toledo,104.8,105.7,68.0,179
+Purdue Fort Wayne,112.7,113.6,68.0,179
+Buffalo,107.3,108.2,68.0,179
+Cal State Northridge,107.6,108.5,68.0,179
+Colorado State,109.0,110.0,68.0,183
+Arkansas State,109.5,110.4,68.0,183
+Loyola Marymount,109.3,110.4,68.0,185
+Southern Illinois,110.7,112.0,68.0,186
+North Carolina A&T,102.9,104.4,68.0,187
+Merrimack,105.4,107.1,68.0,188
+Central Michigan,110.1,111.8,68.0,188
+Bowling Green,113.5,115.2,68.0,188
+Tarleton State,105.2,107.0,68.0,191
+Dayton,105.5,107.4,68.0,192
+Samford,108.7,110.6,68.0,192
+Belmont,107.0,108.9,68.0,194
+Florida International,106.0,108.0,68.0,194
+North Texas,104.9,107.0,68.0,196
+UIC,105.4,107.5,68.0,196
+Delaware,104.4,106.6,68.0,198
+Lafayette,104.8,107.0,68.0,199
+Mercer,108.5,110.7,68.0,199
+Kennesaw State,101.6,103.9,68.0,199
+UAB,109.6,112.0,68.0,202
+Eastern Michigan,107.3,109.7,68.0,203
+New Hampshire,94.2,96.8,68.0,204
+Missouri State,105.4,108.1,68.0,204
+Florida Atlantic,110.8,113.5,68.0,206
+Yale,105.9,108.6,68.0,206
+Longwood,107.0,109.7,68.0,206
+VMI,105.2,107.9,68.0,206
+Grambling,105.4,108.2,68.0,210
+Milwaukee,106.6,109.6,68.0,211
+Louisiana Tech,103.1,106.1,68.0,211
+Charleston Southern,104.4,107.5,68.0,213
+Tennessee State,104.9,107.9,68.0,213
+Evansville,106.5,109.6,68.0,213
+East Tennessee State,103.9,107.1,68.0,216
+Middle Tennessee,106.5,109.7,68.0,216
+Denver,102.7,106.0,68.0,218
+Cal Poly,106.6,110.0,68.0,218
+Green Bay,105.7,109.0,68.0,218
+IU Indianapolis,108.2,111.6,68.0,221
+Fresno State,109.5,113.0,68.0,221
+Western Carolina,109.1,112.7,68.0,223
+Idaho State,106.6,110.2,68.0,224
+Kent State,106.2,109.8,68.0,224
+UT Rio Grande Valley,107.6,111.2,68.0,224
+Eastern Kentucky,102.4,106.1,68.0,227
+Abilene Christian,110.3,114.2,68.0,228
+UNC Greensboro,108.5,112.4,68.0,228
+North Alabama,106.2,110.1,68.0,228
+The Citadel,105.4,109.4,68.0,231
+Dartmouth,108.2,112.2,68.0,231
+Temple,108.3,112.4,68.0,233
+Kansas City,108.3,112.7,68.0,234
+Northeastern,108.4,112.9,68.0,234
+Bryant,101.1,105.5,68.0,236
+Bellarmine,109.1,113.6,68.0,236
+Binghamton,107.0,111.5,68.0,236
+Drake,105.0,109.7,68.0,239
+Vermont,110.9,115.7,68.0,240
+Georgia Southern,105.7,110.6,68.0,241
+San Francisco,103.5,108.4,68.0,241
+Monmouth,102.9,107.8,68.0,241
+Lipscomb,105.8,110.8,68.0,244
+UTSA,105.2,110.3,68.0,244
+South Alabama,109.6,114.8,68.0,244
+West Florida,106.6,111.9,68.0,247
+Ball State,102.7,108.0,68.0,248
+Southern Miss,104.1,109.5,68.0,249
+Harvard,105.4,110.8,68.0,249
+East Carolina,102.2,107.6,68.0,249
+UC Davis,101.8,107.3,68.0,252
+Fairfield,100.6,106.2,68.0,253
+Troy,107.3,112.9,68.0,253
+Kansas State,104.5,110.2,68.0,255
+Georgia Tech,105.3,111.0,68.0,255
+Tulane,105.0,110.7,68.0,255
+Brown,102.2,108.0,68.0,258
+North Carolina Central,102.0,107.8,68.0,258
+Idaho,105.7,111.5,68.0,258
+Air Force,109.3,115.3,68.0,261
+Eastern Washington,102.4,108.7,68.0,262
+Utah,99.8,106.1,68.0,262
+Youngstown State,103.0,109.5,68.0,264
+Sacramento State,100.8,107.4,68.0,265
+Jacksonville State,106.5,113.1,68.0,265
+Wofford,109.8,116.5,68.0,267
+SIU Edwardsville,102.5,109.2,68.0,267
+Marist,100.7,107.4,68.0,267
+Bradley,95.9,102.6,68.0,267
+East Texas A&M,104.5,111.3,68.0,271
+Lehigh,104.1,111.0,68.0,271
+Queens University,114.5,121.3,68.0,271
+Alabama A&M,103.7,110.5,68.0,271
+Little Rock,110.9,117.7,68.0,271
+North Dakota,104.0,111.0,68.0,276
+Maine,99.7,106.7,68.0,276
+Quinnipiac,103.9,111.0,68.0,278
+North Florida,102.5,109.6,68.0,279
+Alabama State,105.2,112.5,68.0,280
+Mercyhurst,101.9,109.4,68.0,281
+Long Beach State,108.0,115.6,68.0,282
+Northwestern State,103.6,111.4,68.0,283
+New Mexico State,103.4,111.2,68.0,284
+Southern Indiana,99.5,107.3,68.0,284
+UC San Diego,110.2,118.2,68.0,286
+Western Illinois,101.2,109.2,68.0,286
+Portland,104.3,112.3,68.0,286
+Delaware State,102.8,110.9,68.0,286
+Le Moyne,104.2,112.4,68.0,290
+Indiana State,102.5,110.6,68.0,290
+Montana,101.1,109.2,68.0,290
+UNC Asheville,106.3,114.5,68.0,293
+Utah Tech,106.1,114.5,68.0,294
+Long Island University,99.4,107.7,68.0,295
+Manhattan,101.3,109.8,68.0,296
+Nicholls,100.2,108.9,68.0,297
+New Haven,96.8,105.4,68.0,297
+Iona,97.8,106.6,68.0,299
+South Carolina State,99.1,108.0,68.0,300
+UAlbany,101.5,110.4,68.0,300
+Hawai'i,100.4,109.3,68.0,300
+Army,101.3,110.2,68.0,300
+Southeast Missouri State,107.8,116.8,68.0,304
+Presbyterian,108.2,117.3,68.0,305
+Northern Iowa,107.8,117.0,68.0,305
+Fairleigh Dickinson,101.1,110.4,68.0,307
+Stetson,104.4,114.0,68.0,308
+Hampton,99.1,108.7,68.0,308
+La Salle,105.2,114.6,68.0,308
+Lindenwood,96.9,106.5,68.0,311
+Winthrop,106.5,116.2,68.0,312
+Southern Utah,103.2,112.9,68.0,313
+Cleveland State,104.3,114.1,68.0,313
+Prairie View A&M,100.5,110.4,68.0,315
+North Dakota State,106.3,116.2,68.0,315
+South Dakota,104.5,114.6,68.0,317
+Coppin State,95.2,105.4,68.0,317
+Sacred Heart,112.0,122.6,68.0,319
+Jackson State,99.2,109.9,68.0,320
+Morehead State,108.3,119.0,68.0,320
+SE Louisiana,104.0,114.6,68.0,320
+Hofstra,100.7,111.6,68.0,323
+Chicago State,106.2,117.1,68.0,324
+Wagner,96.4,107.5,68.0,324
+Omaha,101.2,112.4,68.0,326
+Coastal Carolina,96.9,108.2,68.0,327
+Central Connecticut,100.0,111.4,68.0,328
+West Georgia,98.6,110.1,68.0,329
+Gardner-Webb,102.0,113.5,68.0,330
+Incarnate Word,98.7,110.6,68.0,331
+New Orleans,101.5,113.5,68.0,332
+Jacksonville,103.6,115.7,68.0,333
+Niagara,100.4,112.6,68.0,334
+Robert Morris,98.8,111.1,68.0,334
+Louisiana,96.1,108.9,68.0,336
+Stonehill,100.8,114.2,68.0,337
+Northern Kentucky,99.2,112.8,68.0,338
+UL Monroe,99.6,113.2,68.0,338
+Loyola Maryland,97.2,110.7,68.0,338
+Maryland Eastern Shore,96.3,109.8,68.0,338
+South Carolina Upstate,99.6,113.2,68.0,338
+Weber State,104.8,118.7,68.0,343
+Oakland,103.9,117.9,68.0,344
+Navy,97.8,111.9,68.0,345
+Mississippi Valley State,101.4,115.8,68.0,346
+Norfolk State,101.1,115.6,68.0,347
+Bucknell,100.8,115.4,68.0,348
+UMBC,96.6,111.2,68.0,348
+Southern,100.4,115.1,68.0,350
+Saint Peter's,90.6,105.7,68.0,351
+Mount St. Mary's,96.8,112.4,68.0,352
+Northern Colorado,95.9,111.9,68.0,353
+Texas Southern,97.3,113.7,68.0,354
+Morgan State,96.8,113.1,68.0,354
+Holy Cross,94.3,111.3,68.0,356
+Canisius,98.7,115.8,68.0,356
+NJIT,96.9,114.5,68.0,358
+California Baptist,99.4,117.6,68.0,359
+Eastern Illinois,99.8,119.2,68.0,360
+Rider,99.4,119.3,68.0,361
+Florida A&M,93.7,115.4,68.0,362
+Alcorn State,95.5,118.3,68.0,363
+Detroit Mercy,99.0,122.6,68.0,364
+Arkansas-Pine Bluff,90.3,121.5,68.0,365
