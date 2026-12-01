@@ -1,15 +1,12 @@
 pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
-2026-11-30T19:44-05:00,Mon 11/30 8:15 PM,CAR Panthers,TB Buccaneers,401873094,29,3.0,3.5,43.5,43.5,first pull 11-25 0909,3.5,44.5,CAR Panthers +3.5,43,48,57,52,96,75,60,50,,,KEY 3; PUB Over 75%; SHARP Over +21,4
-2026-11-30T19:44-05:00,Thu 12/3 8:15 PM,KC Chiefs,LA Rams,,,,,,,,,,KC Chiefs -2.5,79,57,21,43,65,84,86,67,,,SHARP KC Chiefs -2.5 +22; PUB Over 84%; SHARP Under +19,5
-2026-11-30T19:44-05:00,Sun 12/6 1:00 PM,DET Lions,ATL Falcons,,,,,,,,,,DET Lions -5.5,90,88,10,12,100,100,97,96,,,PUB DET Lions -5.5 88%,1
-2026-11-30T19:44-05:00,Sun 12/6 1:00 PM,SF 49ers,NY Giants,,,,,,,,,,SF 49ers -6,98,68,2,32,100,100,80,84,,,PUB SF 49ers -6 68%; SHARP SF 49ers -6 +30,3
-2026-11-30T19:44-05:00,Sun 12/6 1:00 PM,GB Packers,NO Saints,,,,,,,,,,GB Packers -7,97,72,3,28,19,80,83,92,,,PUB GB Packers -7 72%; SHARP GB Packers -7 +25; PUB Over 80%; SHARP Under +61,6
-2026-11-30T19:44-05:00,Sun 12/6 1:00 PM,JAX Jaguars,CHI Bears,,,,,,,,,,JAX Jaguars +3.5,26,29,74,71,100,100,58,29,,,PUB CHI Bears -3.5 71%,1
-2026-11-30T19:44-05:00,Sun 12/6 1:00 PM,WAS Commanders,TEN Titans,,,,,,,,,,WAS Commanders -5.5,98,74,2,26,72,33,89,92,,,PUB WAS Commanders -5.5 74%; SHARP WAS Commanders -5.5 +24; PUB Under 67%; SHARP Over +39,6
-2026-11-30T19:44-05:00,Sun 12/6 1:00 PM,CIN Bengals,CLE Browns,,,,,,,,,,CIN Bengals -7,55,68,45,32,100,100,85,88,,,PUB CIN Bengals -7 68%,1
-2026-11-30T19:44-05:00,Sun 12/6 1:00 PM,MIA Dolphins,DEN Broncos,,,,,,,,,,MIA Dolphins +14.5,5,54,95,46,4,67,26,11,,,SHARP DEN Broncos -14.5 +49; PUB Over 67%; SHARP Under +63,5
-2026-11-30T19:44-05:00,Sun 12/6 1:00 PM,LA Chargers,TB Buccaneers,,,,,,,,,,LA Chargers +6.5,1,5,99,95,6,50,5,5,,,PUB TB Buccaneers -6.5 95%; SHARP Under +44,3
-2026-11-30T19:44-05:00,Sun 12/6 4:05 PM,PHI Eagles,ARI Cardinals,,,,,,,,,,PHI Eagles -4.5,91,69,9,31,100,100,88,92,,,PUB PHI Eagles -4.5 69%; SHARP PHI Eagles -4.5 +22,3
-2026-11-30T19:44-05:00,Sun 12/6 4:25 PM,BUF Bills,NE Patriots,,,,,,,,,,BUF Bills -9.5,55,29,45,71,30,69,41,58,,,PUB NE Patriots +9.5 71%; SHARP BUF Bills -9.5 +26; PUB Over 69%; SHARP Under +39,6
-2026-11-30T19:44-05:00,Sun 12/6 4:25 PM,CAR Panthers,MIN Vikings,,,,,,,,,,CAR Panthers +6.5,0,0,100,100,0,0,2,2,,,THIN spread sample,0
-2026-11-30T19:44-05:00,Sun 12/6 8:20 PM,HOU Texans,PIT Steelers,,,,,,,,,,HOU Texans -3,92,59,8,41,7,70,28,69,,,SHARP HOU Texans -3 +33; PUB Over 70%; SHARP Under +63,5
+2026-11-30T22:41-05:00,Thu 12/3 8:15 PM,KC Chiefs,LA Rams,,,,,,,,,,KC Chiefs -2.5,77,56,23,44,72,87,85,68,,,SHARP KC Chiefs -2.5 +21; PUB Over 87%; SHARP Under +15,5
+2026-11-30T22:41-05:00,Sun 12/6 1:00 PM,DET Lions,ATL Falcons,,,,,,,,,,DET Lions -5.5,91,89,9,11,100,100,83,95,,,PUB DET Lions -5.5 89%,1
+2026-11-30T22:41-05:00,Sun 12/6 1:00 PM,SF 49ers,NY Giants,,,,,,,,,,SF 49ers -6,97,72,3,28,100,100,80,85,,,PUB SF 49ers -6 72%; SHARP SF 49ers -6 +25,3
+2026-11-30T22:41-05:00,Sun 12/6 1:00 PM,GB Packers,NO Saints,,,,,,,,,,GB Packers -7,88,75,12,25,19,67,84,93,,,PUB GB Packers -7 75%; PUB Over 67%; SHARP Under +48,4
+2026-11-30T22:41-05:00,Sun 12/6 1:00 PM,JAX Jaguars,CHI Bears,,,,,,,,,,JAX Jaguars +3.5,27,31,73,69,100,100,47,31,,,PUB CHI Bears -3.5 69%,1
+2026-11-30T22:41-05:00,Sun 12/6 1:00 PM,WAS Commanders,TEN Titans,,,,,,,,,,WAS Commanders -5.5,93,77,7,23,73,50,88,88,,,PUB WAS Commanders -5.5 77%; SHARP WAS Commanders -5.5 +16; SHARP Over +23,5
+2026-11-30T22:41-05:00,Sun 12/6 1:00 PM,CIN Bengals,CLE Browns,,,,,,,,,,CIN Bengals -7,59,74,41,26,100,100,86,91,,,PUB CIN Bengals -7 74%; SHARP CLE Browns +7 +15,3
+2026-11-30T22:41-05:00,Sun 12/6 1:00 PM,MIA Dolphins,DEN Broncos,,,,,,,,,,MIA Dolphins +14.5,5,54,95,46,4,67,29,10,,,SHARP DEN Broncos -14.5 +49; PUB Over 67%; SHARP Under +63,5
+2026-11-30T22:41-05:00,Sun 12/6 4:05 PM,PHI Eagles,ARI Cardinals,,,,,,,,,,PHI Eagles -4.5,91,72,9,28,100,100,86,88,,,PUB PHI Eagles -4.5 72%; SHARP PHI Eagles -4.5 +19,3
+2026-11-30T22:41-05:00,Sun 12/6 4:25 PM,BUF Bills,NE Patriots,,,,,,,,,,BUF Bills -9.5,53,30,47,70,38,71,55,59,,,PUB NE Patriots +9.5 70%; SHARP BUF Bills -9.5 +23; PUB Over 71%; SHARP Under +33,6
+2026-11-30T22:41-05:00,Sun 12/6 8:20 PM,HOU Texans,PIT Steelers,,,,,,,,,,HOU Texans -3,93,65,7,35,7,70,30,65,,,PUB HOU Texans -3 65%; SHARP HOU Texans -3 +28; PUB Over 70%; SHARP Under +63,6
