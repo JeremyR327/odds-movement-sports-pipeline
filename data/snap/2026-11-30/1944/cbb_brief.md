@@ -1,0 +1,35 @@
+# CBB model brief — 2026-11-30 (pulled 19:44 ET)
+
+All numbers are the HOME team's margin (+ = home favored). Edge = fair minus current line; Model flags (Tier 2-3 only): EDGE = edge 3.0-5 pts, CHECK = 5+ (verify names/rosters first). Fair = market weight x opener + the rest x model consensus. MKT = market read from the DraftKings line path + DK splits (RLM, or sharp money with a same-way move); TOTAL = market read on the total (RLM, or sharp money with a same-way move of 1+); FADE = home favorite of 7+ (tracked, not a model call).
+Sources: espn ok 15 games · espn_lines 6/6 priced games have ESPN's DraftKings opener · torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams · tr ok 365 teams (2026-11-30 1529) · bpi ok 365 teams · DK splits ok 29 games, pulled 19:44
+
+## Tier 1 market board (both teams top-100: read the market, not the models)
+
+| Game (ET) | Site | Open→now | Total open→now | DK spr h/b (away) | Market | MKT flag | Cons / Fair · TR proj (info) |
+|---|---|---|---|---|---|---|---|
+| no Tier 1 games with a line | | | | | | | |
+
+## Context flags (tracked on CLV, not bets): LAG · FIRST-MOVE · ROT · FAT · ALT
+
+LAG = FanDuel/Novig 1+ pt off the market (median of Pinnacle, DK, BetOnline, LowVig). FIRST-MOVE = 1.5+ off the DK opener before 10 AM. ROT = a core player (24+ min avg) sat or played under half his minutes last game. FAT = B2B / 3-in-4 / 3rd+ straight road game. ALT = home team at altitude.
+
+Books: ok 53 games, pulled 19:44 · Context: ok 1157 box scores in view (0 fetched this run, 0 still to backfill), 527 teams
+
+| Game (ET) | Tier | Open→now (DK) | PIN / FD / NOV | DK h/b | Flags |
+|---|---|---|---|---|---|
+| Montana State @ South Dakota 8:00 PM | 3 | -4.5→-4.5 | -5.0 / -5.5 / -4.5 | 64/55 | LAG FD South Dakota +5.5 vs MKT +4.5 · ROT Montana State: Cavin Holden 11 min (avg 32) 11-25, Jeremiah Davis 10 min (avg 26) 11-25, Jed Miller 10 min (avg 30) 11-25; ROT South Dakota: Kajus Kublickas 6 min (avg 27) 11-27 |
+| Lindenwood @ Missouri State 8:00 PM | 3 | +9.5→+8.5 | +8.0 / +8.5 / — | 1/28 | FAT Lindenwood ROAD3in7 |
+| Western Illinois @ Houston Christian 8:00 PM | 3 | +14.5→+13.5 | +13.5 / +13.5 / +13.5 | 6/47 | ROT Western Illinois: Daivion Traylor DNP (avg 27) 11-28 |
+
+## All games (flags first)
+
+| Game (ET) | Site | Tier | Line src | Open→now | Total open→now | Torvik | TR | BPI | Cons | Fair | Edge | To model | DK h/b | Flag | MKT | TOTAL | FADE |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Western Illinois @ Houston Christian 8:00 PM | H | 3 | ESPN/Draft Kings open+now | +14.5→+13.5 | 135.5→135.5 | +11.0 | +40.4 | +10.0 | +20.8 | +17.7 | +4.2 | no | 6/47 | — | RLM Western Illinois (+14.5→+13.5) | SLOW | FADE home fav |
+| Washington State @ Murray State 8:00 PM | H | 2 | ESPN/Draft Kings open+now | +9.5→+11.5 | 156.5→158.5 | +9.0 | +10.1 | +9.0 | +9.4 | +9.5 | -2.0 | no | 58/48 | — | — | TOTAL-MKT SHARP Over +15 · CLASH | FADE home fav |
+| Lindenwood @ Missouri State 8:00 PM | H | 3 | ESPN/Draft Kings open+now | +9.5→+8.5 | 141.5→138.5 | +7.7 | +5.5 | +2.5 | +4.6 | +7.0 | -1.5 | yes | 1/28 | — | RLM Lindenwood (+9.5→+8.5) | TOTAL-MKT RLM Under (141.5→138.5, 47% of bets) + SHARP Under +28 + STEAM 3 · CLASH | FADE home fav |
+| Montana @ Arizona State 9:00 PM | H | 3 | ESPN/Draft Kings open+now | +23.5→+21.5 | 140.5→142.5 | +10.6 | +16.1 | +13.7 | +13.9 | +18.7 | -2.8 | yes | 71/70 | — | — | — | FADE home fav |
+| Montana State @ South Dakota 8:00 PM | H | 3 | ESPN/Draft Kings open+now | -4.5→-4.5 | 146.5→146.5 | -5.6 | -7.5 | -8.2 | -7.5 | -6.0 | -1.5 | — | 64/55 | — | — | — | — |
+| Chicago State @ Evansville 8:00 PM | H | 3 | ESPN/Draft Kings open+now | +7.5→+8.5 | 132.5→134.5 | +9.2 | +8.8 | +7.0 | +8.1 | +7.8 | -0.7 | yes | 24/48 | — | — | SLOW | FADE home fav |
+
+0 games had no line yet; they are in slate.csv only.
