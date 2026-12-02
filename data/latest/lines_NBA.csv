@@ -1,105 +1,15 @@
 pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
-2026-12-01T09:09-05:00,401910068,Tue 12-01 07:00 PM,Indiana Pacers,Cleveland Cavaliers,IND,CLE,Draft Kings,5.5,3.5,-120.0,237.5,237.5,133.0,130.0,-158.0,-155.0,,11,5,5.5,ok
-2026-12-01T09:09-05:00,401910069,Tue 12-01 07:00 PM,Memphis Grizzlies,Philadelphia 76ers,MEM,PHI,Draft Kings,5.5,5.5,-114.0,228.5,226.5,173.0,180.0,-208.0,-217.0,,29,20,5.5,ok
-2026-12-01T09:09-05:00,401910070,Tue 12-01 07:30 PM,Atlanta Hawks,Miami Heat,ATL,MIA,Draft Kings,3.5,1.5,-106.0,236.5,235.5,124.0,105.0,-147.0,-125.0,,1,14,3.5,ok
-2026-12-01T09:09-05:00,401910071,Tue 12-01 08:00 PM,New York Knicks,Chicago Bulls,NY,CHI,Draft Kings,-9.5,-7.5,-118.0,219.5,222.5,-335.0,-324.0,269.0,261.0,,18,4,-9.5,ok
-2026-12-01T09:09-05:00,401910072,Tue 12-01 08:30 PM,Toronto Raptors,Houston Rockets,TOR,HOU,Draft Kings,7.5,5.5,-105.0,220.5,216.5,217.0,184.0,-264.0,-222.0,,28,10,7.5,ok
-2026-12-01T09:09-05:00,401910073,Tue 12-01 09:00 PM,LA Clippers,Phoenix Suns,LAC,PHX,Draft Kings,6.5,6.5,-108.0,221.5,222.5,182.0,202.0,-219.0,-245.0,,12,21,6.5,ok
-2026-12-01T09:09-05:00,401910075,Tue 12-01 10:00 PM,Utah Jazz,Golden State Warriors,UTAH,GS,Draft Kings,4.5,4.5,-116.0,215.5,216.5,141.0,155.0,-167.0,-185.0,,26,9,4.5,ok
-2026-12-01T09:09-05:00,401910074,Tue 12-01 11:00 PM,Minnesota Timberwolves,Portland Trail Blazers,MIN,POR,Draft Kings,3.5,2.5,-105.0,221.5,216.5,119.0,119.0,-141.0,-141.0,,16,22,3.5,ok
-2026-12-01T09:09-05:00,401910076,Wed 12-02 07:00 PM,Memphis Grizzlies,Detroit Pistons,MEM,DET,,,,,,,,,,,,29,8,,no_spread
-2026-12-01T09:09-05:00,401910077,Wed 12-02 07:00 PM,Denver Nuggets,Philadelphia 76ers,DEN,PHI,,,,,,,,,,,,7,20,,no_spread
-2026-12-01T09:09-05:00,401910078,Wed 12-02 07:30 PM,Charlotte Hornets,Boston Celtics,CHA,BOS,,,,,,,,,,,,30,2,,no_spread
-2026-12-01T09:09-05:00,401910079,Wed 12-02 08:00 PM,Orlando Magic,Dallas Mavericks,ORL,DAL,,,,,,,,,,,,19,6,,no_spread
-2026-12-01T09:09-05:00,401910080,Wed 12-02 08:00 PM,New York Knicks,Milwaukee Bucks,NY,MIL,,,,,,,,,,,,18,15,,no_spread
-2026-12-01T09:09-05:00,401910081,Wed 12-02 08:00 PM,Los Angeles Lakers,New Orleans Pelicans,LAL,NO,,,,,,,,,,,,13,3,,no_spread
-2026-12-01T09:09-05:00,401910082,Wed 12-02 08:00 PM,Brooklyn Nets,Oklahoma City Thunder,BKN,OKC,,,,,,,,,,,,17,25,,no_spread
-2026-12-01T09:09-05:00,401910085,Wed 12-02 08:00 PM,Indiana Pacers,Atlanta Hawks,IND,ATL,,,,,,,,,,,,11,1,,no_spread
-2026-12-01T09:09-05:00,401910088,Wed 12-02 08:00 PM,Toronto Raptors,San Antonio Spurs,TOR,SA,,,,,,,,,,,,28,24,,no_spread
-2026-12-01T09:09-05:00,401910083,Wed 12-02 09:00 PM,Sacramento Kings,Phoenix Suns,SAC,PHX,,,,,,,,,,,,23,21,,no_spread
-2026-12-01T09:09-05:00,401910084,Wed 12-02 10:30 PM,Minnesota Timberwolves,LA Clippers,MIN,LAC,,,,,,,,,,,,16,12,,no_spread
-2026-12-01T12:39-05:00,401910068,Tue 12-01 07:00 PM,Indiana Pacers,Cleveland Cavaliers,IND,CLE,Draft Kings,5.5,3.5,-111.0,237.5,238.5,133.0,131.0,-158.0,-155.0,,11,5,5.5,ok
-2026-12-01T12:39-05:00,401910069,Tue 12-01 07:00 PM,Memphis Grizzlies,Philadelphia 76ers,MEM,PHI,Draft Kings,5.5,3.5,-102.0,228.5,225.5,173.0,150.0,-208.0,-179.0,,29,20,5.5,ok
-2026-12-01T12:39-05:00,401910070,Tue 12-01 07:30 PM,Atlanta Hawks,Miami Heat,ATL,MIA,Draft Kings,3.5,1.5,-110.0,236.5,233.5,124.0,100.0,-147.0,-119.0,,1,14,3.5,ok
-2026-12-01T12:39-05:00,401910071,Tue 12-01 08:00 PM,New York Knicks,Chicago Bulls,NY,CHI,Draft Kings,-9.5,-8.5,-108.0,219.5,221.5,-335.0,-324.0,269.0,261.0,,18,4,-9.5,ok
-2026-12-01T12:39-05:00,401910072,Tue 12-01 08:30 PM,Toronto Raptors,Houston Rockets,TOR,HOU,Draft Kings,7.5,5.5,-105.0,220.5,214.5,217.0,180.0,-264.0,-217.0,,28,10,7.5,ok
-2026-12-01T12:39-05:00,401910073,Tue 12-01 09:00 PM,LA Clippers,Phoenix Suns,LAC,PHX,Draft Kings,6.5,6.5,-108.0,221.5,222.5,182.0,206.0,-219.0,-249.0,,12,21,6.5,ok
-2026-12-01T12:39-05:00,401910075,Tue 12-01 10:00 PM,Utah Jazz,Golden State Warriors,UTAH,GS,Draft Kings,4.5,4.5,-116.0,215.5,215.5,141.0,155.0,-167.0,-185.0,,26,9,4.5,ok
-2026-12-01T12:39-05:00,401910074,Tue 12-01 11:00 PM,Minnesota Timberwolves,Portland Trail Blazers,MIN,POR,Draft Kings,3.5,2.5,-115.0,221.5,215.5,119.0,110.0,-141.0,-130.0,,16,22,3.5,ok
-2026-12-01T12:39-05:00,401910076,Wed 12-02 07:00 PM,Memphis Grizzlies,Detroit Pistons,MEM,DET,,,,,,,,,,,,29,8,,no_spread
-2026-12-01T12:39-05:00,401910077,Wed 12-02 07:00 PM,Denver Nuggets,Philadelphia 76ers,DEN,PHI,,,,,,,,,,,,7,20,,no_spread
-2026-12-01T12:39-05:00,401910078,Wed 12-02 07:30 PM,Charlotte Hornets,Boston Celtics,CHA,BOS,,,,,,,,,,,,30,2,,no_spread
-2026-12-01T12:39-05:00,401910079,Wed 12-02 08:00 PM,Orlando Magic,Dallas Mavericks,ORL,DAL,,,,,,,,,,,,19,6,,no_spread
-2026-12-01T12:39-05:00,401910080,Wed 12-02 08:00 PM,New York Knicks,Milwaukee Bucks,NY,MIL,,,,,,,,,,,,18,15,,no_spread
-2026-12-01T12:39-05:00,401910081,Wed 12-02 08:00 PM,Los Angeles Lakers,New Orleans Pelicans,LAL,NO,,,,,,,,,,,,13,3,,no_spread
-2026-12-01T12:39-05:00,401910082,Wed 12-02 08:00 PM,Brooklyn Nets,Oklahoma City Thunder,BKN,OKC,,,,,,,,,,,,17,25,,no_spread
-2026-12-01T12:39-05:00,401910085,Wed 12-02 08:00 PM,Indiana Pacers,Atlanta Hawks,IND,ATL,,,,,,,,,,,,11,1,,no_spread
-2026-12-01T12:39-05:00,401910088,Wed 12-02 08:00 PM,Toronto Raptors,San Antonio Spurs,TOR,SA,,,,,,,,,,,,28,24,,no_spread
-2026-12-01T12:39-05:00,401910083,Wed 12-02 09:00 PM,Sacramento Kings,Phoenix Suns,SAC,PHX,,,,,,,,,,,,23,21,,no_spread
-2026-12-01T12:39-05:00,401910084,Wed 12-02 10:30 PM,Minnesota Timberwolves,LA Clippers,MIN,LAC,,,,,,,,,,,,16,12,,no_spread
-2026-12-01T15:29-05:00,401910068,Tue 12-01 07:00 PM,Indiana Pacers,Cleveland Cavaliers,IND,CLE,DraftKings,5.5,3.5,-111.0,237.5,238.5,133.0,136.0,-158.0,-161.0,,11,5,5.5,ok
-2026-12-01T15:29-05:00,401910069,Tue 12-01 07:00 PM,Memphis Grizzlies,Philadelphia 76ers,MEM,PHI,DraftKings,5.5,4.5,-116.0,228.5,225.5,173.0,150.0,-208.0,-179.0,,29,20,5.5,ok
-2026-12-01T15:29-05:00,401910070,Tue 12-01 07:30 PM,Atlanta Hawks,Miami Heat,ATL,MIA,DraftKings,3.5,4.5,-118.0,236.5,235.5,124.0,143.0,-147.0,-170.0,,1,14,3.5,ok
-2026-12-01T15:29-05:00,401910071,Tue 12-01 08:00 PM,New York Knicks,Chicago Bulls,NY,CHI,DraftKings,-9.5,-8.5,-108.0,219.5,221.5,-335.0,-324.0,269.0,261.0,,18,4,-9.5,ok
-2026-12-01T15:29-05:00,401910072,Tue 12-01 08:30 PM,Toronto Raptors,Houston Rockets,TOR,HOU,DraftKings,7.5,6.5,-115.0,220.5,214.5,217.0,189.0,-264.0,-228.0,,28,10,7.5,ok
-2026-12-01T15:29-05:00,401910073,Tue 12-01 09:00 PM,LA Clippers,Phoenix Suns,LAC,PHX,DraftKings,6.5,6.5,-108.0,221.5,222.5,182.0,206.0,-219.0,-249.0,,12,21,6.5,ok
-2026-12-01T15:29-05:00,401910075,Tue 12-01 10:00 PM,Utah Jazz,Golden State Warriors,UTAH,GS,DraftKings,4.5,4.5,-116.0,215.5,216.5,141.0,155.0,-167.0,-185.0,,26,9,4.5,ok
-2026-12-01T15:29-05:00,401910074,Tue 12-01 11:00 PM,Minnesota Timberwolves,Portland Trail Blazers,MIN,POR,DraftKings,3.5,2.5,-115.0,221.5,217.5,119.0,114.0,-141.0,-135.0,,16,22,3.5,ok
-2026-12-01T15:29-05:00,401910076,Wed 12-02 07:00 PM,Memphis Grizzlies,Detroit Pistons,MEM,DET,,,,,,,,,,,,29,8,,no_spread
-2026-12-01T15:29-05:00,401910077,Wed 12-02 07:00 PM,Denver Nuggets,Philadelphia 76ers,DEN,PHI,,,,,,,,,,,,7,20,,no_spread
-2026-12-01T15:29-05:00,401910078,Wed 12-02 07:30 PM,Charlotte Hornets,Boston Celtics,CHA,BOS,,,,,,,,,,,,30,2,,no_spread
-2026-12-01T15:29-05:00,401910079,Wed 12-02 08:00 PM,Orlando Magic,Dallas Mavericks,ORL,DAL,,,,,,,,,,,,19,6,,no_spread
-2026-12-01T15:29-05:00,401910080,Wed 12-02 08:00 PM,New York Knicks,Milwaukee Bucks,NY,MIL,,,,,,,,,,,,18,15,,no_spread
-2026-12-01T15:29-05:00,401910081,Wed 12-02 08:00 PM,Los Angeles Lakers,New Orleans Pelicans,LAL,NO,,,,,,,,,,,,13,3,,no_spread
-2026-12-01T15:29-05:00,401910082,Wed 12-02 08:00 PM,Brooklyn Nets,Oklahoma City Thunder,BKN,OKC,,,,,,,,,,,,17,25,,no_spread
-2026-12-01T15:29-05:00,401910085,Wed 12-02 08:00 PM,Indiana Pacers,Atlanta Hawks,IND,ATL,,,,,,,,,,,,11,1,,no_spread
-2026-12-01T15:29-05:00,401910088,Wed 12-02 08:00 PM,Toronto Raptors,San Antonio Spurs,TOR,SA,,,,,,,,,,,,28,24,,no_spread
-2026-12-01T15:29-05:00,401910083,Wed 12-02 09:00 PM,Sacramento Kings,Phoenix Suns,SAC,PHX,,,,,,,,,,,,23,21,,no_spread
-2026-12-01T15:29-05:00,401910084,Wed 12-02 10:30 PM,Minnesota Timberwolves,LA Clippers,MIN,LAC,,,,,,,,,,,,16,12,,no_spread
-2026-12-01T17:39-05:00,401910068,Tue 12-01 07:00 PM,Indiana Pacers,Cleveland Cavaliers,IND,CLE,DraftKings,5.5,2.5,-110.0,237.5,235.5,133.0,119.0,-158.0,-141.0,,11,5,5.5,ok
-2026-12-01T17:39-05:00,401910069,Tue 12-01 07:00 PM,Memphis Grizzlies,Philadelphia 76ers,MEM,PHI,DraftKings,5.5,3.5,-106.0,228.5,224.5,173.0,145.0,-208.0,-173.0,,29,20,5.5,ok
-2026-12-01T17:39-05:00,401910070,Tue 12-01 07:30 PM,Atlanta Hawks,Miami Heat,ATL,MIA,DraftKings,3.5,3.5,-103.0,236.5,235.5,124.0,143.0,-147.0,-170.0,,1,14,3.5,ok
-2026-12-01T17:39-05:00,401910071,Tue 12-01 08:00 PM,New York Knicks,Chicago Bulls,NY,CHI,DraftKings,-9.5,-8.5,-108.0,219.5,221.5,-335.0,-324.0,269.0,261.0,,18,4,-9.5,ok
-2026-12-01T17:39-05:00,401910072,Tue 12-01 08:30 PM,Toronto Raptors,Houston Rockets,TOR,HOU,DraftKings,7.5,6.5,-115.0,220.5,214.5,217.0,189.0,-264.0,-228.0,,28,10,7.5,ok
-2026-12-01T17:39-05:00,401910073,Tue 12-01 09:00 PM,LA Clippers,Phoenix Suns,LAC,PHX,DraftKings,6.5,6.5,-110.0,221.5,222.5,182.0,205.0,-219.0,-249.0,,12,21,6.5,ok
-2026-12-01T17:39-05:00,401910075,Tue 12-01 10:00 PM,Utah Jazz,Golden State Warriors,UTAH,GS,DraftKings,4.5,4.5,-116.0,215.5,216.5,141.0,155.0,-167.0,-185.0,,26,9,4.5,ok
-2026-12-01T17:39-05:00,401910074,Tue 12-01 11:00 PM,Minnesota Timberwolves,Portland Trail Blazers,MIN,POR,DraftKings,3.5,2.5,-115.0,221.5,216.5,119.0,114.0,-141.0,-135.0,,16,22,3.5,ok
-2026-12-01T17:39-05:00,401910076,Wed 12-02 07:00 PM,Memphis Grizzlies,Detroit Pistons,MEM,DET,,,,,,,,,,,,29,8,,no_spread
-2026-12-01T17:39-05:00,401910077,Wed 12-02 07:00 PM,Denver Nuggets,Philadelphia 76ers,DEN,PHI,,,,,,,,,,,,7,20,,no_spread
-2026-12-01T17:39-05:00,401910078,Wed 12-02 07:30 PM,Charlotte Hornets,Boston Celtics,CHA,BOS,,,,,,,,,,,,30,2,,no_spread
-2026-12-01T17:39-05:00,401910079,Wed 12-02 08:00 PM,Orlando Magic,Dallas Mavericks,ORL,DAL,,,,,,,,,,,,19,6,,no_spread
-2026-12-01T17:39-05:00,401910080,Wed 12-02 08:00 PM,New York Knicks,Milwaukee Bucks,NY,MIL,,,,,,,,,,,,18,15,,no_spread
-2026-12-01T17:39-05:00,401910081,Wed 12-02 08:00 PM,Los Angeles Lakers,New Orleans Pelicans,LAL,NO,,,,,,,,,,,,13,3,,no_spread
-2026-12-01T17:39-05:00,401910082,Wed 12-02 08:00 PM,Brooklyn Nets,Oklahoma City Thunder,BKN,OKC,,,,,,,,,,,,17,25,,no_spread
-2026-12-01T17:39-05:00,401910085,Wed 12-02 08:00 PM,Indiana Pacers,Atlanta Hawks,IND,ATL,,,,,,,,,,,,11,1,,no_spread
-2026-12-01T17:39-05:00,401910088,Wed 12-02 08:00 PM,Toronto Raptors,San Antonio Spurs,TOR,SA,,,,,,,,,,,,28,24,,no_spread
-2026-12-01T17:39-05:00,401910083,Wed 12-02 09:00 PM,Sacramento Kings,Phoenix Suns,SAC,PHX,,,,,,,,,,,,23,21,,no_spread
-2026-12-01T17:39-05:00,401910084,Wed 12-02 10:30 PM,Minnesota Timberwolves,LA Clippers,MIN,LAC,,,,,,,,,,,,16,12,,no_spread
-2026-12-01T19:44-05:00,401910071,Tue 12-01 08:00 PM,New York Knicks,Chicago Bulls,NY,CHI,Draft Kings,-9.5,-7.5,-117.0,219.5,220.5,-335.0,-324.0,269.0,261.0,,18,4,-9.5,ok
-2026-12-01T19:44-05:00,401910072,Tue 12-01 08:30 PM,Toronto Raptors,Houston Rockets,TOR,HOU,Draft Kings,7.5,5.5,-105.0,220.5,215.5,217.0,180.0,-264.0,-217.0,,28,10,7.5,ok
-2026-12-01T19:44-05:00,401910073,Tue 12-01 09:00 PM,LA Clippers,Phoenix Suns,LAC,PHX,Draft Kings,6.5,6.5,-111.0,221.5,222.5,182.0,205.0,-219.0,-249.0,,12,21,6.5,ok
-2026-12-01T19:44-05:00,401910075,Tue 12-01 10:00 PM,Utah Jazz,Golden State Warriors,UTAH,GS,Draft Kings,4.5,4.5,-112.0,215.5,216.5,141.0,160.0,-167.0,-191.0,,26,9,4.5,ok
-2026-12-01T19:44-05:00,401910074,Tue 12-01 11:00 PM,Minnesota Timberwolves,Portland Trail Blazers,MIN,POR,Draft Kings,3.5,2.5,-110.0,221.5,217.5,119.0,120.0,-141.0,-142.0,,16,22,3.5,ok
-2026-12-01T19:44-05:00,401910076,Wed 12-02 07:00 PM,Memphis Grizzlies,Detroit Pistons,MEM,DET,,,,,,,,,,,,29,8,,no_spread
-2026-12-01T19:44-05:00,401910077,Wed 12-02 07:00 PM,Denver Nuggets,Philadelphia 76ers,DEN,PHI,,,,,,,,,,,,7,20,,no_spread
-2026-12-01T19:44-05:00,401910078,Wed 12-02 07:30 PM,Charlotte Hornets,Boston Celtics,CHA,BOS,,,,,,,,,,,,30,2,,no_spread
-2026-12-01T19:44-05:00,401910079,Wed 12-02 08:00 PM,Orlando Magic,Dallas Mavericks,ORL,DAL,,,,,,,,,,,,19,6,,no_spread
-2026-12-01T19:44-05:00,401910080,Wed 12-02 08:00 PM,New York Knicks,Milwaukee Bucks,NY,MIL,,,,,,,,,,,,18,15,,no_spread
-2026-12-01T19:44-05:00,401910081,Wed 12-02 08:00 PM,Los Angeles Lakers,New Orleans Pelicans,LAL,NO,,,,,,,,,,,,13,3,,no_spread
-2026-12-01T19:44-05:00,401910082,Wed 12-02 08:00 PM,Brooklyn Nets,Oklahoma City Thunder,BKN,OKC,,,,,,,,,,,,17,25,,no_spread
-2026-12-01T19:44-05:00,401910085,Wed 12-02 08:00 PM,Indiana Pacers,Atlanta Hawks,IND,ATL,,,,,,,,,,,,11,1,,no_spread
-2026-12-01T19:44-05:00,401910088,Wed 12-02 08:00 PM,Toronto Raptors,San Antonio Spurs,TOR,SA,,,,,,,,,,,,28,24,,no_spread
-2026-12-01T19:44-05:00,401910083,Wed 12-02 09:00 PM,Sacramento Kings,Phoenix Suns,SAC,PHX,,,,,,,,,,,,23,21,,no_spread
-2026-12-01T19:44-05:00,401910084,Wed 12-02 10:30 PM,Minnesota Timberwolves,LA Clippers,MIN,LAC,,,,,,,,,,,,16,12,,no_spread
-2026-12-01T22:41-05:00,401910074,Tue 12-01 11:00 PM,Minnesota Timberwolves,Portland Trail Blazers,MIN,POR,Draft Kings,3.5,4.5,-112.0,221.5,219.5,119.0,145.0,-141.0,-173.0,,16,22,3.5,ok
-2026-12-01T22:41-05:00,401910076,Wed 12-02 07:00 PM,Memphis Grizzlies,Detroit Pistons,MEM,DET,,,,,,,,,,,,29,8,,no_spread
-2026-12-01T22:41-05:00,401910077,Wed 12-02 07:00 PM,Denver Nuggets,Philadelphia 76ers,DEN,PHI,,,,,,,,,,,,7,20,,no_spread
-2026-12-01T22:41-05:00,401910078,Wed 12-02 07:30 PM,Charlotte Hornets,Boston Celtics,CHA,BOS,Draft Kings,13.5,13.5,-114.0,204.5,205.5,426.0,454.0,-569.0,-620.0,,30,2,13.5,ok
-2026-12-01T22:41-05:00,401910079,Wed 12-02 08:00 PM,Orlando Magic,Dallas Mavericks,ORL,DAL,Draft Kings,-1.5,1.5,-120.0,220.5,219.5,-109.0,-109.0,-109.0,-109.0,,19,6,-1.5,ok
-2026-12-01T22:41-05:00,401910080,Wed 12-02 08:00 PM,New York Knicks,Milwaukee Bucks,NY,MIL,,,,,,,,,,,,18,15,,no_spread
-2026-12-01T22:41-05:00,401910081,Wed 12-02 08:00 PM,Los Angeles Lakers,New Orleans Pelicans,LAL,NO,,,,,,,,,,,,13,3,,no_spread
-2026-12-01T22:41-05:00,401910082,Wed 12-02 08:00 PM,Brooklyn Nets,Oklahoma City Thunder,BKN,OKC,Draft Kings,11.5,11.5,-110.0,222.5,222.5,373.0,388.0,-486.0,-509.0,,17,25,11.5,ok
-2026-12-01T22:41-05:00,401910085,Wed 12-02 08:00 PM,Indiana Pacers,Atlanta Hawks,IND,ATL,,,,,,,,,,,,11,1,,no_spread
-2026-12-01T22:41-05:00,401910088,Wed 12-02 08:00 PM,Toronto Raptors,San Antonio Spurs,TOR,SA,,,,,,,,,,,,28,24,,no_spread
-2026-12-01T22:41-05:00,401910083,Wed 12-02 09:00 PM,Sacramento Kings,Phoenix Suns,SAC,PHX,,,,,,,,,,,,23,21,,no_spread
-2026-12-01T22:41-05:00,401910084,Wed 12-02 10:30 PM,Minnesota Timberwolves,LA Clippers,MIN,LAC,,,,,,,,,,,,16,12,,no_spread
+2026-12-02T09:09-05:00,401910076,Wed 12-02 07:00 PM,Memphis Grizzlies,Detroit Pistons,MEM,DET,DraftKings,7.5,7.5,-114.0,217.5,216.5,212.0,216.0,-258.0,-263.0,,29,8,7.5,ok
+2026-12-02T09:09-05:00,401910077,Wed 12-02 07:00 PM,Denver Nuggets,Philadelphia 76ers,DEN,PHI,DraftKings,-5.5,-6.5,-113.0,224.5,227.5,-224.0,-237.0,186.0,196.0,,7,20,-5.5,ok
+2026-12-02T09:09-05:00,401910078,Wed 12-02 07:30 PM,Charlotte Hornets,Boston Celtics,CHA,BOS,DraftKings,13.5,12.5,-115.0,204.5,206.5,426.0,448.0,-569.0,-610.0,,30,2,13.5,ok
+2026-12-02T09:09-05:00,401910079,Wed 12-02 08:00 PM,Orlando Magic,Dallas Mavericks,ORL,DAL,DraftKings,-1.5,1.5,-107.0,220.5,218.5,-109.0,-101.0,-109.0,-117.0,,19,6,-1.5,ok
+2026-12-02T09:09-05:00,401910080,Wed 12-02 08:00 PM,New York Knicks,Milwaukee Bucks,NY,MIL,DraftKings,-8.5,-7.5,-115.0,219.5,220.5,-278.0,-310.0,227.0,251.0,,18,15,-8.5,ok
+2026-12-02T09:09-05:00,401910081,Wed 12-02 08:00 PM,Los Angeles Lakers,New Orleans Pelicans,LAL,NO,DraftKings,-9.5,-8.5,-117.0,230.5,229.5,-378.0,-378.0,300.0,299.0,,13,3,-9.5,ok
+2026-12-02T09:09-05:00,401910082,Wed 12-02 08:00 PM,Brooklyn Nets,Oklahoma City Thunder,BKN,OKC,DraftKings,11.5,11.5,-105.0,222.5,222.5,373.0,455.0,-486.0,-620.0,,17,25,11.5,ok
+2026-12-02T09:09-05:00,401910085,Wed 12-02 08:00 PM,Indiana Pacers,Atlanta Hawks,IND,ATL,DraftKings,6.5,6.5,-110.0,230.5,227.5,191.0,196.0,-230.0,-237.0,,11,1,6.5,ok
+2026-12-02T09:09-05:00,401910088,Wed 12-02 08:00 PM,Toronto Raptors,San Antonio Spurs,TOR,SA,DraftKings,12.5,13.5,-112.0,217.5,214.5,426.0,471.0,-569.0,-650.0,,28,24,12.5,ok
+2026-12-02T09:09-05:00,401910083,Wed 12-02 09:00 PM,Sacramento Kings,Phoenix Suns,SAC,PHX,DraftKings,10.5,9.5,-108.0,225.5,223.5,315.0,320.0,-400.0,-408.0,,23,21,10.5,ok
+2026-12-02T09:09-05:00,401910084,Wed 12-02 10:30 PM,Minnesota Timberwolves,LA Clippers,MIN,LAC,DraftKings,-4.5,-5.5,-105.0,216.5,215.5,-200.0,-200.0,167.0,167.0,,16,12,-4.5,ok
+2026-12-02T09:09-05:00,401910086,Thu 12-03 07:30 PM,Washington Wizards,Miami Heat,WSH,MIA,,,,,,,,,,,,27,14,,no_spread
+2026-12-02T09:09-05:00,401910087,Thu 12-03 08:00 PM,Cleveland Cavaliers,Chicago Bulls,CLE,CHI,,,,,,,,,,,,5,4,,no_spread
+2026-12-02T09:09-05:00,401910089,Thu 12-03 10:00 PM,Utah Jazz,Portland Trail Blazers,UTAH,POR,,,,,,,,,,,,26,22,,no_spread
