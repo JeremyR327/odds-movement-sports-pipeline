@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-02",
+  "pulled_et": "2026-12-02T17:44-05:00",
+  "espn": "ok 71 games",
+  "torvik": "ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams",
+  "tr": "ok 365 teams (2026-12-02 1529)",
+  "bpi": "ok 365 teams",
+  "espn_lines": "59/61 priced games have ESPN's DraftKings opener",
+  "cbbd_lines": "skipped: ESPN has DraftKings open + current (saves the CBBD monthly quota)",
+  "dk_splits": "ok 50 games, pulled 17:39",
+  "books": "ok 79 games, pulled 15:33",
+  "context": "ok 1118 box scores in view (0 fetched this run, 0 still to backfill), 518 teams",
+  "check_names": [
+    "Maryland Eastern Shore @ Stony Brook: TR -12.0 vs BPI +15.7",
+    "Detroit Mercy @ Purdue Fort Wayne: TR +30.3 vs BPI +12.0",
+    "Houston Christian @ Louisiana: TR -28.0 vs BPI +1.9"
+  ],
+  "games_written": 63,
+  "with_line": 61,
+  "with_espn_open": 59,
+  "flags": 6,
+  "mkt_flags": 24,
+  "tier1_mkt_flags": 3,
+  "total_flags": 11,
+  "fade_flags": 28,
+  "lag_flags": 4,
+  "early_flags": 0,
+  "rot_flags": 18,
+  "fat_flags": 7,
+  "alt_flags": 3,
+  "unmatched": [
+    "Piedmont Lions @ Western Carolina Catamounts",
+    "Trinity College of Jacksonville Eagles @ Stetson Hatters",
+    "Randall Saints @ Tarleton State Texans",
+    "Haskell Jayhawks @ Tulsa Golden Hurricane",
+    "Eastern Oregon Mountaineers @ Gonzaga Bulldogs"
+  ],
+  "sources": "espn ok 71 games \u00b7 espn_lines 59/61 priced games have ESPN's DraftKings opener \u00b7 torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams \u00b7 tr ok 365 teams (2026-12-02 1529) \u00b7 bpi ok 365 teams",
+  "calibration": {
+    "games": 52,
+    "with_open": 50,
+    "avg_gap_cons_vs_open": 3.03,
+    "avg_gap_cons_vs_close": 2.6,
+    "avg_move_open_to_close": 1.34,
+    "pct_moved_toward_consensus": 69.4,
+    "flagged_games_graded": 3,
+    "flagged_covered": 2
+  },
+  "results": "2026-12-01: 55 finals; 2026-11-13: re-graded for CLV; 2026-11-14: re-graded for CLV; 2026-11-15: re-graded for CLV; 2026-11-16: re-graded for CLV; 2026-11-17: re-graded for CLV; 2026-11-18: re-graded for CLV",
+  "season_graded": 887
+}
