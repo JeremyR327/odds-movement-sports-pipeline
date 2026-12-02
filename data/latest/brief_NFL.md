@@ -1,20 +1,20 @@
-# NFL lines — DraftKings via ESPN, pull 09:09 ET (first pull today 09:09 ET)
+# NFL lines — DraftKings via ESPN, pull 12:39 ET (first pull today 09:09 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 1.5+; KEY = crossed a key number (3/7/10); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Kansas City Chiefs @ Los Angeles Rams | Thu 12-03 08:15 PM | +3.5 → -2.5 → -2.5 | 47.5 → 42.5 → 42.5 | +160 → -130 | -192 → +110 | STEAM away 6; FLIP; TOTAL down 5 |
+| Kansas City Chiefs @ Los Angeles Rams | Thu 12-03 08:15 PM | +3.5 → -2.5 → -2.5 | 47.5 → 42.5 → 42.5 | +160 → -129 | -192 → +109 | STEAM away 6; FLIP; TOTAL down 5 |
 | Detroit Lions @ Atlanta Falcons | Sun 12-06 01:00 PM | -3.5 → -5.5 → -5.5 | 47.5 → 54.5 → 54.5 | -185 → -257 | +154 → +210 | STEAM away 2; TOTAL up 7 |
-| Jacksonville Jaguars @ Chicago Bears | Sun 12-06 01:00 PM | +2.5 → +3.5 → +3.5 | 47.5 → 45.5 → 45.5 | +120 → +156 | -142 → -185 | KEY 3; TOTAL down 2 |
-| Cincinnati Bengals @ Cleveland Browns | Sun 12-06 01:00 PM | -4.5 → -6.5 → -6.5 | 45.5 → 42.5 → 42.5 | -218 → -308 | +180 → +250 | STEAM away 2; TOTAL down 3 |
-| Washington Commanders @ Tennessee Titans | Sun 12-06 01:00 PM | -1.5 → -4.5 → -4.5 | 46.5 → 44.5 → 44.5 | -118 → -224 | -102 → +187 | STEAM away 3; KEY 3; TOTAL down 2 |
-| Green Bay Packers @ New Orleans Saints | Sun 12-06 01:00 PM | -4.5 → -6.5 → -6.5 | 45.5 → 43.5 → 43.5 | -230 → -303 | +190 → +246 | STEAM away 2; TOTAL down 2 |
+| Jacksonville Jaguars @ Chicago Bears | Sun 12-06 01:00 PM | +2.5 → +3.5 → +3.5 | 47.5 → 45.5 → 45.5 | +120 → +154 | -142 → -183 | KEY 3; TOTAL down 2 |
+| Cincinnati Bengals @ Cleveland Browns | Sun 12-06 01:00 PM | -4.5 → -6.5 → -6.5 | 45.5 → 42.5 → 42.5 | -218 → -297 | +180 → +242 | STEAM away 2; TOTAL down 3 |
+| Washington Commanders @ Tennessee Titans | Sun 12-06 01:00 PM | -1.5 → -4.5 → -4.5 | 46.5 → 44.5 → 44.5 | -118 → -226 | -102 → +188 | STEAM away 3; KEY 3; TOTAL down 2 |
+| Green Bay Packers @ New Orleans Saints | Sun 12-06 01:00 PM | -4.5 → -6.5 → -6.5 | 45.5 → 43.5 → 43.5 | -230 → -303 | +190 → +247 | STEAM away 2; TOTAL down 2 |
 | San Francisco 49ers @ New York Giants | Sun 12-06 01:00 PM | -3 → -6.5 → -6.5 | 47.5 → 45.5 → 45.5 | -162 → -287 | +136 → +235 | STEAM away 3.5; KEY 3; TOTAL down 2 |
 | Los Angeles Chargers @ Tampa Bay Buccaneers | Sun 12-06 01:00 PM | -1.5 → +7 → +7 | 46.5 → 40.5 → 40.5 | -125 → +292 | +105 → -365 | STEAM home 8.5; FLIP; TOTAL down 6 |
-| Miami Dolphins @ Denver Broncos | Sun 12-06 04:05 PM | +9.5 → +16.5 → +16.5 | 42.5 → 36.5 → 36.5 | +380 → +1160 | -500 → -2500 | STEAM home 7; KEY 10; TOTAL down 6 |
-| Philadelphia Eagles @ Arizona Cardinals | Sun 12-06 04:05 PM | -8.5 → -4.5 → -4.5 | 43.5 → 38.5 → 38.5 | -425 → -204 | +330 → +171 | STEAM home 4; KEY 7; TOTAL down 5 |
+| Miami Dolphins @ Denver Broncos | Sun 12-06 04:05 PM | +9.5 → +16.5 → +16.5 | 42.5 → 36.5 → 36.5 | +380 → +890 | -500 → -1580 | STEAM home 7; KEY 10; TOTAL down 6 |
+| Philadelphia Eagles @ Arizona Cardinals | Sun 12-06 04:05 PM | -8.5 → -4.5 → -4.5 | 43.5 → 38.5 → 38.5 | -425 → -203 | +330 → +170 | STEAM home 4; KEY 7; TOTAL down 5 |
 | Carolina Panthers @ Minnesota Vikings | Sun 12-06 04:25 PM | +3.5 → +6.5 → +6.5 | 42.5 → 43.5 → 43.5 | +164 → +221 | -198 → -269 | STEAM home 3 |
-| Buffalo Bills @ New England Patriots | Sun 12-06 04:25 PM | +1.5 → -9.5 → -9.5 | 48.5 → 42.5 → 42.5 | -105 → -493 | -115 → +379 | STEAM away 11; FLIP; TOTAL down 6 |
-| Houston Texans @ Pittsburgh Steelers | Sun 12-06 08:20 PM | -1.5 → -2.5 → -2.5 | 41.5 → 39.5 → 39.5 | -118 → -136 | -102 → +116 | TOTAL down 2 |
-| Dallas Cowboys @ Seattle Seahawks | Mon 12-07 08:15 PM | +4.5 → +6.5 → +6.5 | 48.5 → 51.5 → 51.5 | +185 → +243 | -225 → -299 | STEAM home 2; TOTAL up 3 |
+| Buffalo Bills @ New England Patriots | Sun 12-06 04:25 PM | +1.5 → -9.5 → -9.5 | 48.5 → 42.5 → 42.5 | -105 → -520 | -115 → +396 | STEAM away 11; FLIP; TOTAL down 6 |
+| Houston Texans @ Pittsburgh Steelers | Sun 12-06 08:20 PM | -1.5 → -2.5 → -2.5 | 41.5 → 39.5 → 38.5 | -118 → -136 | -102 → +116 | TOTAL down 3; TODAY tot -1 |
+| Dallas Cowboys @ Seattle Seahawks | Mon 12-07 08:15 PM | +4.5 → +6.5 → +6.5 | 48.5 → 51.5 → 51.5 | +185 → +244 | -225 → -300 | STEAM home 2; TOTAL up 3 |
