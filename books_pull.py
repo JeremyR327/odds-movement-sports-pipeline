@@ -33,7 +33,10 @@ BOOKS = ["pinnacle", "draftkings", "fanduel", "novig", "betonlineag", "lowvig", 
 SHORT = {"pinnacle": "PIN", "draftkings": "DK", "fanduel": "FD", "novig": "NOV", "betonlineag": "BOL",
          "lowvig": "LV", "kalshi": "KAL"}
 BET_BOOKS = ["fanduel", "novig"]          # where Jeremy bets: these are checked for lag
-LAG_SPREAD, LAG_TOTAL = 1.0, 1.5
+LAG_SPREAD, LAG_TOTAL = 1.0, 1.5      # number gap needed vs the market (spread, total)
+LAG_EDGE_MIN = 0.75                    # points left after the juice adjustment
+LAG_MAX_SPREAD, LAG_MAX_TOTAL = 3.0, 5.0   # a gap bigger than this is a bad quote (stale/alt line), not a lag
+PTS_PER_PROB = 0.03                    # ~3% cover probability per point in CBB/CFB: converts juice to points
 REF_BOOKS = ["pinnacle", "draftkings", "betonlineag", "lowvig"]   # market reference = median of these
 PRICE_OK = (-160, 140)    # a main line is priced near -110; exchanges post empty books at -9900/-100000
                           # and alternate lines at -1718: anything outside this range is not the market
@@ -95,6 +98,19 @@ def rows_for(events):
     return out
 
 
+def implied(price):
+    p = float(price)
+    return 100 / (p + 100) if p > 0 else -p / (-p + 100)
+
+
+def juice_pts(price):
+    """Points the price costs (+) or gives back (-) vs a standard -110: -120 ~ +0.7, +104 ~ -1.1."""
+    try:
+        return (implied(price) - implied(-110)) / PTS_PER_PROB
+    except (TypeError, ValueError, ZeroDivisionError):
+        return 0.0
+
+
 def lag_flags(by_book):
     """by_book: book -> row. Spreads from the away side: a bigger away number is better for the away bettor."""
     refs = [float(by_book[b]["spread_away"]) for b in REF_BOOKS if by_book.get(b, {}).get("spread_away") is not None]
@@ -102,24 +118,33 @@ def lag_flags(by_book):
     flags, side, line, book_used = [], "", None, ""
     if ref_book:
         ref = median(refs)
+        best = 0.0
         for b in BET_BOOKS:
-            v = by_book.get(b, {}).get("spread_away")
+            r = by_book.get(b, {})
+            v = r.get("spread_away")
             if v is None:
                 continue
             v = float(v)
-            if v - ref >= LAG_SPREAD and (line is None or v - ref > abs(line - ref)):
-                side, line, book_used = "away", v, b
-            elif ref - v >= LAG_SPREAD and (line is None or ref - v > abs(line - ref)):
-                side, line, book_used = "home", v, b
+            raw = abs(v - ref)
+            if raw > LAG_MAX_SPREAD:        # Nov 20: Novig +14.5 vs market +1, +23.5 vs -1.5: junk quotes
+                continue
+            s_ = "away" if v > ref else "home"
+            edge = raw - juice_pts(r.get("spread_away_price" if s_ == "away" else "spread_home_price"))
+            # Needs a real number gap (1+ pt) that the juice doesn't eat (0.75+ pt left). Novig's
+            # near-no-vig prices on the SAME number are cheap juice, not a lag: they'd grade as 0 CLV.
+            if raw >= LAG_SPREAD and edge >= LAG_EDGE_MIN and edge > best:
+                best, side, line, book_used = edge, s_, v, b
         if side:
             k = 1 if side == "away" else -1          # show each side's own number (home -2 vs -3.5)
-            flags.append(f"LAG {SHORT[book_used]} {side} {k * line + 0.0:+g} vs market {k * ref + 0.0:+g}")
+            pr = by_book[book_used].get("spread_away_price" if side == "away" else "spread_home_price")
+            flags.append(f"LAG {SHORT[book_used]} {side} {k * line + 0.0:+g} ({pr}) vs market {k * ref + 0.0:+g}"
+                         f" = {best:.1f} pts after juice")
     trefs = [float(by_book[b]["total"]) for b in REF_BOOKS if by_book.get(b, {}).get("total") is not None]
     if len(trefs) >= 2:
         t = median(trefs)
         for b in BET_BOOKS:
             v = by_book.get(b, {}).get("total")
-            if v is not None and abs(float(v) - t) >= LAG_TOTAL:
+            if v is not None and LAG_TOTAL <= abs(float(v) - t) <= LAG_MAX_TOTAL:
                 flags.append(f"LAG-TOT {SHORT[b]} {'under' if float(v) > t else 'over'} {float(v):g} vs market {t:g}")
     # side/line are the bet: away spread number at the lagging book (away-side convention)
     return flags, side, line, (SHORT[book_used] if book_used else ""), (ref_book or ""), (ref if ref_book else None)

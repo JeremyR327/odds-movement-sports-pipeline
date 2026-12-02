@@ -41,7 +41,7 @@ SLOTS = [
     (7, 4, None, ["cbb"]),          # early CBB read: FIRST-MOVE flags (opener -> before 10 AM)
     (10, 41, None, ["books_cbb", "cbb"]),
     (17, 44, None, ["cbb"]),        # after the 5:39 lines pull; read by the 5:57 PM CBB pre-tip task
-    (19, 44, None, ["lines", "books", "cbb"]),  # last read before the 9 PM tips (lines + DK splits + books + CBB)
+    (19, 44, None, ["lines", "books", "cbb", "cbb_tomorrow"]),   # + tomorrow's CBB preview for the 8:13 PM bets scan  # last read before the 9 PM tips (lines + DK splits + books + CBB)
     (22, 41, None, ["lines", "cbb", "cbb_tomorrow"]),  # closing lines for grading + tomorrow's CBB openers
 ]
 RUN_FOR = timedelta(minutes=int(os.environ.get("LOOP_MINUTES", "330")))

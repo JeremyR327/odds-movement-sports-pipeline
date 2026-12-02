@@ -205,6 +205,7 @@ def espn_games(day):
             "espn_id": str(ev.get("id")), "tip_dt": tip, "tip": tip.strftime("%I:%M %p").lstrip("0"),
             "open_check": open_check,
             "away": a, "home": h, "neutral": bool(comp.get("neutralSite")),
+            "conf_game": bool(comp.get("conferenceCompetition")),
             "espn_book": (odds.get("provider") or {}).get("name", ""),
             "espn_line_home": -sp_now if sp_now is not None else line_home,
             "espn_total": to_now if to_now is not None else odds.get("overUnder"),
@@ -823,6 +824,18 @@ def build_slate(day, games, R, TR, B, lines=None, ctx=None, preview=False):
             k = -1 if s0 == "home" else 1        # each team's own spread: home margin +6 = home -6, away +6
             lag = (f"LAG {bk['lag_book']} {home_s if s0 == 'home' else away_s} {k * lag_line:+.1f} vs "
                    f"{bk['lag_ref']} {k * hm(bk[bk['lag_ref'] + '_spread_away']):+.1f}")
+        # Tracked ideas (Dec 2), graded like the other families, not bets yet:
+        # AWAY-DOG: away team getting 3-10 at a true home game. So far away teams have covered ~55% and
+        # lines drift toward them; graded separately at the night-before number and the morning number.
+        away_dog = "AWAY-DOG" if (not g["neutral"] and cur_h is not None and 3 <= cur_h < 10) else ""
+        # FAST-OVER: the over in games our pace numbers tag FAST (overs 66-47 there through Dec 1).
+        fast_over = "FAST-OVER" if ("FAST" in (pace_tag or "").split() and cur_t not in (None, "")) else ""
+        # PIN-LEAD: Pinnacle 1+ point off DraftKings: bet DraftKings' number toward Pinnacle's side.
+        pin_h = hm(bk.get("PIN_spread_away")) if bk else None
+        pin_lead, pin_side = "", ""
+        if pin_h is not None and cur_h is not None and abs(pin_h - cur_h) >= PIN_LEAD_PTS:
+            pin_side = "home" if pin_h > cur_h else "away"
+            pin_lead = f"PIN-LEAD {home_s if pin_side == 'home' else away_s} (PIN {pin_h:+.1f} vs DK {cur_h:+.1f})"
         out.append({
             "date": day.isoformat(), "tip_et": g["tip"], "espn_id": g["espn_id"],
             "away": g["away"]["school"], "home": g["home"]["school"], "site": "N" if g["neutral"] else "H",
@@ -841,7 +854,10 @@ def build_slate(day, games, R, TR, B, lines=None, ctx=None, preview=False):
             "fat_flag": cx.get("fat_flag", ""), "fat_side": cx.get("fat_side", ""),
             "alt_flag": cx.get("alt_flag", ""), "early_flag": early, "early_side": early_side,
             "lag_flag": lag, "lag_side": lag_side, "lag_line": lag_line,
-            "pin_home_margin": hm(bk.get("PIN_spread_away")) if bk else None,
+            "pin_home_margin": pin_h,
+            "conf_game": "yes" if g.get("conf_game") else "",
+            "away_dog_flag": away_dog, "fast_over_flag": fast_over,
+            "pin_lead_flag": pin_lead, "pin_lead_side": pin_side,
             "fd_home_margin": hm(bk.get("FD_spread_away")) if bk else None,
             "nov_home_margin": hm(bk.get("NOV_spread_away")) if bk else None,
             "pulled_et": NOW.isoformat(timespec="minutes"),
@@ -856,8 +872,18 @@ CLV_FAMILIES = [("edge", "flag", "flag_side", "cur_home_margin"), ("mkt", "mkt_f
                 ("rot", "rot_flag", "rot_side", "cur_home_margin"), ("fat", "fat_flag", "fat_side", "cur_home_margin"),
                 ("alt", "alt_flag", "home", "cur_home_margin"), ("early", "early_flag", "early_side", "cur_home_margin"),
                 # LAG is graded at the lagging book's number (FanDuel/Novig), not DraftKings'
-                ("lag", "lag_flag", "lag_side", "lag_line")]
-FIXED_SIDE = {"fade": "away", "alt": "home"}
+                ("lag", "lag_flag", "lag_side", "lag_line"),
+                # Dec 2 tracked ideas: away dogs at the night-before vs morning number, overs in FAST games,
+                # DraftKings' number toward Pinnacle's side
+                ("away_pm", "away_dog_flag", "away", "cur_home_margin"),
+                ("away_am", "away_dog_flag", "away", "cur_home_margin"),
+                ("fastover", "fast_over_flag", "over", "cur_total"),
+                ("pinlead", "pin_lead_flag", "pin_lead_side", "cur_home_margin")]
+FIXED_SIDE = {"fade": "away", "alt": "home", "away_pm": "away", "away_am": "away", "fastover": "over"}
+PIN_LEAD_PTS = 1.0
+LAG_MAX = 3.0                    # a LAG number this far off DraftKings is a bad quote, never graded
+LAG_GRADED_FROM = "2026-11-21"   # Nov 20 LAG flags came from the unfiltered first books pull
+SUSPECT_TOTAL = 40.0             # a final this far from the closing total is checked by hand, not graded
 
 
 def clv_pts(side, bet_line, close_line):
@@ -869,17 +895,43 @@ def clv_pts(side, bet_line, close_line):
     return round(d if side in ("home", "over") else -d, 1) + 0.0
 
 
+def derive_flags(r):
+    """The Dec 2 tracked ideas, rebuilt from columns every slate already has, so older slates are graded too."""
+    num = lambda k: float(r[k]) if r.get(k) not in (None, "", "None") else None
+    cur, pin = num("cur_home_margin"), num("pin_home_margin")
+    out = {}
+    if r.get("site") == "H" and cur is not None and 3 <= cur < 10:
+        out["away_dog_flag"] = "AWAY-DOG"
+    if "FAST" in (r.get("pace_tag") or "").split() and num("cur_total") is not None:
+        out["fast_over_flag"] = "FAST-OVER"
+    if pin is not None and cur is not None and abs(pin - cur) >= PIN_LEAD_PTS:
+        out["pin_lead_flag"], out["pin_lead_side"] = "PIN-LEAD", ("home" if pin > cur else "away")
+    return out
+
+
 def first_flags(slate_rows):
     """espn_id -> {family: (side, line, pulled_et)} at the FIRST snapshot each family fired (no hindsight)."""
     first = {}
     for r in slate_rows:                                  # oldest files first
         f = first.setdefault(r["espn_id"], {})
+        derived = derive_flags(r)
         for fam, col, side_col, line_col in CLV_FAMILIES:
-            if fam in f or not r.get(col):
+            if fam in f or not (r.get(col) or derived.get(col)):
                 continue
             if fam == "edge" and not str(r[col]).startswith("EDGE"):
                 continue
-            side = FIXED_SIDE.get(fam) or r.get(side_col, "")
+            pulled_day = str(r.get("pulled_et", ""))[:10]
+            if fam == "away_pm" and not (pulled_day and pulled_day < r.get("date", "")):
+                continue                  # night-before snapshot only
+            if fam == "away_am" and pulled_day != r.get("date", ""):
+                continue                  # first game-day snapshot
+            if fam == "lag":
+                try:
+                    if r.get("date", "") < LAG_GRADED_FROM or abs(float(r[line_col]) - float(r["cur_home_margin"])) > LAG_MAX:
+                        continue
+                except (TypeError, ValueError, KeyError):
+                    continue
+            side = FIXED_SIDE.get(fam) or r.get(side_col, "") or derived.get(side_col, "")
             try:
                 line = float(r[line_col])
             except (TypeError, ValueError, KeyError):
@@ -905,8 +957,15 @@ def build_results(day, games, slate_rows):
         num = lambda k: float(r[k]) if r.get(k) not in (None, "", "None") else None
         close, cons, opn = num("cur_home_margin"), num("consensus_home_margin"), num("open_home_margin")
         margin, total = hs - as_, hs + as_
+        ct0 = num("cur_total")
+        # A final this far off the closing total (Nov 20: 204 for Niagara @ Delaware St, closed 134.5) is
+        # more likely a feed error than overtime: kept, but not graded until checked.
+        suspect = ct0 is not None and abs(total - ct0) > SUSPECT_TOTAL
         out.append({
             "date": day.isoformat(), "espn_id": g["espn_id"], "away": r["away"], "home": r["home"],
+            "conf_game": r.get("conf_game", ""), "suspect_final": "yes" if suspect else "",
+            "away_dog_flag": r.get("away_dog_flag", ""), "fast_over_flag": r.get("fast_over_flag", ""),
+            "pin_lead_flag": r.get("pin_lead_flag", ""),
             "tier": r["tier"], "site": r["site"], "final_home_margin": margin, "final_total": total,
             "open_home_margin": opn, "close_home_margin": close, "close_source": r["line_source"],
             "close_total": r.get("cur_total"), "consensus_home_margin": cons,
@@ -924,14 +983,22 @@ def build_results(day, games, slate_rows):
                              else ("over" if total > num("cur_total") else "under")),
             "model_err": rnd(margin - cons) if cons is not None else None,
             "close_err": rnd(margin - close) if close is not None else None,
-            "home_covered": None if close is None or margin == close else margin > close,
+            "home_covered": None if suspect or close is None or margin == close else margin > close,
         })
+        if suspect:
+            out[-1].update(total_result=None, model_err=None, close_err=None)
         # Closing-line value per family, from the first snapshot it fired, and "as if bet at the open".
         ct, ot = num("cur_total"), num("open_total")
         for fam, _, _, line_col in CLV_FAMILIES:
             side, line, at = FIRST.get(g["espn_id"], {}).get(fam, ("", None, ""))
             cl, op = (ct, ot) if line_col == "cur_total" else (close, opn)
-            out[-1].update({f"{fam}_first_side": side, f"{fam}_first_line": line, f"{fam}_first_at": at,
+            if suspect:
+                side, line, at = "", None, ""
+            res_v = total if line_col == "cur_total" else margin
+            out[-1].update({
+                            # the bet itself: the first-flag number vs the final (what you'd actually have)
+                            f"{fam}_bet": (None if not side or line is None else "push" if res_v == line else
+                                           ("win" if (res_v > line) == (side in ("home", "over")) else "loss")),f"{fam}_first_side": side, f"{fam}_first_line": line, f"{fam}_first_at": at,
                             f"{fam}_clv": clv_pts(side, line, cl), f"{fam}_open_clv": clv_pts(side, op, cl),
                             f"{fam}_rec": (None if not side or cl is None else
                                               ("push" if (total if line_col == "cur_total" else margin) == cl else
@@ -969,6 +1036,8 @@ def clv_line(rows, fam, label):
     sub = rows
     if fam == "mkt_t1":
         fam, sub = "mkt", [r for r in rows if r.get("tier") == "1"]
+    elif fam == "mkt_fm":       # sharp-money flag AND an early move the same way: the best combo so far
+        fam, sub = "mkt", [r for r in rows if r.get("mkt_first_side") and r.get("early_first_side") == r.get("mkt_first_side")]
     g = lambda r, k: float(r[k]) if r.get(k) not in (None, "", "None") else None
     c = [g(r, f"{fam}_clv") for r in sub if g(r, f"{fam}_clv") is not None]
     o = [g(r, f"{fam}_open_clv") for r in sub if g(r, f"{fam}_open_clv") is not None]
@@ -977,7 +1046,23 @@ def clv_line(rows, fam, label):
     avg = lambda x: f"{sum(x) / len(x):+.2f}" if x else "—"
     pct = lambda x: f"{100 * sum(v > 0 for v in x) / len(x):.0f}%" if x else "—"
     rec = f"{w}-{l}" + (f" ({100 * w / (w + l):.1f}%)" if w + l else "")
-    return f"| {label} | {len(c)} | {avg(c)} | {pct(c)} | {avg(o)} | {pct(o)} | {rec} |"
+    bw = sum(r.get(f"{fam}_bet") == "win" for r in sub)
+    bl = sum(r.get(f"{fam}_bet") == "loss" for r in sub)
+    bet = f"{bw}-{bl}" + (f" ({100 * bw / (bw + bl):.1f}%)" if bw + bl else "")
+    return f"| {label} | {len(c)} | {avg(c)} | {pct(c)} | {avg(o)} | {pct(o)} | {rec} | {bet} |"
+
+
+def away_base(rows):
+    """Away side vs the close, all games and split by conference vs non-conference games."""
+    f = lambda r, k: float(r[k]) if r.get(k) not in (None, "", "None") else None
+    def rec(sub):
+        g = [(f(r, "final_home_margin"), f(r, "close_home_margin")) for r in sub]
+        g = [(m, c) for m, c in g if m is not None and c is not None and m != c]
+        w = sum(m < c for m, c in g)
+        return f"{w}-{len(g) - w}" + (f" ({100 * w / len(g):.1f}%)" if g else "")
+    conf = [r for r in rows if r.get("conf_game") == "yes"]
+    non = [r for r in rows if r.get("conf_game") != "yes"]
+    return f"all {rec(rows)} · conference games {rec(conf)} · non-conference {rec(non)}"
 
 
 def calibration_all():
@@ -986,6 +1071,7 @@ def calibration_all():
     for p in sorted(glob.glob(f"{OUT}/results/????-??-??.csv")):
         with open(p, encoding="utf-8") as fh:
             rows += list(csv.DictReader(fh))
+    rows = [r for r in rows if r.get("suspect_final") != "yes"]
     f = lambda r, k: float(r[k]) if r.get(k) not in (None, "", "None") else None
     def mae(k, target="final_home_margin", sub=None):
         e = [abs(f(r, k) - f(r, target)) for r in (sub if sub is not None else rows) if f(r, k) is not None and f(r, target) is not None]
@@ -1050,8 +1136,8 @@ def calibration_all():
             "Record = that first-flag side vs the closing number. A family that wins but has negative CLV is luck "
             "or a fading market bias, not an edge. MKT and TOTAL-MKT flags are defined by the line already moving "
             "their way, so their open CLV is positive by construction: judge them on CLV after the flag.", "",
-            "| Family | n | Avg CLV (pts) | % CLV > 0 | Avg open CLV | % open CLV > 0 | Record vs close |",
-            "|---|---|---|---|---|---|---|",
+            "| Family | n | Avg CLV (pts) | % CLV > 0 | Avg open CLV | % open CLV > 0 | Record vs close | Record at the flag's number |",
+            "|---|---|---|---|---|---|---|---|",
             *[clv_line(rows, fam, label) for fam, label in (("edge", "EDGE (Tier 2-3)"), ("mkt", "MKT (all tiers)"),
                                                            ("mkt_t1", "MKT Tier 1"), ("total", "TOTAL-MKT"),
                                                            ("fade", "FADE home fav 7+"),
@@ -1059,7 +1145,13 @@ def calibration_all():
                                                            ("fat", "FAT (opponent of the tired team)"),
                                                            ("alt", "ALT (home team at altitude)"),
                                                            ("early", "FIRST-MOVE (1.5+ off the opener before 10 AM)"),
-                                                           ("lag", "LAG (FanDuel/Novig 1+ off the market, at that book)"))],
+                                                           ("lag", "LAG (FanDuel/Novig 1+ off the market, at that book)"),
+                                                           ("mkt_fm", "MKT + FIRST-MOVE same side"),
+                                                           ("away_pm", "AWAY-DOG +3 to +10, night-before number (tracked)"),
+                                                           ("away_am", "AWAY-DOG +3 to +10, game-day morning number (tracked)"),
+                                                           ("fastover", "FAST-OVER: over in FAST-pace games (tracked)"),
+                                                           ("pinlead", "PIN-LEAD: DK number toward Pinnacle's side (tracked)"))],
+            "", "Away-team baseline vs the closing line (any away-side family must beat this): " + away_base(rows),
             "", "Flag families overlap (a game can be EDGE, FADE and TOTAL at once); judge each on its own record.",
             "Change weights or thresholds only after ~300 graded games, and only where a gap holds in every tier."]
     os.makedirs(f"{OUT}/latest", exist_ok=True)
@@ -1075,6 +1167,61 @@ def write_csv(path, rows):
             w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
 
 
+PILOT_MAX_BETS = 5      # Dec 2 pilot: $5 flat, at most 5 a day
+
+
+def plain_why(r, team):
+    """The flag in plain words for the bet list."""
+    why = ("line moved toward " + team + " even though most bettors are on the other side"
+           if r["mkt_flag"].startswith("RLM") else "big-money bets on " + team + " and the line moved their way")
+    if r.get("early_side") == r["mkt_side"]:
+        why += "; it also moved early this morning"
+    return ("top-100 matchup: " if r["tier"] == 1 else "") + why
+
+
+def bet_list(slate, day):
+    """The pilot's bets, in plain words: sharp-money (MKT) flags in Tier 1-2 games not yet started, best first.
+    The 'don't take worse than' number is DraftKings' number when the flag first showed up today."""
+    first = {}
+    for p in sorted(glob.glob(f"{OUT}/{day.isoformat()}/[0-9][0-9][0-9][0-9]_slate.csv")):
+        with open(p, encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                if r.get("mkt_flag") and r["espn_id"] not in first:
+                    try:
+                        first[r["espn_id"]] = float(r["cur_home_margin"])
+                    except (TypeError, ValueError):
+                        pass
+    picks = []
+    for r in slate:
+        if not r.get("mkt_flag") or r.get("tier") not in (1, 2) or r.get("cur_home_margin") is None:
+            continue
+        if r.get("dk_spr_away_h_b") in ("thin", "n/a"):
+            continue
+        side = r["mkt_side"]
+        team = r["home"] if side == "home" else r["away"]
+        k = -1 if side == "home" else 1                     # home margin +4 = home -4 / away +4
+        now = k * r["cur_home_margin"]
+        floor = k * first.get(r["espn_id"], r["cur_home_margin"])
+        books = [(b, k * r[c]) for b, c in (("FanDuel", "fd_home_margin"), ("Novig", "nov_home_margin"))
+                 if r.get(c) is not None]
+        best = max(books, key=lambda x: x[1]) if books else None
+        rank = (0 if r.get("early_side") == side or r.get("mkt_flag", "").startswith("SHARP") else 1,
+                0 if r["tier"] == 1 else 1, 0 if side == "away" else 1, r["tip_et"])
+        picks.append((rank, f"| {r['away']} @ {r['home']} {r['tip_et']} | **{team} {now:+.1f}** | "
+                             f"{(best[0] + ' ' + format(best[1], '+.1f')) if best else 'check FanDuel/Novig'} | "
+                             f"{team} {floor - 1:+.1f} or worse | {plain_why(r, team)} |"))
+    picks.sort()
+    out = ["## Bets (pilot: $5 each, max 5 a day)", "",
+           "Sharp-money plays only, best first. Bet the better of FanDuel and Novig if it's at least as good as "
+           "the DraftKings number shown. Skip a bet if the number has gotten a point worse than when it was first "
+           "flagged, or if this play is gone from the next update.", "",
+           "| Game (ET) | Bet (DK number now) | Best other book | Skip at | Why |", "|---|---|---|---|---|"]
+    out += [x for _, x in picks[:PILOT_MAX_BETS]] or ["| no qualifying plays this pull | | | | |"]
+    if len(picks) > PILOT_MAX_BETS:
+        out.append(f"\n{len(picks) - PILOT_MAX_BETS} more qualified but are past the daily cap.")
+    return out + [""]
+
+
 def brief(slate, status):
     def f(x):
         return "—" if x in (None, "") else (f"{x:+.1f}" if isinstance(x, float) else str(x))
@@ -1085,6 +1232,7 @@ def brief(slate, status):
              f"MKT = market read from the DraftKings line path + DK splits (RLM, or sharp money with a same-way move); "
              f"TOTAL = market read on the total (RLM, or sharp money with a same-way move of {TOTAL_MOVE:g}+); FADE = home favorite of {FADE_FAV:g}+ (tracked, not a model call).",
              f"Sources: {status['sources']} · DK splits {status.get('dk_splits', 'n/a')}", ""]
+    lines += bet_list(slate, date.fromisoformat(status["date"]))
     rows = [r for r in slate if r["cur_home_margin"] is not None]
     t1 = sorted([r for r in rows if r["tier"] == 1], key=lambda r: (r["mkt_flag"] == "", r["tip_et"]))
     lines += ["## Tier 1 market board (both teams top-100: read the market, not the models)", "",
@@ -1226,7 +1374,8 @@ def main():
     if args.tomorrow:
         # 0000 sorts first in the day's folder: the earliest snapshot (openers) for first-flag CLV,
         # never mistaken for the close. latest/ keeps today's brief for anything still reading it.
-        write_csv(f"{OUT}/{day.isoformat()}/0000_slate.csv", slate)
+        # Named 00HH (0019 = the 7:44 PM preview, 0022 = 10:41 PM): sorts before the game day's pulls.
+        write_csv(f"{OUT}/{day.isoformat()}/00{NOW:%H}_slate.csv", slate)
         with open(f"{OUT}/latest/brief_tomorrow.md", "w", encoding="utf-8") as fh:
             fh.write(brief(slate, status))
         print(json.dumps(status, indent=2))
@@ -1259,7 +1408,7 @@ def main():
                 graded.append(f"{yday.isoformat()}: error {e}"); soft_fail = True
         # One-time catch-up: results files graded before a family existed carry no {fam}_clv columns.
         # Rebuild them from their saved slates (oldest first, a few per run) so CLV covers the season.
-        need = CLV_FAMILIES[-1][0] + "_clv"
+        need = "mkt_bet"     # bump when grading rules change (Dec 2: new tracked ideas, bet records, LAG cap)
         redo = []
         for rp in sorted(glob.glob(f"{OUT}/results/????-??-??.csv")):
             with open(rp, encoding="utf-8") as fh:
