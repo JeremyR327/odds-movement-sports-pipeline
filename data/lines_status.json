@@ -1,8 +1,8 @@
 {
-  "pulled_et": "2026-12-01T17:39-05:00",
+  "pulled_et": "2026-12-01T19:44-05:00",
   "source": "ESPN scoreboard (DraftKings lines)",
   "NFL": "ok 0 games (0 with a line, 0 with the opener)",
-  "CFB": "ok 10 games (10 with a line, 10 with the opener)",
-  "NBA": "ok 19 games (8 with a line, 8 with the opener)",
-  "CBB": "ok 132 games (87 with a line, 87 with the opener)"
+  "CFB": "ok 10 games (9 with a line, 9 with the opener)",
+  "NBA": "ok 16 games (5 with a line, 5 with the opener)",
+  "CBB": "ok 95 games (60 with a line, 60 with the opener)"
 }
