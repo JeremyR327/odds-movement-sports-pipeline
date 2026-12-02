@@ -1,6 +1,6 @@
-# CBB — DK splits + DraftKings lines, pulled 2026-12-02 12:39 ET
+# CBB — DK splits + DraftKings lines, pulled 2026-12-02 15:29 ET
 
-Splits: DK Network, 50 games (page 'Updated' times: 12:38 PM). Lines: 1239_lines_CBB.csv (DraftKings via ESPN; spread = AWAY team's number, open → now). Open = ESPN's DraftKings opener.
+Splits: DK Network, 50 games (page 'Updated' times: 3:26 PM, 3:29 PM). Lines: 1529_lines_CBB.csv (DraftKings via ESPN; spread = AWAY team's number, open → now). Open = ESPN's DraftKings opener.
 Splits cells = handle% / bets% for the AWAY side (spread, ML) or the Over (total); home/Under = 100 minus.
 Flags: PUB 65%+ bets · SHARP handle−bets ≥ +15 · RLM line moved toward the side with <50% of bets · STEAM 1.5+ · KEY number crossed · TOTAL moved 2+ (CFB) / 1.5+ (NFL).
 Rows sorted by signal (RLM and SHARP first). Verify every flag against the numbers.
@@ -9,53 +9,53 @@ Unmatched to a DK line: none
 
 | Game | Start (ET) | Spread open→now | DK spr h/b | Total open→now | DK over h/b | DK ML h/b | TR proj | Flags |
 |---|---|---|---|---|---|---|---|---|
-| Toledo @ Ohio | Wed 12/2 7:00 PM | 5.5→2.5 | 2/30 | 158.5→159.5 | 98/50 | 73/32 | — | PUB Ohio -2.5 70%; SHARP Ohio -2.5 +28; RLM Toledo +2.5 (+5.5→+2.5); STEAM away 3; SHARP Over +48 |
-| Robert Morris @ IU Indianapolis | Wed 12/2 6:30 PM | 4.5→2.5 | 12/8 | 151.5→148.5 | 2/63 | 63/32 | — | PUB IU Indianapolis -2.5 92%; RLM Robert Morris +2.5 (+4.5→+2.5); STEAM away 2; SHARP Under +60; TOTAL down 3 |
-| Buffalo @ Western Michigan | Wed 12/2 7:00 PM | 9.5→7.5 | 17/25 | 147.5→147.5 | 95/67 | 83/9 | — | PUB Western Michigan -7.5 75%; RLM Buffalo +7.5 (+9.5→+7.5); STEAM away 2; PUB Over 67%; SHARP Over +28 |
-| Holy Cross @ Northeastern | Wed 12/2 7:00 PM | 16.5→14.5 | 99/33 | 148.5→155.5 | / | 99/20 | — | PUB Northeastern -14.5 67%; SHARP Holy Cross +14.5 +66; RLM Holy Cross +14.5 (+16.5→+14.5); STEAM away 2; TOTAL up 7 |
-| Minnesota @ Michigan State | Wed 12/2 6:30 PM | 10.5→7.5 | 34/14 | 139.5→138.5 | 47/50 | 14/3 | — | PUB Michigan State -7.5 86%; SHARP Minnesota +7.5 +20; RLM Minnesota +7.5 (+10.5→+7.5); STEAM away 3 |
-| Florida Atlantic @ FIU | Wed 12/2 7:00 PM | 1.5→2.5 | 98/88 | 168.5→163.5 | 11/60 | 95/58 | — | PUB Florida Atlantic +2.5 88%; RLM FIU -2.5 (+1.5→+2.5); SHARP Under +49; TOTAL down 5 |
-| Vanderbilt @ Notre Dame | Wed 12/2 7:15 PM | -7.5→-5.5 | 37/66 | 152.5→152.5 | 100/100 | 26/84 | — | PUB Vanderbilt -5.5 66%; SHARP Notre Dame +5.5 +29; RLM Notre Dame +5.5 (-7.5→-5.5); STEAM home 2 |
-| Alabama @ Miami FL | Wed 12/2 9:15 PM | 6.5→5.5 | 94/73 | 171.5→168.5 | 44/20 | 80/39 | — | PUB Alabama +5.5 73%; SHARP Alabama +5.5 +21; PUB Under 80%; SHARP Over +24; TOTAL down 3 |
-| UMass Lowell @ Georgetown | Wed 12/2 6:30 PM | 20.5→19.5 | 40/48 | 148.5→148.5 | 46/29 | 22/6 | — | RLM UMass Lowell +19.5 (+20.5→+19.5); PUB Under 71%; SHARP Over +17 |
-| Ball State @ Akron | Wed 12/2 7:00 PM | 13.5→12.5 | 3/10 | 136.5→137.5 | 2/57 | 0/0 | — | PUB Akron -12.5 90%; RLM Ball State +12.5 (+13.5→+12.5); SHARP Under +55 |
-| Valparaiso @ Illinois Chicago | Wed 12/2 7:00 PM | 4.5→3.5 | 72/29 | 139.5→140.5 | 100/100 | 3/9 | — | PUB Illinois Chicago -3.5 71%; SHARP Valparaiso +3.5 +43; RLM Valparaiso +3.5 (+4.5→+3.5) |
-| American @ Maryland | Wed 12/2 7:00 PM | 19.5→18.5 | 86/17 | 143.5→144.5 | / | 42/14 | — | PUB Maryland -18.5 83%; SHARP American +18.5 +69; RLM American +18.5 (+19.5→+18.5) |
-| UNC Asheville @ Lipscomb | Wed 12/2 8:00 PM | 8.5→7.5 | 10/25 | 160.5→158.5 | / | 0/0 | — | PUB Lipscomb -7.5 75%; SHARP Lipscomb -7.5 +15; RLM UNC Asheville +7.5 (+8.5→+7.5) |
-| West Florida @ South Florida | Wed 12/2 7:00 PM | 19.5→18.5 | 17/40 | 155.5→155.5 | 0/0 | 0/0 | — | SHARP South Florida -18.5 +23; RLM West Florida +18.5 (+19.5→+18.5) |
-| Ohio State @ Nebraska | Wed 12/2 8:30 PM | 8.5→7.5 | 73/39 | 151.5→151.5 | / | 26/4 | — | SHARP Ohio State +7.5 +34; RLM Ohio State +7.5 (+8.5→+7.5) |
-| Washington @ USC | Wed 12/2 10:30 PM | 12.5→14.5 | 70/64 | 152.5→151.5 | / | 0/0 | — | RLM USC -14.5 (+12.5→+14.5); STEAM home 2 |
-| UMass @ Eastern Michigan | Wed 12/2 6:30 PM | 2.5→2.5 | 77/57 | 135.5→134.5 | 13/63 | 48/35 | — | SHARP UMass +2.5 +20; SHARP Under +49 |
-| MD Eastern Shore @ Stony Brook | Wed 12/2 6:30 PM | 20.5→17.5 | 78/63 | 129.5→130.5 | 64/67 | 50/6 | — | SHARP MD Eastern Shore +17.5 +15; STEAM away 3; PUB Over 67% |
-| Northern Kentucky @ Oakland | Wed 12/2 7:00 PM | 6.5→6.5 | 4/33 | 151.5→148.5 | 100/100 | 90/13 | — | PUB Oakland -6.5 67%; SHARP Oakland -6.5 +29; TOTAL down 3 |
-| Bucknell @ Delaware | Wed 12/2 7:00 PM | 7.5→5.5 | 0/0 | 137.5→138.5 | 99/67 | 28/12 | — | STEAM away 2; PUB Over 67%; SHARP Over +32; THIN spread sample |
-| Loyola Maryland @ Dayton | Wed 12/2 7:00 PM | 23.5→22.5 | 93/50 | 138.5→140.5 | 88/50 | 33/12 | — | SHARP Loyola Maryland +22.5 +43; SHARP Over +38 |
-| Central Arkansas @ Houston | Wed 12/2 8:00 PM | 33.5→32.5 | 2/16 | 142.5→142.5 | 0/0 | / | — | PUB Houston -32.5 84%; RLM Central Arkansas +32.5 (+33.5→+32.5) |
-| Central Michigan @ Miami OH | Wed 12/2 7:00 PM | 13.5→13.5 | 0/0 | 152.5→154.5 | 96/75 | 53/12 | — | PUB Over 75%; SHARP Over +21; THIN spread sample |
-| Bowling Green @ Kent State | Wed 12/2 7:00 PM | 3.5→4.5 | 12/17 | 146.5→145.5 | 97/50 | 6/28 | — | PUB Kent State -3.5 83%; SHARP Over +47 |
-| UNC Wilmington @ Marshall | Wed 12/2 7:00 PM | -2.5→-3.5 | 100/100 | 155.5→155.5 | 96/75 | 90/85 | — | PUB Over 75%; SHARP Over +21; THIN spread sample |
-| Youngstown State @ Cleveland State | Wed 12/2 7:00 PM | 1.5→1.5 | 100/100 | 146.5→145.5 | 1/25 | 83/53 | — | PUB Under 75%; SHARP Under +24; THIN spread sample |
+| Toledo @ Ohio | Wed 12/2 7:00 PM | 5.5→2.5 | 2/33 | 158.5→159.5 | 63/40 | 60/35 | — | PUB Ohio -2.5 67%; SHARP Ohio -2.5 +31; RLM Toledo +2.5 (+5.5→+2.5); STEAM away 3; SHARP Over +23 |
+| Buffalo @ Western Michigan | Wed 12/2 7:00 PM | 9.5→6.5 | 63/40 | 147.5→147.5 | 28/50 | 74/18 | — | SHARP Buffalo +6.5 +23; RLM Buffalo +6.5 (+9.5→+6.5); STEAM away 3; SHARP Under +22 |
+| American @ Maryland | Wed 12/2 7:00 PM | 19.5→18.5 | 99/25 | 143.5→144.5 | 3/50 | 18/7 | — | PUB Maryland -18.5 75%; SHARP American +18.5 +74; RLM American +18.5 (+19.5→+18.5); SHARP Under +47 |
+| Holy Cross @ Northeastern | Wed 12/2 7:00 PM | 16.5→14.5 | 99/33 | 148.5→154.5 | 0/0 | 97/12 | — | PUB Northeastern -14.5 67%; SHARP Holy Cross +14.5 +66; RLM Holy Cross +14.5 (+16.5→+14.5); STEAM away 2; TOTAL up 6 |
+| Minnesota @ Michigan State | Wed 12/2 6:30 PM | 10.5→7.5 | 44/17 | 139.5→138.5 | 54/62 | 11/3 | — | PUB Michigan State -7.5 83%; SHARP Minnesota +7.5 +27; RLM Minnesota +7.5 (+10.5→+7.5); STEAM away 3 |
+| Robert Morris @ IU Indianapolis | Wed 12/2 6:30 PM | 4.5→2.5 | 11/20 | 151.5→150.5 | 14/60 | 13/34 | — | PUB IU Indianapolis -2.5 80%; RLM Robert Morris +2.5 (+4.5→+2.5); STEAM away 2; SHARP Under +46 |
+| Navy @ NJIT | Wed 12/2 7:00 PM | -1.5→2.5 | 9/75 | 132.5→132.5 | 100/100 | 91/86 | — | PUB Navy +2.5 75%; SHARP NJIT -2.5 +66; RLM NJIT -2.5 (-1.5→+2.5); STEAM home 4; FLIP favorite |
+| Stanford @ Texas A&M | Wed 12/2 9:15 PM | 12.5→11.5 | 54/13 | 151.5→155.5 | 100/100 | 0/0 | — | PUB Texas A&M -11.5 88%; SHARP Stanford +11.5 +41; RLM Stanford +11.5 (+12.5→+11.5); TOTAL up 4 |
+| Washington @ USC | Wed 12/2 10:30 PM | 12.5→14.5 | 44/59 | 152.5→150.5 | / | 20/3 | — | SHARP USC -14.5 +15; RLM USC -14.5 (+12.5→+14.5); STEAM home 2 |
+| MD Eastern Shore @ Stony Brook | Wed 12/2 6:30 PM | 20.5→16.5 | 79/60 | 129.5→130.5 | 85/67 | 51/9 | — | SHARP MD Eastern Shore +16.5 +19; STEAM away 4; PUB Over 67%; SHARP Over +18 |
+| George Mason @ High Point | Wed 12/2 7:00 PM | 3.5→4.5 | 13/31 | 143.5→144.5 | 30/75 | 29/16 | — | PUB High Point -4.5 69%; SHARP High Point -4.5 +18; PUB Over 75%; SHARP Under +45 |
+| Ball State @ Akron | Wed 12/2 7:00 PM | 13.5→12.5 | 3/9 | 136.5→137.5 | 11/62 | 0/0 | — | PUB Akron -12.5 91%; RLM Ball State +12.5 (+13.5→+12.5); SHARP Under +51 |
+| Central Michigan @ Miami OH | Wed 12/2 7:00 PM | 13.5→13.5 | 56/29 | 152.5→154.5 | 96/75 | 48/7 | — | PUB Miami OH -13.5 71%; SHARP Central Michigan +13.5 +27; PUB Over 75%; SHARP Over +21 |
+| UT Martin @ Eastern Kentucky | Wed 12/2 7:00 PM | -4.5→-3.5 | 60/25 | 148.5→145.5 | 80/63 | 36/81 | — | PUB Eastern Kentucky +3.5 75%; SHARP UT Martin -3.5 +35; SHARP Over +17; TOTAL down 3 |
+| Bowling Green @ Kent State | Wed 12/2 7:00 PM | 3.5→3.5 | 12/29 | 146.5→145.5 | 56/25 | 17/25 | — | PUB Kent State -3.5 71%; SHARP Kent State -3.5 +17; PUB Under 75%; SHARP Over +31 |
+| Cornell @ LIU | Wed 12/2 7:00 PM | -1.5→1.5 | 12/60 | 158.5→159.5 | 0/0 | 77/73 | — | SHARP LIU -1.5 +48; RLM LIU -1.5 (-1.5→+1.5); STEAM home 3; FLIP favorite |
+| UNC Asheville @ Lipscomb | Wed 12/2 8:00 PM | 8.5→7.5 | 10/25 | 160.5→159.5 | 0/0 | 0/0 | — | PUB Lipscomb -7.5 75%; SHARP Lipscomb -7.5 +15; RLM UNC Asheville +7.5 (+8.5→+7.5) |
+| Ohio State @ Nebraska | Wed 12/2 8:30 PM | 8.5→7.5 | 54/33 | 151.5→151.5 | 100/100 | 14/3 | — | PUB Nebraska -7.5 67%; SHARP Ohio State +7.5 +21; RLM Ohio State +7.5 (+8.5→+7.5) |
+| Alabama @ Miami FL | Wed 12/2 9:15 PM | 6.5→5.5 | 93/76 | 171.5→168.5 | 78/45 | 84/48 | — | PUB Alabama +5.5 76%; SHARP Alabama +5.5 +17; SHARP Over +33; TOTAL down 3 |
+| UMass @ Eastern Michigan | Wed 12/2 6:30 PM | 2.5→2.5 | 38/75 | 135.5→134.5 | 8/58 | 79/48 | — | PUB UMass +2.5 75%; SHARP Eastern Michigan -2.5 +37; SHARP Under +50 |
+| Saint Peters @ Manhattan | Wed 12/2 7:00 PM | 3.5→3.5 | 1/36 | 126.5→129.5 | 4/50 | 0/3 | — | SHARP Manhattan -3.5 +35; SHARP Under +46; TOTAL up 3 |
+| Loyola Maryland @ Dayton | Wed 12/2 7:00 PM | 23.5→22.5 | 96/50 | 138.5→139.5 | 88/67 | 65/14 | — | SHARP Loyola Maryland +22.5 +46; PUB Over 67%; SHARP Over +21 |
+| Central Arkansas @ Houston | Wed 12/2 8:00 PM | 33.5→32.5 | 3/13 | 142.5→142.5 | 82/75 | / | — | PUB Houston -32.5 88%; RLM Central Arkansas +32.5 (+33.5→+32.5); PUB Over 75% |
+| Northern Kentucky @ Oakland | Wed 12/2 7:00 PM | 6.5→6.5 | 18/50 | 151.5→148.5 | 74/80 | 85/13 | — | SHARP Oakland -6.5 +32; PUB Over 80%; TOTAL down 3 |
+| Detroit Mercy @ Purdue Fort Wayne | Wed 12/2 7:00 PM | 12.5→12.5 | 27/20 | 155.5→155.5 | 29/67 | 5/2 | — | PUB Purdue Fort Wayne -12.5 80%; PUB Over 67%; SHARP Under +38 |
+| Florida Atlantic @ FIU | Wed 12/2 7:00 PM | 1.5→1.5 | 65/77 | 168.5→164.5 | 14/57 | 98/60 | — | PUB Florida Atlantic +1.5 77%; SHARP Under +43; TOTAL down 4 |
+| SIU Edwardsville @ Indiana State | Wed 12/2 7:00 PM | 3.5→5.5 | 61/21 | 139.5→137.5 | 100/100 | 5/2 | — | PUB Indiana State -5.5 79%; SHARP SIU Edwardsville +5.5 +40; STEAM home 2 |
+| Presbyterian @ Butler | Wed 12/2 7:00 PM | 20.5→18.5 | 0/0 | 154.5→152.5 | 5/20 | 23/6 | — | STEAM away 2; PUB Under 80%; SHARP Under +15; THIN spread sample |
+| ULM @ Lamar | Wed 12/2 7:00 PM | 15.5→17.5 | 0/0 | 160.5→162.5 | 93/67 | 3/4 | — | STEAM home 2; PUB Over 67%; SHARP Over +26; THIN spread sample |
+| Vanderbilt @ Notre Dame | Wed 12/2 7:15 PM | -7.5→-4.5 | 52/60 | 152.5→152.5 | 100/100 | 23/82 | — | RLM Notre Dame +4.5 (-7.5→-4.5); STEAM home 3 |
+| UMass Lowell @ Georgetown | Wed 12/2 6:30 PM | 20.5→19.5 | 65/50 | 148.5→148.5 | 42/30 | 31/9 | — | SHARP UMass Lowell +19.5 +15; PUB Under 70% |
+| UNC Wilmington @ Marshall | Wed 12/2 7:00 PM | -2.5→-3.5 | 52/64 | 155.5→156.5 | 96/75 | 93/88 | — | PUB Over 75%; SHARP Over +21 |
+| Bucknell @ Delaware | Wed 12/2 7:00 PM | 7.5→5.5 | 0/17 | 137.5→138.5 | 99/50 | 15/8 | — | STEAM away 2; SHARP Over +49; THIN spread sample |
+| Monmouth @ Cincinnati | Wed 12/2 7:00 PM | 25.5→25.5 | 13/25 | 145.5→147.5 | 4/50 | 61/12 | — | PUB Cincinnati -25.5 75%; SHARP Under +46 |
+| West Florida @ South Florida | Wed 12/2 7:00 PM | 19.5→18.5 | 33/43 | 155.5→155.5 | 0/0 | 0/0 | — | RLM West Florida +18.5 (+19.5→+18.5) |
+| Youngstown State @ Cleveland State | Wed 12/2 7:00 PM | 1.5→1.5 | 100/100 | 146.5→145.5 | 1/25 | 83/58 | — | PUB Under 75%; SHARP Under +24; THIN spread sample |
+| Grand Canyon @ Oklahoma State | Wed 12/2 8:00 PM | 6.5→5.5 | 44/60 | 167.5→163.5 | 100/100 | 54/30 | — | SHARP Oklahoma State -5.5 +16; TOTAL down 4 |
 | Louisiana Tech @ Texas State | Wed 12/2 8:00 PM | 12.5→9.5 | 99/50 | 138.5→139.5 | 100/100 | 0/0 | — | SHARP Louisiana Tech +9.5 +49; STEAM away 3 |
-| Georgia Tech @ Mississippi State | Wed 12/2 9:15 PM | 14.5→13.5 | 98/63 | 157.5→160.5 | 100/100 | 94/17 | — | SHARP Georgia Tech +13.5 +35; TOTAL up 3 |
-| George Mason @ High Point | Wed 12/2 7:00 PM | 3.5→4.5 | 0/13 | 143.5→144.5 | 23/60 | 58/19 | — | SHARP Under +37; THIN spread sample |
-| Detroit Mercy @ Purdue Fort Wayne | Wed 12/2 7:00 PM | 12.5→12.5 | 0/0 | 155.5→154.5 | 29/63 | 6/3 | — | SHARP Under +33; THIN spread sample |
-| SIU Edwardsville @ Indiana State | Wed 12/2 7:00 PM | 3.5→5.5 | 5/13 | 139.5→137.5 | / | 8/4 | — | PUB Indiana State -5.5 88%; STEAM home 2 |
-| Saint Peters @ Manhattan | Wed 12/2 7:00 PM | 3.5→3.5 | 4/17 | 126.5→129.5 | 0/50 | 0/4 | — | PUB Manhattan -3.5 83%; TOTAL up 3 |
-| Chicago State @ Murray State | Wed 12/2 8:00 PM | 28.5→27.5 | 65/50 | 150.5→150.5 | 0/0 | 37/11 | — | SHARP Chicago State +27.5 +15 |
-| UT Martin @ Eastern Kentucky | Wed 12/2 7:00 PM | -4.5→-4.5 | 0/0 | 148.5→145.5 | 49/50 | 34/84 | — | TOTAL down 3; THIN spread sample |
-| Cornell @ LIU | Wed 12/2 7:00 PM | -1.5→1.5 | 100/67 | 158.5→158.5 | / | 75/72 | — | STEAM home 3; FLIP favorite; THIN spread sample |
-| Monmouth @ Cincinnati | Wed 12/2 7:00 PM | 25.5→25.5 | 19/33 | 145.5→147.5 | 0/0 | 29/10 | — | PUB Cincinnati -25.5 67% |
-| Navy @ NJIT | Wed 12/2 7:00 PM | -1.5→1.5 | 100/100 | 132.5→132.5 | 100/100 | 40/83 | — | STEAM home 3; FLIP favorite; THIN spread sample |
-| Presbyterian @ Butler | Wed 12/2 7:00 PM | 20.5→18.5 | 0/0 | 154.5→152.5 | 0/0 | 0/0 | — | STEAM away 2; THIN spread sample |
-| Winthrop @ South Carolina State | Wed 12/2 7:00 PM | -2.5→-1.5 | 100/100 | 160.5→157.5 | / | 22/53 | — | TOTAL down 3; THIN spread sample |
-| Grand Canyon @ Oklahoma State | Wed 12/2 8:00 PM | 6.5→5.5 | 46/58 | 167.5→163.5 | 100/100 | 63/21 | — | TOTAL down 4 |
-| Charleston @ Charlotte | Wed 12/2 8:00 PM | 5.5→4.5 | 0/0 | 152.5→155.5 | 0/0 | 72/17 | — | TOTAL up 3; THIN spread sample |
-| California @ Utah | Wed 12/2 9:00 PM | -1.5→1.5 | 99/90 | 142.5→141.5 | / | 85/74 | — | PUB California +1.5 90%; OPENER suspect (spread vs ML disagree) |
-| Stanford @ Texas A&M | Wed 12/2 9:15 PM | 12.5→11.5 | 0/0 | 151.5→156.5 | 100/100 | 0/0 | — | TOTAL up 5; THIN spread sample |
-| Fresno State @ Santa Clara | Wed 12/2 10:00 PM | 12.5→12.5 | 100/80 | 158.5→160.5 | / | 94/6 | — | THIN spread sample |
-| Coastal Carolina @ Queens NC | Wed 12/2 7:00 PM | 3.5→4.5 | 0/0 | 155.5→156.5 | / | 39/20 | — | THIN spread sample |
-| Georgia Southern @ USC Upstate | Wed 12/2 7:00 PM | -4.5→-3.5 | 100/100 | 153.5→155.5 | / | 15/85 | — | THIN spread sample |
-| Kentucky @ Virginia | Wed 12/2 7:15 PM | 13.5→13.5 | 40/51 | 153.5→154.5 | 100/100 | 89/19 | — | — |
+| Illinois State @ Eastern Illinois | Wed 12/2 8:00 PM | -17.5→-17.5 | / | 143.5→140.5 | 17/50 | 24/91 | — | SHARP Under +33; TOTAL down 3 |
+| Tulane @ Southern Miss | Wed 12/2 8:30 PM | 2.5→1.5 | / | 152.5→148.5 | 99/50 | 18/60 | — | SHARP Over +49; TOTAL down 4 |
+| Austin Peay @ Wyoming | Wed 12/2 9:00 PM | 14.5→13.5 | 0/0 | 146.5→148.5 | 99/67 | 0/0 | — | PUB Over 67%; SHARP Over +32; THIN spread sample |
+| Georgia Tech @ Mississippi State | Wed 12/2 9:15 PM | 14.5→13.5 | 69/55 | 157.5→160.5 | 6/50 | 89/14 | — | SHARP Under +44; TOTAL up 3 |
+| Valparaiso @ Illinois Chicago | Wed 12/2 7:00 PM | 4.5→4.5 | 72/44 | 139.5→140.5 | 100/100 | 2/7 | — | SHARP Valparaiso +4.5 +28 |
+| Fresno State @ Santa Clara | Wed 12/2 10:00 PM | 12.5→12.5 | 67/67 | 158.5→160.5 | / | 87/4 | — | PUB Fresno State +12.5 67% |
+| Charleston @ Charlotte | Wed 12/2 8:00 PM | 5.5→4.5 | 0/0 | 152.5→155.5 | 0/0 | 70/19 | — | TOTAL up 3; THIN spread sample |
+| California @ Utah | Wed 12/2 9:00 PM | -1.5→1.5 | 92/92 | 142.5→141.5 | 0/0 | 94/82 | — | PUB California +1.5 92%; OPENER suspect (spread vs ML disagree) |
+| Coastal Carolina @ Queens NC | Wed 12/2 7:00 PM | 3.5→4.5 | 0/11 | 155.5→157.5 | 51/50 | 24/19 | — | THIN spread sample |
+| Georgia Southern @ USC Upstate | Wed 12/2 7:00 PM | -4.5→-3.5 | 100/75 | 153.5→155.5 | 100/100 | 17/89 | — | THIN spread sample |
+| Kentucky @ Virginia | Wed 12/2 7:15 PM | 13.5→13.5 | 57/52 | 153.5→154.5 | 100/100 | 94/21 | — | — |
 | Samford @ UAB | Wed 12/2 7:30 PM | 4.5→5.5 | 61/50 | 158.5→159.5 | / | 0/0 | — | — |
-| Tulane @ Southern Miss | Wed 12/2 8:30 PM | 2.5→1.5 | / | 152.5→150.5 | 0/0 | 10/45 | — | — |
-| Austin Peay @ Wyoming | Wed 12/2 9:00 PM | 14.5→13.5 | 0/0 | 146.5→148.5 | 100/100 | 0/0 | — | THIN spread sample |
