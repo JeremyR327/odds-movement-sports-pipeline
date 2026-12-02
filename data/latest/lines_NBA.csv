@@ -91,3 +91,15 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2026-12-01T19:44-05:00,401910088,Wed 12-02 08:00 PM,Toronto Raptors,San Antonio Spurs,TOR,SA,,,,,,,,,,,,28,24,,no_spread
 2026-12-01T19:44-05:00,401910083,Wed 12-02 09:00 PM,Sacramento Kings,Phoenix Suns,SAC,PHX,,,,,,,,,,,,23,21,,no_spread
 2026-12-01T19:44-05:00,401910084,Wed 12-02 10:30 PM,Minnesota Timberwolves,LA Clippers,MIN,LAC,,,,,,,,,,,,16,12,,no_spread
+2026-12-01T22:41-05:00,401910074,Tue 12-01 11:00 PM,Minnesota Timberwolves,Portland Trail Blazers,MIN,POR,Draft Kings,3.5,4.5,-112.0,221.5,219.5,119.0,145.0,-141.0,-173.0,,16,22,3.5,ok
+2026-12-01T22:41-05:00,401910076,Wed 12-02 07:00 PM,Memphis Grizzlies,Detroit Pistons,MEM,DET,,,,,,,,,,,,29,8,,no_spread
+2026-12-01T22:41-05:00,401910077,Wed 12-02 07:00 PM,Denver Nuggets,Philadelphia 76ers,DEN,PHI,,,,,,,,,,,,7,20,,no_spread
+2026-12-01T22:41-05:00,401910078,Wed 12-02 07:30 PM,Charlotte Hornets,Boston Celtics,CHA,BOS,Draft Kings,13.5,13.5,-114.0,204.5,205.5,426.0,454.0,-569.0,-620.0,,30,2,13.5,ok
+2026-12-01T22:41-05:00,401910079,Wed 12-02 08:00 PM,Orlando Magic,Dallas Mavericks,ORL,DAL,Draft Kings,-1.5,1.5,-120.0,220.5,219.5,-109.0,-109.0,-109.0,-109.0,,19,6,-1.5,ok
+2026-12-01T22:41-05:00,401910080,Wed 12-02 08:00 PM,New York Knicks,Milwaukee Bucks,NY,MIL,,,,,,,,,,,,18,15,,no_spread
+2026-12-01T22:41-05:00,401910081,Wed 12-02 08:00 PM,Los Angeles Lakers,New Orleans Pelicans,LAL,NO,,,,,,,,,,,,13,3,,no_spread
+2026-12-01T22:41-05:00,401910082,Wed 12-02 08:00 PM,Brooklyn Nets,Oklahoma City Thunder,BKN,OKC,Draft Kings,11.5,11.5,-110.0,222.5,222.5,373.0,388.0,-486.0,-509.0,,17,25,11.5,ok
+2026-12-01T22:41-05:00,401910085,Wed 12-02 08:00 PM,Indiana Pacers,Atlanta Hawks,IND,ATL,,,,,,,,,,,,11,1,,no_spread
+2026-12-01T22:41-05:00,401910088,Wed 12-02 08:00 PM,Toronto Raptors,San Antonio Spurs,TOR,SA,,,,,,,,,,,,28,24,,no_spread
+2026-12-01T22:41-05:00,401910083,Wed 12-02 09:00 PM,Sacramento Kings,Phoenix Suns,SAC,PHX,,,,,,,,,,,,23,21,,no_spread
+2026-12-01T22:41-05:00,401910084,Wed 12-02 10:30 PM,Minnesota Timberwolves,LA Clippers,MIN,LAC,,,,,,,,,,,,16,12,,no_spread
