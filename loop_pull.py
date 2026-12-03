@@ -15,7 +15,7 @@ those lines, with the rubric flags; written to data/splits/latest/).
   12:39 PM daily         lines: midday point on the path
   3:29 PM daily          lines + TeamRankings: for the 3:45 PM NFL & CFB scan
   5:39 PM daily          lines: for the 5:52 PM evening analysis
-  7:44 PM daily          lines + CBB: last read before the 9 PM tips
+  7:44 PM daily          lines + books + CBB + tomorrow's CBB preview (for the 8:13 PM bets run)
   10:41 AM, 1:44 PM, 3:29 PM, 5:44 PM, 7:44 PM, 10:41 PM  CBB model slate (cbb_pull.py). The extra
                          afternoon/evening snapshots give every tip window a pre-tip line + splits read
                          (the last snapshot before tip is the close used for grading).
@@ -96,8 +96,36 @@ def save(label):
     sh(sys.executable, "save_pull.py", label)
 
 
+# The loop reads SLOTS once at start, but save_pull.py pulls the newest main after every slot, so
+# an edit to this file pushed mid-run lands on disk while the old schedule keeps running (Dec 2:
+# the 4:54 PM upload added cbb_tomorrow to 7:44 PM, but the run that started earlier skipped it).
+# After each save, restart this script if it changed on disk, keeping the same end time.
+HERE = os.path.abspath(__file__)
+
+
+def file_hash(path):
+    import hashlib
+    with open(path, "rb") as f:
+        return hashlib.sha256(f.read()).hexdigest()
+
+
+LOADED_HASH = file_hash(HERE)
+
+
+def restart_if_changed(deadline):
+    try:
+        if file_hash(HERE) == LOADED_HASH:
+            return
+    except OSError:
+        return
+    print("loop_pull.py changed on disk (new code pulled): restarting with the new schedule", flush=True)
+    os.environ["LOOP_DEADLINE"] = deadline.isoformat()
+    os.execv(sys.executable, [sys.executable, HERE] + sys.argv[1:])
+
+
 def main():
-    deadline = datetime.now(ET) + RUN_FOR
+    carried = os.environ.pop("LOOP_DEADLINE", None)   # set by restart_if_changed: keep the run's end time
+    deadline = datetime.fromisoformat(carried) if carried else datetime.now(ET) + RUN_FOR
     print(f"loop until {deadline:%H:%M} ET", flush=True)
     while True:
         when, kinds = slots_after(datetime.now(ET))
@@ -132,6 +160,7 @@ def main():
             print(f"snapshot failed: {e}", flush=True)
         names = {"lines": "Lines pull", "scores": "Scores pull", "books_cbb": "Books pull", "tr": "TeamRankings pull", "cbb": "CBB pull"}
         save("Pipeline pull" if len(kinds) > 1 else names[kinds[0]])
+        restart_if_changed(deadline)
 
 
 if __name__ == "__main__":
