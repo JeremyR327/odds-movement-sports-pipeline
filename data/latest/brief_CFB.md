@@ -1,4 +1,4 @@
-# CFB lines — DraftKings via ESPN, pull 19:44 ET (first pull today 09:09 ET)
+# CFB lines — DraftKings via ESPN, pull 22:41 ET (first pull today 09:09 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
@@ -10,7 +10,7 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | San Diego State Aztecs @ Boise State Broncos | Fri 12-04 08:00 PM | +15.5 → +16.5 → +17.5 | 57.5 → 57.5 → 57.5 | +525 → +550 | -750 → -800 | STEAM home 2; KEY 17; TODAY spr +1 |
 | North Dakota State Bison @ New Mexico Lobos | Fri 12-04 09:00 PM | +7.5 → +7 → +7 | 43.5 → 39.5 → 39.5 | +200 → +230 | -245 → -285 | KEY 7; TOTAL down 4 |
 | Wake Forest Demon Deacons @ Miami Hurricanes (neutral) | Sat 12-05 12:00 PM | +3 → +3.5 → +3 | 56.5 → 56.5 → 56.5 | +124 → +136 | -148 → -162 | - |
-| Toledo Rockets @ Buffalo Bulls (neutral) | Sat 12-05 12:00 PM | -6 → -7.5 → -7.5 | 49.5 → 49.5 → 49.5 | -225 → -290 | +185 → +235 | STEAM away 1.5; KEY 7 |
+| Toledo Rockets @ Buffalo Bulls (neutral) | Sat 12-05 12:00 PM | -6 → -7.5 → -7.5 | 49.5 → 49.5 → 48.5 | -225 → -290 | +185 → +235 | STEAM away 1.5; KEY 7; TODAY tot -1 |
 | Texas Longhorns @ Georgia Bulldogs (neutral) | Sat 12-05 04:00 PM | +9.5 → +9.5 → +8.5 | 44.5 → 44.5 → 44.5 | +245 → +275 | -305 → -345 | TODAY spr -1 |
 | UCLA Bruins @ Indiana Hoosiers (neutral) | Sat 12-05 08:00 PM | +11.5 → +14 → +14 | 39.5 → 38.5 → 38.5 | +330 → +470 | -425 → -650 | STEAM home 2.5; KEY 14 |
 | North Texas Mean Green @ UTSA Roadrunners | Sat 12-05 08:00 PM | +7.5 → +7 → +6.5 | 53.5 → 54.5 → 54.5 | +220 → +215 | -270 → -265 | KEY 7 |
