@@ -1,0 +1,19 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-02T22:41-05:00,Thu 12/3 6:00 PM,Western Illinois,Indiana,401916292,2710,35.5,37.5,143.5,143.5,ESPN open,35.5,143.5,Western Illinois +37.5,95,50,5,50,1,33,,,,,SHARP Western Illinois +37.5 +45; STEAM home 2; PUB Under 67%; SHARP Under +32,6
+2026-12-02T22:41-05:00,Thu 12/3 7:00 PM,James Madison,Elon,401921143,256,-2.5,-2.5,146.5,148.5,ESPN open,-2.5,146.5,,,,,,100,100,,,,,,0
+2026-12-02T22:41-05:00,Thu 12/3 7:30 PM,Northern Illinois,Green Bay,401919206,2459,1.5,1.5,141.5,141.5,ESPN open,1.5,141.5,,,,,,100,100,,,,,,0
+2026-12-02T22:41-05:00,Thu 12/3 8:00 PM,Montana,Northern Arizona,401913419,149,2.5,2.5,141.5,139.5,ESPN open,2.5,141.5,Montana +2.5,0,0,100,100,98,20,,,,,PUB Under 80%; SHARP Over +78; THIN spread sample,3
+2026-12-02T22:41-05:00,Thu 12/3 8:00 PM,UC Davis,North Dakota State,401911526,302,4.5,4.5,141.5,141.5,ESPN open,4.5,141.5,UC Davis +4.5,0,0,100,100,0,0,,,,,THIN spread sample,0
+2026-12-02T22:41-05:00,Thu 12/3 8:00 PM,Missouri State,Arkansas State,401928626,2623,9.5,9.5,159.5,159.5,ESPN open,9.5,159.5,,,,,,0,0,,,,,,0
+2026-12-02T22:41-05:00,Thu 12/3 8:00 PM,Washington State,Southern Illinois,401920955,265,-1.5,-1.5,149.5,150.5,ESPN open,-1.5,149.5,,,,,,0,0,,,,,,0
+2026-12-02T22:41-05:00,Thu 12/3 8:00 PM,Idaho,Northern Colorado,401913417,70,1.5,1.5,146.5,147.5,ESPN open,1.5,146.5,,,,,,0,0,,,,,,0
+2026-12-02T22:41-05:00,Thu 12/3 8:00 PM,Wright State,Milwaukee,401919207,2750,-4.5,-4.5,149.5,148.5,ESPN open,-4.5,149.5,Wright State -4.5,0,0,100,100,0,0,,,,,THIN spread sample,0
+2026-12-02T22:41-05:00,Thu 12/3 8:30 PM,Idaho State,Southern Utah,401913418,304,3.5,3.5,153.5,154.5,ESPN open,3.5,153.5,Idaho State +2.5,0,0,100,100,0,0,,,,,THIN spread sample,0
+2026-12-02T22:41-05:00,Thu 12/3 9:00 PM,Weber State,Utah Tech,401913420,2692,4.5,5.5,159.5,160.5,ESPN open,4.5,159.5,Weber State +5.5,0,0,100,100,100,100,,,,,THIN spread sample,0
+2026-12-02T22:41-05:00,Thu 12/3 9:30 PM,UC Santa Barbara,CSU Bakersfield,401917378,2540,-10.5,-10.5,147.5,146.5,ESPN open,-10.5,147.5,,,,,,0,0,,,,,,0
+2026-12-02T22:41-05:00,Thu 12/3 10:00 PM,Cal Poly,CSUN,401917379,13,5.5,5.5,170.5,172.5,ESPN open,5.5,170.5,Cal Poly +5.5,0,0,100,100,100,100,0,0,,,THIN spread sample,0
+2026-12-02T22:41-05:00,Thu 12/3 10:00 PM,Eastern Washington,Portland State,401913416,331,6.5,5.5,154.5,155.5,ESPN open,6.5,154.5,Eastern Washington +5.5,100,100,0,0,100,100,,,,,THIN spread sample,0
+2026-12-02T22:41-05:00,Thu 12/3 10:00 PM,Sacramento State,Cal State Fullerton,401917374,16,7.5,6.5,165.5,164.5,ESPN open,7.5,165.5,,,,,,72,33,,,,,PUB Under 67%; SHARP Over +39,3
+2026-12-02T22:41-05:00,Thu 12/3 10:00 PM,Utah Valley,Long Beach State,401917375,3084,-5.5,-6.5,145.5,146.5,ESPN open,-5.5,145.5,,,,,,0,0,,,,,,0
+2026-12-02T22:41-05:00,Thu 12/3 10:00 PM,UC Riverside,UC Irvine,401917376,27,11.5,10.5,143.5,144.5,ESPN open,11.5,143.5,,,,,,100,100,,,,,,0
+2026-12-02T22:41-05:00,Thu 12/3 10:30 PM,California Baptist,UC San Diego,401917377,2856,13.5,13.5,147.5,147.5,ESPN open,13.5,147.5,California Baptist +13.5,100,100,0,0,100,100,,,,,THIN spread sample,0

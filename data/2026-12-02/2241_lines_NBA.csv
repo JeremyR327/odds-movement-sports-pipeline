@@ -1,0 +1,4 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-02T22:41-05:00,401910086,Thu 12-03 07:30 PM,Washington Wizards,Miami Heat,WSH,MIA,DraftKings,10.5,10.5,-110.0,232.5,231.5,368.0,368.0,-478.0,-478.0,,27,14,10.5,ok
+2026-12-02T22:41-05:00,401910087,Thu 12-03 08:00 PM,Cleveland Cavaliers,Chicago Bulls,CLE,CHI,,,,,,,,,,,,5,4,,no_spread
+2026-12-02T22:41-05:00,401910089,Thu 12-03 10:00 PM,Utah Jazz,Portland Trail Blazers,UTAH,POR,,,,,,,,,,,,26,22,,no_spread
