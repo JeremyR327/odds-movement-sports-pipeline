@@ -1,4 +1,4 @@
-# CFB lines — DraftKings via ESPN, pull 19:44 ET (first pull today 09:09 ET)
+# CFB lines — DraftKings via ESPN, pull 22:41 ET (first pull today 09:09 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
@@ -6,7 +6,7 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 |---|---|---|---|---|---|---|
 | Jacksonville State Gamecocks @ Liberty Flames | Fri 12-04 06:00 PM | +12.5 → +13.5 → +12.5 | 52.5 → 50.5 → 50.5 | +370 → +380 | -485 → -500 | TOTAL down 2; TODAY spr -1 |
 | Louisiana Tech Bulldogs @ Georgia Southern Eagles | Fri 12-04 07:00 PM | +3.5 → +3 → +3 | 49.5 → 51.5 → 51.5 | +140 → +136 | -166 → -162 | KEY 3; TOTAL up 2 |
-| Texas Tech Red Raiders @ Utah Utes (neutral) | Fri 12-04 08:00 PM | +2.5 → +2.5 → +2.5 | 56.5 → 61.5 → 61.5 | +110 → +120 | -130 → -142 | TOTAL up 5 |
+| Texas Tech Red Raiders @ Utah Utes (neutral) | Fri 12-04 08:00 PM | +2.5 → +2.5 → +2.5 | 56.5 → 61.5 → 61.5 | +110 → +114 | -130 → -135 | TOTAL up 5 |
 | San Diego State Aztecs @ Boise State Broncos | Fri 12-04 08:00 PM | +15.5 → +17.5 → +17.5 | 57.5 → 57.5 → 57.5 | +525 → +550 | -750 → -800 | STEAM home 2; KEY 17 |
 | North Dakota State Bison @ New Mexico Lobos | Fri 12-04 09:00 PM | +7.5 → +7 → +9.5 | 43.5 → 39.5 → 39.5 | +200 → +280 | -245 → -355 | STEAM home 2; TOTAL down 4; TODAY spr +2.5 |
 | Wake Forest Demon Deacons @ Miami Hurricanes (neutral) | Sat 12-05 12:00 PM | +3 → +3 → +3 | 56.5 → 56.5 → 57.5 | +124 → +136 | -148 → -162 | TODAY tot +1 |
