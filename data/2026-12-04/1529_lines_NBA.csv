@@ -1,0 +1,5 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-04T15:29-05:00,401909450,Fri 12-04 07:00 PM,Philadelphia 76ers,Atlanta Hawks,PHI,ATL,DraftKings,-3.5,-1.5,-102.0,227.5,227.5,-158.0,-110.0,133.0,-108.0,,20,1,-3.5,ok
+2026-12-04T15:29-05:00,401909451,Fri 12-04 09:30 PM,San Antonio Spurs,Dallas Mavericks,SA,DAL,DraftKings,-9.5,-8.5,-112.0,221.5,223.5,-361.0,-327.0,288.0,263.0,,24,6,-9.5,ok
+2026-12-04T15:29-05:00,401909452,Sat 12-05 07:30 PM,Boston Celtics,Detroit Pistons,BOS,DET,DraftKings,-1.5,-2.5,-110.0,212.5,207.5,-120.0,-148.0,101.0,124.0,,2,8,-1.5,ok
+2026-12-04T15:29-05:00,401909453,Sat 12-05 10:00 PM,Memphis Grizzlies,Portland Trail Blazers,MEM,POR,DraftKings,2.5,5.5,-119.0,226.5,224.5,113.0,171.0,-134.0,-205.0,,29,22,2.5,ok

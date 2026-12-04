@@ -1,0 +1,11 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-04T15:29-05:00,401869535,Fri 12-04 06:00 PM,Jacksonville State Gamecocks,Liberty Flames,JXST,LIB,DraftKings,12.5,11.5,-108.0,52.5,50.5,370.0,380.0,-485.0,-500.0,,55,2335,12.5,ok
+2026-12-04T15:29-05:00,401869546,Fri 12-04 07:00 PM,Louisiana Tech Bulldogs,Georgia Southern Eagles,LT,GASO,DraftKings,3.5,3.5,-118.0,49.5,50.5,140.0,142.0,-166.0,-170.0,,2348,290,3.5,ok
+2026-12-04T15:29-05:00,401869533,Fri 12-04 08:00 PM,Texas Tech Red Raiders,Utah Utes,TTU,UTAH,DraftKings,2.5,1.5,-115.0,56.5,62.5,110.0,100.0,-130.0,-120.0,neutral,2641,254,2.5,ok
+2026-12-04T15:29-05:00,401869542,Fri 12-04 08:00 PM,San Diego State Aztecs,Boise State Broncos,SDSU,BOIS,DraftKings,15.5,17.5,-115.0,57.5,57.5,525.0,575.0,-750.0,-850.0,,21,68,15.5,ok
+2026-12-04T15:29-05:00,401874049,Fri 12-04 09:00 PM,North Dakota State Bison,New Mexico Lobos,NDSU,UNM,DraftKings,7.5,9.5,-105.0,43.5,38.5,200.0,280.0,-245.0,-355.0,,2449,167,7.5,ok
+2026-12-04T15:29-05:00,401858318,Sat 12-05 12:00 PM,Wake Forest Demon Deacons,Miami Hurricanes,WAKE,MIA,DraftKings,3.0,3.0,-110.0,56.5,57.5,124.0,130.0,-148.0,-155.0,neutral,154,2390,3.0,ok
+2026-12-04T15:29-05:00,401869536,Sat 12-05 12:00 PM,Toledo Rockets,Buffalo Bulls,TOL,BUFF,DraftKings,-6.0,-7.5,-110.0,49.5,49.5,-225.0,-290.0,185.0,235.0,neutral,2649,2084,-6.0,ok
+2026-12-04T15:29-05:00,401869545,Sat 12-05 04:00 PM,Texas Longhorns,Georgia Bulldogs,TEX,UGA,DraftKings,9.5,7.5,-105.0,44.5,43.5,245.0,275.0,-305.0,-345.0,neutral,251,61,9.5,ok
+2026-12-04T15:29-05:00,401869534,Sat 12-05 08:00 PM,UCLA Bruins,Indiana Hoosiers,UCLA,IU,DraftKings,11.5,14.0,-105.0,39.5,38.5,330.0,470.0,-425.0,-650.0,neutral,26,84,-11.5,fixed
+2026-12-04T15:29-05:00,401869532,Sat 12-05 08:00 PM,North Texas Mean Green,UTSA Roadrunners,UNT,UTSA,DraftKings,7.5,4.5,-105.0,53.5,57.5,220.0,170.0,-270.0,-205.0,,249,2636,7.5,ok
