@@ -1,0 +1,20 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-03T22:41-05:00,Fri 12/4 5:00 PM,Grambling,Tennessee State,401911708,2755,7.5,7.5,149.5,153.5,ESPN open,7.5,149.5,,,,,,100,75,0,0,,,TOTAL up 4,1
+2026-12-03T22:41-05:00,Fri 12/4 6:00 PM,Columbia,New Haven,401924706,171,-8.5,-8.5,133.5,133.5,ESPN open,-8.5,133.5,,,,,,0,0,100,100,,,,0
+2026-12-03T22:41-05:00,Fri 12/4 6:00 PM,Brown,Bryant,401911314,225,2.5,2.5,135.5,138.5,ESPN open,2.5,135.5,Brown +2.5,0,0,100,100,0,0,,,,,TOTAL up 3; THIN spread sample,1
+2026-12-03T22:41-05:00,Fri 12/4 6:30 PM,Mount Saint Marys,Niagara,401920925,116,2.5,2.5,143.5,145.5,ESPN open,2.5,143.5,Mount Saint Marys +2.5,100,100,0,0,100,100,0,0,,,THIN spread sample,0
+2026-12-03T22:41-05:00,Fri 12/4 7:00 PM,Kansas State,Seton Hall,401909801,2306,10.5,9.5,147.5,146.5,ESPN open,10.5,147.5,,,,,,0,60,,,,,,0
+2026-12-03T22:41-05:00,Fri 12/4 7:00 PM,Manhattan,Fairfield,401924765,2363,8.5,8.5,140.5,141.5,ESPN open,8.5,140.5,Manhattan +8.5,0,0,100,100,100,100,61,8,,,THIN spread sample,0
+2026-12-03T22:41-05:00,Fri 12/4 7:00 PM,UConn,Illinois,401913532,41,5.5,5.5,160.5,161.5,ESPN open,5.5,160.5,UConn +5.5,73,33,27,67,30,78,89,44,,,PUB Illinois -5.5 67%; SHARP UConn +5.5 +40; PUB Over 78%; SHARP Under +48,6
+2026-12-03T22:41-05:00,Fri 12/4 7:00 PM,Merrimack,Siena,401924812,2771,4.5,4.5,149.5,149.5,ESPN open,4.5,149.5,Merrimack +4.5,0,0,100,100,100,100,3,50,,,THIN spread sample,0
+2026-12-03T22:41-05:00,Fri 12/4 7:00 PM,Harvard,Duke,401909569,108,32.5,32.5,141.5,141.5,ESPN open,32.5,141.5,,,,,,7,40,,,,,SHARP Under +33,2
+2026-12-03T22:41-05:00,Fri 12/4 7:00 PM,Quinnipiac,Iona,401921193,2514,3.5,3.5,133.5,133.5,ESPN open,3.5,133.5,Quinnipiac +3.5,0,0,100,100,0,67,100,100,,,THIN spread sample,0
+2026-12-03T22:41-05:00,Fri 12/4 7:00 PM,Sacred Heart,Marist,401924797,2529,3.5,3.5,142.5,142.5,ESPN open,3.5,142.5,Sacred Heart +3.5,0,0,100,100,0,50,0,0,,,THIN spread sample,0
+2026-12-03T22:41-05:00,Fri 12/4 7:00 PM,Rider,Canisius,401920281,2520,3.5,2.5,140.5,140.5,ESPN open,3.5,140.5,Rider +2.5,0,0,100,100,0,0,,,,,THIN spread sample,0
+2026-12-03T22:41-05:00,Fri 12/4 7:00 PM,Lafayette,Fairleigh Dickinson,401919763,322,-1.5,-1.5,140.5,139.5,ESPN open,-1.5,140.5,,,,,,0,0,,,,,,0
+2026-12-03T22:41-05:00,Fri 12/4 7:00 PM,Wagner,High Point,401920416,2681,27.5,28.5,139.5,137.5,ESPN open,27.5,139.5,,,,,,0,0,,,4.9,145.1,,0
+2026-12-03T22:41-05:00,Fri 12/4 8:00 PM,Bradley,North Texas,401925832,71,9.5,9.5,130.5,130.5,ESPN open,9.5,130.5,,,,,,0,33,14,3,,,,0
+2026-12-03T22:41-05:00,Fri 12/4 8:00 PM,Sam Houston,Rice,401921099,2534,-1.5,-1.5,157.5,158.5,ESPN open,-1.5,157.5,Sam Houston -1.5,0,0,100,100,100,100,30,50,,,THIN spread sample,0
+2026-12-03T22:41-05:00,Fri 12/4 8:30 PM,Florida A&M,Norfolk State,401925899,50,5.5,6.5,139.5,137.5,ESPN open,5.5,139.5,,,,,,0,0,0,0,,,,0
+2026-12-03T22:41-05:00,Fri 12/4 10:00 PM,Hawaii,Loyola Marymount,401917557,62,5.5,4.5,143.5,145.5,ESPN open,5.5,143.5,Hawaii +4.5,0,0,100,100,0,0,8,3,,,THIN spread sample,0
+2026-12-03T22:41-05:00,Sat 12/5 11:30 PM,Gonzaga,UCLA,,2250,,,,,,,,,,,,,100,100,100,100,,,,0
