@@ -1,4 +1,4 @@
-# CBB lines — DraftKings via ESPN, pull 12:39 ET (first pull today 09:09 ET)
+# CBB lines — DraftKings via ESPN, pull 15:29 ET (first pull today 09:09 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
@@ -7,24 +7,24 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Jarvis Christian Bulldogs @ Prairie View A&M Panthers | Fri 12-04 04:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Columbia Lions @ New Haven Chargers | Fri 12-04 06:00 PM | -8.5 → -8.5 → -8.5 | 133.5 → 130.5 → 129.5 | -410 → -425 | +310 → +330 | TOTAL down 4; TODAY tot -1 |
 | Grambling Tigers @ Tennessee State Tigers (neutral) | Fri 12-04 06:00 PM | +7.5 → +6.5 → +7.5 | 149.5 → 154.5 → 154.5 | +260 → +270 | -325 → -340 | TOTAL up 5; TODAY spr +1 |
-| Brown Bears @ Bryant Bulldogs | Fri 12-04 06:00 PM | +2.5 → +2.5 → +1.5 | 135.5 → 137.5 → 136.5 | +124 → +110 | -155 → -130 | TODAY spr -1; TODAY tot -1 |
-| Mount St. Mary's Mountaineers @ Niagara Purple Eagles | Fri 12-04 06:30 PM | +2.5 → +2.5 → +1.5 | 143.5 → 144.5 → 144.5 | +120 → +114 | -142 → -135 | TODAY spr -1 |
-| UConn Huskies @ Illinois Fighting Illini (neutral) | Fri 12-04 07:00 PM | +5.5 → +4.5 → +4.5 | 160.5 → 162.5 → 162.5 | +240 → +164 | -298 → -198 | TOTAL up 2 |
-| Harvard Crimson @ Duke Blue Devils | Fri 12-04 07:00 PM | +32.5 → +32.5 → +31.5 | 141.5 → 141.5 → 141.5 | - → - | - → - | TODAY spr -1 |
+| Brown Bears @ Bryant Bulldogs | Fri 12-04 06:00 PM | +2.5 → +2.5 → +2.5 | 135.5 → 137.5 → 137.5 | +124 → +114 | -155 → -135 | TOTAL up 2 |
+| Mount St. Mary's Mountaineers @ Niagara Purple Eagles | Fri 12-04 06:30 PM | +2.5 → +2.5 → +2.5 | 143.5 → 144.5 → 144.5 | +120 → +114 | -142 → -135 | - |
+| UConn Huskies @ Illinois Fighting Illini (neutral) | Fri 12-04 07:00 PM | +5.5 → +4.5 → +3.5 | 160.5 → 162.5 → 163.5 | +240 → +154 | -298 → -185 | STEAM away 2; TOTAL up 3; TODAY spr -1; TODAY tot +1 |
+| Harvard Crimson @ Duke Blue Devils | Fri 12-04 07:00 PM | +32.5 → +32.5 → +32.5 | 141.5 → 141.5 → 140.5 | - → - | - → - | TODAY tot -1 |
 | Merrimack Warriors @ Siena Saints | Fri 12-04 07:00 PM | +4.5 → +4.5 → +4.5 | 149.5 → 150.5 → 151.5 | +145 → +160 | -175 → -192 | TOTAL up 2; TODAY tot +1 |
 | Sacred Heart Pioneers @ Marist Red Foxes | Fri 12-04 07:00 PM | +3.5 → +2.5 → +2.5 | 142.5 → 142.5 → 142.5 | +145 → +114 | -175 → -135 | - |
-| Manhattan Jaspers @ Fairfield Stags | Fri 12-04 07:00 PM | +8.5 → +7.5 → +8.5 | 140.5 → 143.5 → 143.5 | +300 → +310 | -380 → -395 | TOTAL up 3; TODAY spr +1 |
+| Manhattan Jaspers @ Fairfield Stags | Fri 12-04 07:00 PM | +8.5 → +7.5 → +8.5 | 140.5 → 143.5 → 143.5 | +300 → +285 | -380 → -360 | TOTAL up 3; TODAY spr +1 |
 | Quinnipiac Bobcats @ Iona Gaels | Fri 12-04 07:00 PM | +3.5 → +3.5 → +3.5 | 133.5 → 132.5 → 133.5 | +145 → +145 | -175 → -175 | TODAY tot +1 |
 | Wagner Seahawks @ High Point Panthers | Fri 12-04 07:00 PM | +27.5 → +27.5 → +26.5 | 139.5 → 138.5 → 138.5 | +4000 → +3500 | -50000 → -20000 | TODAY spr -1 |
-| Rider Broncs @ Canisius Golden Griffins | Fri 12-04 07:00 PM | +3.5 → +2.5 → +2.5 | 140.5 → 140.5 → 139.5 | +130 → +136 | -155 → -162 | TODAY tot -1 |
+| Rider Broncs @ Canisius Golden Griffins | Fri 12-04 07:00 PM | +3.5 → +2.5 → +3.5 | 140.5 → 140.5 → 139.5 | +130 → +136 | -155 → -162 | TODAY spr +1; TODAY tot -1 |
 | Lafayette Leopards @ Fairleigh Dickinson Knights | Fri 12-04 07:00 PM | -1.5 → -1.5 → -1.5 | 140.5 → 138.5 → 137.5 | -122 → -120 | +102 → +100 | TOTAL down 3; TODAY tot -1 |
-| Kansas State Wildcats @ Seton Hall Pirates | Fri 12-04 07:00 PM | +10.5 → +8.5 → +7.5 | 147.5 → 145.5 → 145.5 | +410 → +270 | -550 → -340 | STEAM away 3; TOTAL down 2; TODAY spr -1 |
+| Kansas State Wildcats @ Seton Hall Pirates | Fri 12-04 07:00 PM | +10.5 → +8.5 → +7.5 | 147.5 → 145.5 → 145.5 | +410 → +275 | -550 → -345 | STEAM away 3; TOTAL down 2; TODAY spr -1 |
 | Augustana (IL) Vikings @ Loyola Chicago Ramblers | Fri 12-04 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Wartburg Knights @ Northern Iowa Panthers | Fri 12-04 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Bradley Braves @ North Texas Mean Green | Fri 12-04 08:00 PM | +9.5 → +8.5 → +8.5 | 130.5 → 129.5 → 131.5 | +370 → +320 | -485 → -410 | TODAY tot +2 |
-| Sam Houston Bearkats @ Rice Owls | Fri 12-04 08:00 PM | -1.5 → -1.5 → -1.5 | 157.5 → 158.5 → 155.5 | -120 → -115 | +100 → -105 | TOTAL down 2; TODAY tot -3 |
-| Florida A&M Rattlers @ Norfolk State Spartans (neutral) | Fri 12-04 08:30 PM | +5.5 → +8.5 → +7.5 | 139.5 → 137.5 → 135.5 | +200 → +260 | -245 → -325 | STEAM home 2; TOTAL down 4; TODAY spr -1; TODAY tot -2 |
-| Hawai'i Rainbow Warriors @ Loyola Marymount Lions | Fri 12-04 10:00 PM | +5.5 → +3.5 → +3.5 | 143.5 → 145.5 → 144.5 | +180 → +130 | -218 → -155 | STEAM away 2; TODAY tot -1 |
+| Sam Houston Bearkats @ Rice Owls | Fri 12-04 08:00 PM | -1.5 → -1.5 → -1.5 | 157.5 → 158.5 → 156.5 | -120 → -115 | +100 → -105 | TODAY tot -2 |
+| Florida A&M Rattlers @ Norfolk State Spartans (neutral) | Fri 12-04 08:30 PM | +5.5 → +8.5 → +7.5 | 139.5 → 137.5 → 136.5 | +200 → +245 | -245 → -305 | STEAM home 2; TOTAL down 3; TODAY spr -1; TODAY tot -1 |
+| Hawai'i Rainbow Warriors @ Loyola Marymount Lions | Fri 12-04 10:00 PM | +5.5 → +3.5 → +2.5 | 143.5 → 145.5 → 144.5 | +180 → +130 | -218 → -155 | STEAM away 3; TODAY spr -1; TODAY tot -1 |
 | Arizona Wildcats @ St. John's Red Storm | Sat 12-05 12:00 PM | +3.5 → +3.5 → +2.5 | 166.5 → 166.5 → 166.5 | +154 → +130 | -185 → -155 | TODAY spr -1 |
 | Louisville Cardinals @ Michigan Wolverines (neutral) | Sat 12-05 12:00 PM | -3.5 → -3.5 → -3.5 | 164.5 → 164.5 → 164.5 | -205 → -205 | +170 → +170 | - |
 | Memphis Tigers @ Baylor Bears | Sat 12-05 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
