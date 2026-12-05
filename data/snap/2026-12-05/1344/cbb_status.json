@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-05",
+  "pulled_et": "2026-12-05T13:44-05:00",
+  "espn": "ok 121 games",
+  "torvik": "ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams",
+  "tr": "ok 365 teams (2026-12-04 1529)",
+  "bpi": "ok 365 teams",
+  "espn_lines": "95/96 priced games have ESPN's DraftKings opener",
+  "cbbd_lines": "skipped: ESPN has DraftKings open + current (saves the CBBD monthly quota)",
+  "dk_splits": "ok 50 games, pulled 12:39",
+  "books": "ok 113 games, pulled 10:41",
+  "context": "ok 1082 box scores in view (0 fetched this run, 0 still to backfill), 511 teams",
+  "check_names": [
+    "North Carolina A&T @ Maryland Eastern Shore: TR +23.0 vs BPI -3.6",
+    "Cleveland State @ Purdue Fort Wayne: TR +26.6 vs BPI +8.4",
+    "Houston Christian @ McNeese: TR -19.3 vs BPI +8.5"
+  ],
+  "games_written": 97,
+  "with_line": 95,
+  "with_espn_open": 94,
+  "flags": 9,
+  "mkt_flags": 13,
+  "tier1_mkt_flags": 2,
+  "total_flags": 5,
+  "fade_flags": 33,
+  "lag_flags": 6,
+  "early_flags": 0,
+  "rot_flags": 33,
+  "fat_flags": 5,
+  "alt_flags": 6,
+  "unmatched": [
+    "Pensacola Christian PENSACOLA CHRISTIAN @ West Florida Argonauts",
+    "Brescia Bearcats @ Chattanooga Mocs",
+    "St. Thomas Tommies @ Bucknell Bison",
+    "Alfred State Pioneers @ Binghamton Bearcats",
+    "Rhodes Lynx @ Lipscomb Bisons"
+  ],
+  "sources": "espn ok 121 games \u00b7 espn_lines 95/96 priced games have ESPN's DraftKings opener \u00b7 torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams \u00b7 tr ok 365 teams (2026-12-04 1529) \u00b7 bpi ok 365 teams",
+  "calibration": {
+    "games": 18,
+    "with_open": 18,
+    "avg_gap_cons_vs_open": 1.54,
+    "avg_gap_cons_vs_close": 2.11,
+    "avg_move_open_to_close": 1.0,
+    "pct_moved_toward_consensus": 33.3,
+    "flagged_games_graded": 3,
+    "flagged_covered": 2
+  },
+  "results": "2026-12-04: 18 finals",
+  "season_graded": 978
+}
