@@ -1,6 +1,6 @@
-# CBB — DK splits + DraftKings lines, pulled 2026-12-05 12:39 ET
+# CBB — DK splits + DraftKings lines, pulled 2026-12-05 15:29 ET
 
-Splits: DK Network, 50 games (page 'Updated' times: 12:38 PM). Lines: 1239_lines_CBB.csv (DraftKings via ESPN; spread = AWAY team's number, open → now). Open = ESPN's DraftKings opener.
+Splits: DK Network, 50 games (page 'Updated' times: 3:26 PM). Lines: 1529_lines_CBB.csv (DraftKings via ESPN; spread = AWAY team's number, open → now). Open = ESPN's DraftKings opener.
 Splits cells = handle% / bets% for the AWAY side (spread, ML) or the Over (total); home/Under = 100 minus.
 Flags: PUB 65%+ bets · SHARP handle−bets ≥ +15 · RLM line moved toward the side with <50% of bets · STEAM 1.5+ · KEY number crossed · TOTAL moved 2+ (CFB) / 1.5+ (NFL).
 Rows sorted by signal (RLM and SHARP first). Verify every flag against the numbers.
@@ -9,53 +9,53 @@ Unmatched to a DK line: none
 
 | Game | Start (ET) | Spread open→now | DK spr h/b | Total open→now | DK over h/b | DK ML h/b | TR proj | Flags |
 |---|---|---|---|---|---|---|---|---|
-| Cleveland State @ Purdue Fort Wayne | Sat 12/5 2:00 PM | 5.5→4.5 | 1/33 | 147.5→147.5 | 3/33 | 1/3 | — | PUB Purdue Fort Wayne -4.5 67%; SHARP Purdue Fort Wayne -4.5 +32; RLM Cleveland State +4.5 (+5.5→+4.5); PUB Under 67%; SHARP Under +30 |
-| Furman @ UNC Greensboro | Sat 12/5 2:00 PM | -7.5→-6.5 | 8/71 | 149.5→150.5 | 96/75 | 100/97 | — | PUB Furman -6.5 71%; SHARP UNC Greensboro +6.5 +63; RLM UNC Greensboro +6.5 (-7.5→-6.5); PUB Over 75%; SHARP Over +21 |
-| Southern University @ Fresno State | Sat 12/5 2:30 PM | 10.5→12.5 | 33/60 | 151.5→153.5 | 93/67 | 77/5 | — | SHARP Fresno State -12.5 +27; RLM Fresno State -12.5 (+10.5→+12.5); STEAM home 2; PUB Over 67%; SHARP Over +26 |
-| Tarleton State @ Pittsburgh | Sat 12/5 3:00 PM | 22.5→21.5 | 8/27 | 147.5→147.5 | 99/67 | 82/3 | — | PUB Pittsburgh -21.5 73%; SHARP Pittsburgh -21.5 +19; RLM Tarleton State +21.5 (+22.5→+21.5); PUB Over 67%; SHARP Over +32 |
-| Eastern Michigan @ Ball State | Sat 12/5 1:00 PM | -3.5→-2.5 | 97/67 | 128.5→128.5 | 81/69 | 99/81 | — | PUB Eastern Michigan -2.5 67%; SHARP Eastern Michigan -2.5 +30; RLM Ball State +2.5 (-3.5→-2.5); PUB Over 69% |
-| Northern Kentucky @ Detroit Mercy | Sat 12/5 1:00 PM | -4.5→-3.5 | 98/67 | 149.5→153.5 | 60/50 | 87/84 | — | PUB Northern Kentucky -3.5 67%; SHARP Northern Kentucky -3.5 +31; RLM Detroit Mercy +3.5 (-4.5→-3.5); TOTAL up 4 |
-| New Mexico State @ New Mexico | Sat 12/5 2:15 PM | 18.5→20.5 | 99/60 | 147.5→150.5 | 100/100 | 25/3 | — | SHARP New Mexico State +20.5 +39; RLM New Mexico -20.5 (+18.5→+20.5); STEAM home 2; TOTAL up 3 |
-| Drake @ Michigan State | Sat 12/5 2:30 PM | 25.5→21.5 | 5/5 | 142.5→143.5 | 86/63 | 0/0 | — | PUB Michigan State -21.5 95%; RLM Drake +21.5 (+25.5→+21.5); STEAM away 4; SHARP Over +23 |
-| UTSA @ South Alabama | Sat 12/5 3:00 PM | 5.5→4.5 | 2/18 | 143.5→141.5 | 84/80 | 63/19 | — | PUB South Alabama -4.5 82%; SHARP South Alabama -4.5 +16; RLM UTSA +4.5 (+5.5→+4.5); PUB Over 80% |
-| Northwestern @ BYU | Sat 12/5 4:00 PM | 15.5→14.5 | 11/19 | 147.5→149.5 | 6/25 | 0/0 | — | PUB BYU -14.5 81%; RLM Northwestern +14.5 (+15.5→+14.5); PUB Under 75%; SHARP Under +19 |
-| ETSU @ VMI | Sat 12/5 1:00 PM | -1.5→-4.5 | 90/44 | 143.5→144.5 | 100/83 | 57/85 | — | SHARP ETSU -4.5 +46; RLM ETSU -4.5 (-1.5→-4.5); STEAM away 3 |
-| Virginia Tech @ West Virginia | Sat 12/5 4:30 PM | 8.5→7.5 | 35/71 | 145.5→143.5 | 99/67 | 1/4 | — | PUB Virginia Tech +7.5 71%; SHARP West Virginia -7.5 +36; PUB Over 67%; SHARP Over +32 |
-| Texas State @ Houston | Sat 12/5 5:30 PM | 21.5→23.5 | 10/24 | 141.5→136.5 | 56/80 | 82/3 | — | PUB Houston -23.5 76%; STEAM home 2; PUB Over 80%; SHARP Under +24; TOTAL down 5 |
-| Cornell @ Colgate | Sat 12/5 2:00 PM | 4.5→4.5 | 21/39 | 153.5→156.5 | 33/60 | 53/13 | — | SHARP Colgate -4.5 +18; SHARP Under +27; TOTAL up 3 |
-| Incarnate Word @ SE Louisiana | Sat 12/5 2:00 PM | 6.5→6.5 | 82/54 | 140.5→139.5 | 36/75 | 0/0 | — | SHARP Incarnate Word +6.5 +28; PUB Over 75%; SHARP Under +39 |
-| Oakland @ IU Indianapolis | Sat 12/5 2:00 PM | 1.5→-2.5 | 9/21 | 151.5→153.5 | 100/80 | 94/67 | — | PUB IU Indianapolis +1.5 79%; RLM Oakland -1.5 (+1.5→-2.5); STEAM away 4; FLIP favorite |
-| UMass Lowell @ Boston College | Sat 12/5 7:00 PM | 17.5→16.5 | 8/20 | 131.5→136.5 | 100/100 | 75/5 | — | PUB Boston College -16.5 80%; RLM UMass Lowell +16.5 (+17.5→+16.5); TOTAL up 5 |
-| Purdue @ Iowa State | Sat 12/5 8:00 PM | 6.5→9.5 | 2/26 | 141.5→138.5 | 34/44 | 13/6 | — | PUB Iowa State -9.5 74%; SHARP Iowa State -9.5 +24; STEAM home 3; TOTAL down 3 |
-| Holy Cross @ Stonehill | Sat 12/5 1:00 PM | 6.5→7.5 | 21/39 | 142.5→142.5 | 6/39 | 13/3 | — | SHARP Stonehill -7.5 +18; SHARP Under +33 |
-| Queens NC @ Gardner-Webb | Sat 12/5 1:00 PM | -9.5→-8.5 | 60/37 | 158.5→158.5 | 94/50 | 100/98 | — | SHARP Queens NC -8.5 +23; SHARP Over +44 |
-| Stony Brook @ Maine | Sat 12/5 1:00 PM | -5.5→-6.5 | 73/52 | 135.5→134.5 | 21/55 | 97/96 | — | SHARP Stony Brook -6.5 +21; SHARP Under +34 |
-| Appalachian State @ Kentucky | Sat 12/5 1:00 PM | 17.5→17.5 | 81/39 | 143.5→143.5 | 97/85 | 24/3 | — | SHARP Appalachian State +17.5 +42; PUB Over 85% |
-| Youngstown State @ Robert Morris | Sat 12/5 1:00 PM | 1.5→1.5 | 71/75 | 142.5→141.5 | 25/50 | 15/50 | — | PUB Youngstown State +1.5 75%; SHARP Under +25 |
-| TCU @ Notre Dame | Sat 12/5 2:00 PM | 1.5→1.5 | 1/19 | 152.5→152.5 | 100/100 | 16/49 | — | PUB Notre Dame +1.5 81%; SHARP Notre Dame +1.5 +18 |
-| Illinois State @ Chicago State | Sat 12/5 2:00 PM | -11.5→-15.5 | 100/100 | 138.5→138.5 | 98/50 | 100/100 | — | STEAM away 4; SHARP Over +48; THIN spread sample |
-| LIU @ George Washington | Sat 12/5 2:00 PM | 20.5→21.5 | 0/0 | 147.5→150.5 | 1/50 | 0/0 | — | SHARP Under +49; TOTAL up 3; THIN spread sample |
-| Georgia State @ ULM | Sat 12/5 2:00 PM | -5.5→-6.5 | 0/0 | 149.5→153.5 | 34/63 | 100/100 | — | SHARP Under +28; TOTAL up 4; THIN spread sample |
-| Washington @ Utah | Sat 12/5 3:00 PM | 2.5→1.5 | 88/68 | 144.5→142.5 | 100/100 | 62/58 | — | PUB Washington +1.5 68%; SHARP Washington +1.5 +20 |
-| USC @ Oregon | Sat 12/5 4:00 PM | -4.5→-5.5 | 69/84 | 152.5→153.5 | 100/100 | 88/96 | — | PUB USC -5.5 84%; SHARP Oregon +5.5 +15 |
-| Nebraska @ Creighton | Sat 12/5 1:00 PM | -1.5→2.5 | 55/46 | 156.5→157.5 | 70/65 | 30/54 | — | STEAM home 4; FLIP favorite; PUB Over 65% |
-| The Citadel @ Western Carolina | Sat 12/5 1:00 PM | 9.5→9.5 | 41/46 | 147.5→146.5 | 63/45 | 4/3 | — | SHARP Over +18 |
-| Wisconsin @ Marquette | Sat 12/5 2:00 PM | 6.5→6.5 | 83/48 | 143.5→143.5 | 0/17 | 68/10 | — | SHARP Wisconsin +6.5 +35 |
-| Hofstra @ LSU | Sat 12/5 2:00 PM | 24.5→24.5 | 7/20 | 143.5→141.5 | 94/80 | 0/0 | — | PUB LSU -23.5 80%; PUB Over 80% |
-| Western Kentucky @ Evansville | Sat 12/5 2:00 PM | -9.5→-9.5 | 100/60 | 150.5→151.5 | 3/50 | 85/96 | — | SHARP Under +47; THIN spread sample |
-| North Carolina A&T @ MD Eastern Shore | Sat 12/5 2:00 PM | -4.5→-5.5 | 77/67 | 132.5→132.5 | 20/33 | 55/96 | — | PUB North Carolina A&T -5.5 67%; PUB Under 67% |
-| Gonzaga @ UCLA | Sat 12/5 11:30 PM | 1.5→1.5 | 30/31 | 152.5→151.5 | 100/100 | 41/33 | — | PUB UCLA -1.5 69% |
-| Eastern Illinois @ Bellarmine | Sat 12/5 2:00 PM | 11.5→9.5 | 0/0 | 132.5→132.5 | 100/87 | 5/4 | — | STEAM away 2; THIN spread sample |
-| Wright State @ Green Bay | Sat 12/5 2:00 PM | -6.5→-5.5 | 100/90 | 142.5→145.5 | 100/100 | 98/97 | — | TOTAL up 3; THIN spread sample |
-| Saint Thomas MN @ Bucknell | Sat 12/5 2:00 PM | -7.5→-9.5 | 100/100 | 145.5→145.5 | 100/100 | 100/100 | — | STEAM away 2; THIN spread sample |
-| Ohio @ Central Michigan | Sat 12/5 3:00 PM | -1.5→-3.5 | 0/19 | 159.5→159.5 | 100/50 | 68/70 | — | STEAM away 2; THIN spread sample |
-| Saint Marys @ Oklahoma State | Sat 12/5 3:15 PM | 5.5→7.5 | 100/89 | 159.5→158.5 | 100/50 | 86/19 | — | STEAM home 2; THIN spread sample |
-| Boise State @ Wichita State | Sat 12/5 7:00 PM | 5.5→4.5 | 84/78 | 160.5→160.5 | 0/0 | 0/0 | — | PUB Boise State +4.5 78% |
-| Norfolk State @ Campbell | Sat 12/5 2:00 PM | 12.5→11.5 | 0/0 | 142.5→143.5 | 100/100 | 15/5 | — | THIN spread sample |
-| Monmouth @ Lehigh | Sat 12/5 2:00 PM | 1.5→1.5 | 48/62 | 141.5→143.5 | 100/100 | 48/18 | — | — |
-| Oral Roberts @ Arkansas | Sat 12/5 4:00 PM | 23.5→22.5 | 0/0 | 149.5→151.5 | 100/100 | 0/0 | — | THIN spread sample |
-| North Dakota @ UTEP | Sat 12/5 4:00 PM | 12.5→12.5 | 0/0 | 145.5→144.5 | 100/100 | 0/0 | — | THIN spread sample |
-| Sacramento State @ Utah Valley | Sat 12/5 4:00 PM | 7.5→7.5 | 0/0 | 154.5→154.5 | 100/100 | 0/0 | — | THIN spread sample |
-| SMU @ DePaul | Sat 12/5 5:30 PM | 7.5→7.5 | 0/25 | 144.5→143.5 | 0/0 | 29/4 | — | THIN spread sample |
+| Xavier @ Cincinnati | Sat 12/5 8:00 PM | 5.5→3.5 | 9/29 | 152.5→153.5 | 2/67 | 38/29 | — | PUB Cincinnati -3.5 71%; SHARP Cincinnati -3.5 +20; RLM Xavier +3.5 (+5.5→+3.5); STEAM away 2; PUB Over 67%; SHARP Under +65 |
+| Northwestern @ BYU | Sat 12/5 4:00 PM | 15.5→14.5 | 17/35 | 147.5→149.5 | 6/50 | 0/0 | — | PUB BYU -14.5 65%; SHARP BYU -14.5 +18; RLM Northwestern +14.5 (+15.5→+14.5); SHARP Under +44 |
+| Texas State @ Houston | Sat 12/5 5:30 PM | 21.5→23.5 | 71/29 | 141.5→136.5 | 59/83 | 76/2 | — | PUB Houston -23.5 71%; SHARP Texas State +23.5 +42; STEAM home 2; PUB Over 83%; SHARP Under +24; TOTAL down 5 |
+| Stetson @ Miami FL | Sat 12/5 5:00 PM | 35.5→34.5 | 78/18 | 151.5→152.5 | 83/83 | / | — | PUB Miami FL -35.5 82%; SHARP Stetson +35.5 +60; RLM Stetson +35.5 (+35.5→+34.5); PUB Over 83% |
+| San Diego @ Wyoming | Sat 12/5 4:00 PM | 9.5→8.5 | 64/36 | 143.5→146.5 | 53/50 | 69/7 | — | SHARP San Diego +8.5 +28; RLM San Diego +8.5 (+9.5→+8.5); TOTAL up 3 |
+| CSUN @ CSU Bakersfield | Sat 12/5 5:00 PM | 1.5→-1.5 | 62/38 | 162.5→162.5 | 100/75 | 86/46 | — | SHARP CSUN -1.5 +24; RLM CSUN -1.5 (+1.5→-1.5); STEAM away 3; FLIP favorite |
+| Montana @ Utah State | Sat 12/5 6:30 PM | 25.5→24.5 | 71/33 | 152.5→151.5 | 0/0 | 0/0 | — | PUB Utah State -24.5 67%; SHARP Montana +24.5 +38; RLM Montana +24.5 (+25.5→+24.5) |
+| UMass Lowell @ Boston College | Sat 12/5 7:00 PM | 17.5→16.5 | 53/38 | 131.5→136.5 | 100/67 | 75/4 | — | SHARP UMass Lowell +16.5 +15; RLM UMass Lowell +16.5 (+17.5→+16.5); TOTAL up 5 |
+| Long Beach State @ Cal State Fullerton | Sat 12/5 7:00 PM | 9.5→8.5 | 3/20 | 157.5→156.5 | 0/0 | 0/0 | — | PUB Cal State Fullerton -8.5 80%; SHARP Cal State Fullerton -8.5 +17; RLM Long Beach State +8.5 (+9.5→+8.5) |
+| Oral Roberts @ Arkansas | Sat 12/5 4:00 PM | 23.5→22.5 | 40/33 | 149.5→153.5 | 31/45 | 0/0 | — | PUB Arkansas -22.5 67%; RLM Oral Roberts +22.5 (+23.5→+22.5); TOTAL up 4 |
+| Eastern Washington @ Northern Colorado | Sat 12/5 4:00 PM | -2.5→-1.5 | 19/52 | 152.5→154.5 | 0/22 | 88/61 | — | SHARP Northern Colorado +1.5 +33; RLM Northern Colorado +1.5 (-2.5→-1.5) |
+| Wofford @ Mercer | Sat 12/5 4:00 PM | 5.5→4.5 | 64/36 | 164.5→164.5 | 100/75 | 4/14 | — | SHARP Wofford +4.5 +28; RLM Wofford +4.5 (+5.5→+4.5) |
+| Virginia Tech @ West Virginia | Sat 12/5 4:30 PM | 8.5→7.5 | 12/54 | 145.5→142.5 | 91/50 | 22/6 | — | SHARP West Virginia -7.5 +42; SHARP Over +41; TOTAL down 3 |
+| Houston Christian @ McNeese | Sat 12/5 5:00 PM | 8.5→9.5 | 58/40 | 142.5→141.5 | 29/75 | 20/6 | — | SHARP Houston Christian +9.5 +18; PUB Over 75%; SHARP Under +46 |
+| Purdue @ Iowa State | Sat 12/5 8:00 PM | 6.5→9.5 | 5/30 | 141.5→138.5 | 33/42 | 11/5 | — | PUB Iowa State -9.5 70%; SHARP Iowa State -9.5 +25; STEAM home 3; TOTAL down 3 |
+| Sacramento State @ Utah Valley | Sat 12/5 4:00 PM | 7.5→7.5 | 1/50 | 154.5→154.5 | 97/56 | 16/7 | — | SHARP Utah Valley -7.5 +49; SHARP Over +41 |
+| Denver @ SIU Edwardsville | Sat 12/5 4:00 PM | 1.5→1.5 | 95/59 | 134.5→135.5 | 11/50 | 7/33 | — | SHARP Denver +1.5 +36; SHARP Under +39 |
+| A&M-Corpus Christi @ Nicholls State | Sat 12/5 4:00 PM | 1.5→-1.5 | 88/50 | 138.5→138.5 | 95/50 | 15/38 | — | SHARP A&M-Corpus Christi -1.5 +38; SHARP Over +45; OPENER suspect (spread vs ML disagree) |
+| Valparaiso @ UNC Wilmington | Sat 12/5 7:00 PM | 6.5→6.5 | 87/33 | 151.5→154.5 | 100/67 | 0/0 | — | PUB UNC Wilmington -6.5 67%; SHARP Valparaiso +6.5 +54; TOTAL up 3 |
+| UNLV @ San Diego State | Sat 12/5 4:30 PM | 8.5→8.5 | 96/56 | 152.5→156.5 | 59/57 | 0/3 | — | SHARP UNLV +8.5 +40; TOTAL up 4 |
+| Idaho @ Portland State | Sat 12/5 5:00 PM | 6.5→7.5 | 1/25 | 150.5→149.5 | 0/0 | 45/7 | — | PUB Portland State -7.5 75%; SHARP Portland State -7.5 +24 |
+| SMU @ DePaul | Sat 12/5 5:30 PM | 7.5→7.5 | 4/25 | 144.5→143.5 | 0/0 | 25/4 | — | PUB DePaul -7.5 75%; SHARP DePaul -7.5 +21 |
+| Tennessee State @ Florida A&M | Sat 12/5 6:00 PM | -16.5→-18.5 | 2/50 | 149.5→150.5 | 100/100 | 100/100 | — | SHARP Florida A&M +18.5 +48; STEAM away 2 |
+| Villanova @ Saint Josephs | Sat 12/5 7:30 PM | -9.5→-10.5 | 97/75 | 144.5→146.5 | 100/100 | 100/100 | — | PUB Villanova -10.5 75%; SHARP Villanova -10.5 +22; OPENER sign fixed from ML |
+| Santa Clara @ Grand Canyon | Sat 12/5 8:00 PM | 7.5→7.5 | 45/29 | 163.5→164.5 | 100/100 | 0/0 | — | PUB Grand Canyon -7.5 71%; SHARP Santa Clara +7.5 +16 |
+| Montana State @ Northern Arizona | Sat 12/5 8:00 PM | -7.5→-6.5 | 91/50 | 143.5→139.5 | 0/25 | 13/83 | — | SHARP Montana State -6.5 +41; TOTAL down 4 |
+| Cal Poly @ UC Santa Barbara | Sat 12/5 9:00 PM | 11.5→10.5 | 100/100 | 156.5→159.5 | 18/50 | 0/0 | — | SHARP Under +32; TOTAL up 3; THIN spread sample |
+| Colorado State @ Colorado | Sat 12/5 10:00 PM | 3.5→3.5 | 0/18 | 149.5→151.5 | 20/50 | 0/0 | — | SHARP Under +30; THIN spread sample |
+| Gonzaga @ UCLA | Sat 12/5 11:30 PM | 1.5→1.5 | 26/30 | 152.5→151.5 | 88/91 | 41/29 | — | PUB UCLA -1.5 70%; PUB Over 91% |
+| North Dakota @ UTEP | Sat 12/5 4:00 PM | 12.5→11.5 | 90/54 | 145.5→145.5 | 42/43 | 0/0 | — | SHARP North Dakota +11.5 +36 |
+| Temple @ Pennsylvania | Sat 12/5 4:45 PM | -1.5→-2.5 | 97/64 | 152.5→151.5 | 0/29 | 3/45 | — | SHARP Temple -2.5 +33 |
+| Kent State @ Toledo | Sat 12/5 6:00 PM | 3.5→1.5 | 100/100 | 150.5→153.5 | 100/100 | 14/39 | — | STEAM away 2; TOTAL up 3; THIN spread sample |
+| Boise State @ Wichita State | Sat 12/5 7:00 PM | 5.5→4.5 | 82/64 | 160.5→160.5 | 0/0 | 2/7 | — | SHARP Boise State +4.5 +18 |
+| South Dakota @ San Francisco | Sat 12/5 7:00 PM | 8.5→8.5 | 4/50 | 144.5→143.5 | 100/100 | 0/0 | — | SHARP San Francisco -8.5 +46 |
+| USC @ Oregon | Sat 12/5 4:00 PM | -4.5→-5.5 | 66/74 | 152.5→153.5 | 100/81 | 91/94 | — | PUB USC -5.5 74% |
+| Samford @ Tennessee Tech | Sat 12/5 5:00 PM | 8.5→8.5 | 69/67 | 171.5→171.5 | 62/50 | 0/0 | — | PUB Samford +8.5 67% |
+| Kennesaw State @ Austin Peay | Sat 12/5 5:30 PM | 1.5→1.5 | 100/100 | 153.5→156.5 | 100/100 | 13/35 | — | TOTAL up 3; THIN spread sample |
+| Florida Gulf Coast @ Pepperdine | Sat 12/5 8:00 PM | 9.5→9.5 | 0/0 | 152.5→148.5 | 100/100 | 1/7 | — | TOTAL down 4; THIN spread sample |
+| Hampton @ Howard | Sat 12/5 8:30 PM | 5.5→7.5 | 0/0 | 134.5→135.5 | 0/0 | 0/0 | — | STEAM home 2; THIN spread sample |
+| Miami OH @ Buffalo | Sat 12/5 5:00 PM | -6.5→-6.5 | 100/100 | 153.5→155.5 | 100/100 | 33/81 | — | THIN spread sample |
+| UAB @ Troy | Sat 12/5 5:15 PM | -1.5→-2.5 | 100/100 | 147.5→148.5 | / | 96/73 | — | THIN spread sample |
+| UT Rio Grande Valley @ New Orleans | Sat 12/5 6:00 PM | -3.5→-3.5 | / | 147.5→148.5 | 100/100 | 99/92 | — | — |
 | Bethune-Cookman @ Marshall | Sat 12/5 7:00 PM | 6.5→6.5 | 0/0 | 151.5→153.5 | 100/100 | 0/0 | — | THIN spread sample |
-| Saint Josephs @ Villanova | Sat 12/5 7:30 PM | 9.5→10.5 | 0/0 | 144.5→146.5 | 100/100 | 0/0 | — | THIN spread sample |
+| UMKC @ Duquesne | Sat 12/5 7:00 PM | 9.5→9.5 | 0/0 | 141.5→139.5 | 0/0 | 0/0 | — | THIN spread sample |
+| Northwestern State @ Lamar | Sat 12/5 7:00 PM | 14.5→13.5 | 0/0 | 152.5→150.5 | 0/50 | 0/0 | — | THIN spread sample |
+| Charleston Southern @ South Carolina State | Sat 12/5 7:00 PM | -1.5→-1.5 | / | 150.5→149.5 | 0/0 | 14/60 | — | — |
+| East Texas A&M @ Stephen F. Austin | Sat 12/5 8:00 PM | 11.5→12.5 | 0/0 | 144.5→142.5 | 37/50 | 0/3 | — | THIN spread sample |
+| Middle Tennessee @ Belmont | Sat 12/5 8:00 PM | 6.5→5.5 | 59/50 | 141.5→141.5 | 100/100 | 1/13 | — | — |
+| Southern Miss @ Oregon State | Sat 12/5 8:30 PM | 17.5→17.5 | 0/0 | 157.5→158.5 | 100/100 | 0/0 | — | THIN spread sample |
+| California Baptist @ UC Riverside | Sat 12/5 9:00 PM | 7.5→7.5 | 0/0 | 142.5→144.5 | / | 0/0 | — | THIN spread sample |

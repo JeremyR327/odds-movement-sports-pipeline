@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-05",
+  "pulled_et": "2026-12-05T15:32-05:00",
+  "espn": "ok 121 games",
+  "torvik": "ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams",
+  "tr": "ok 365 teams (2026-12-05 1529)",
+  "bpi": "ok 365 teams",
+  "espn_lines": "56/57 priced games have ESPN's DraftKings opener",
+  "cbbd_lines": "skipped: ESPN has DraftKings open + current (saves the CBBD monthly quota)",
+  "dk_splits": "ok 50 games, pulled 15:29",
+  "books": "ok 83 games, pulled 15:32",
+  "context": "ok 1082 box scores in view (0 fetched this run, 0 still to backfill), 511 teams",
+  "check_names": [
+    "Houston Christian @ McNeese: TR -19.2 vs BPI +8.5"
+  ],
+  "games_written": 57,
+  "with_line": 57,
+  "with_espn_open": 56,
+  "flags": 2,
+  "mkt_flags": 10,
+  "tier1_mkt_flags": 2,
+  "total_flags": 3,
+  "fade_flags": 24,
+  "lag_flags": 2,
+  "early_flags": 0,
+  "rot_flags": 21,
+  "fat_flags": 4,
+  "alt_flags": 4,
+  "unmatched": [
+    "Rhodes Lynx @ Lipscomb Bisons"
+  ],
+  "sources": "espn ok 121 games \u00b7 espn_lines 56/57 priced games have ESPN's DraftKings opener \u00b7 torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams \u00b7 tr ok 365 teams (2026-12-05 1529) \u00b7 bpi ok 365 teams",
+  "calibration": {
+    "games": 18,
+    "with_open": 18,
+    "avg_gap_cons_vs_open": 1.54,
+    "avg_gap_cons_vs_close": 2.11,
+    "avg_move_open_to_close": 1.0,
+    "pct_moved_toward_consensus": 33.3,
+    "flagged_games_graded": 3,
+    "flagged_covered": 2
+  },
+  "results": "2026-12-04: 18 finals",
+  "season_graded": 978
+}
