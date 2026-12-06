@@ -1,0 +1,31 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-05T19:44-05:00,Sat 12/5 8:00 PM,Purdue,Iowa State,401909777,2509,6.5,9.5,141.5,138.5,ESPN open,6.5,141.5,Purdue +9.5,26,45,74,55,28,48,38,8,,,SHARP Iowa State -9.5 +19; STEAM home 3; SHARP Under +20; TOTAL down 3,6
+2026-12-05T19:44-05:00,Sat 12/5 8:00 PM,Xavier,Cincinnati,401909547,2752,5.5,3.5,152.5,153.5,ESPN open,5.5,152.5,Xavier +3.5,69,38,31,62,2,50,48,23,,,SHARP Xavier +3.5 +31; RLM Xavier +3.5 (+5.5→+3.5); STEAM away 2; SHARP Under +48,8
+2026-12-05T19:44-05:00,Sat 12/5 8:00 PM,East Texas A&M,Stephen F. Austin,401920985,2837,11.5,12.5,144.5,142.5,ESPN open,11.5,144.5,East Texas A&M +12.5,16,30,84,70,97,50,0,5,,,PUB Stephen F. Austin -12.5 70%; SHARP Over +47,3
+2026-12-05T19:44-05:00,Sat 12/5 8:00 PM,Santa Clara,Grand Canyon,401911350,2541,7.5,7.5,163.5,166.5,ESPN open,7.5,163.5,Santa Clara +7.5,29,44,71,56,95,80,0,0,,,SHARP Grand Canyon -7.5 +15; PUB Over 80%; SHARP Over +15; TOTAL up 3,6
+2026-12-05T19:44-05:00,Sat 12/5 8:00 PM,Florida Gulf Coast,Pepperdine,401917559,526,9.5,9.5,152.5,148.5,ESPN open,9.5,152.5,Florida Gulf Coast +9.5,25,33,75,67,100,100,0,4,,,PUB Pepperdine -9.5 67%; TOTAL down 4,2
+2026-12-05T19:44-05:00,Sat 12/5 8:00 PM,Middle Tennessee,Belmont,401920763,2393,6.5,5.5,141.5,141.5,ESPN open,6.5,141.5,Middle Tennessee +5.5,41,64,59,36,100,100,18,13,,,SHARP Belmont -5.5 +23,2
+2026-12-05T19:44-05:00,Sat 12/5 8:00 PM,Montana State,Northern Arizona,401913424,147,-7.5,-6.5,143.5,139.5,ESPN open,-7.5,143.5,Montana State -6.5,84,33,16,67,4,50,14,83,,,PUB Northern Arizona +6.5 67%; SHARP Montana State -6.5 +51; SHARP Under +46; TOTAL down 4,6
+2026-12-05T19:44-05:00,Sat 12/5 8:30 PM,Hampton,Howard,401929290,2261,5.5,7.5,134.5,136.5,ESPN open,5.5,134.5,Hampton +7.5,0,40,100,60,0,0,0,0,,,STEAM home 2; THIN spread sample,1
+2026-12-05T19:44-05:00,Sat 12/5 8:30 PM,Southern Miss,Oregon State,401929193,2572,17.5,17.5,157.5,158.5,ESPN open,17.5,157.5,Southern Miss +17.5,58,25,42,75,100,100,0,0,,,PUB Oregon State -17.5 75%; SHARP Southern Miss +17.5 +33,3
+2026-12-05T19:44-05:00,Sat 12/5 8:30 PM,Weber State,Southern Utah,401913425,2692,3.5,3.5,161.5,160.5,ESPN open,3.5,161.5,Weber State +3.5,48,64,52,36,45,67,9,14,,,SHARP Southern Utah -3.5 +16; PUB Over 67%; SHARP Under +22,5
+2026-12-05T19:44-05:00,Sat 12/5 9:00 PM,Cal Poly,UC Santa Barbara,401917380,13,11.5,11.5,156.5,159.5,ESPN open,11.5,156.5,Cal Poly +11.5,98,63,2,38,25,80,0,0,,,SHARP Cal Poly +11.5 +35; PUB Over 80%; SHARP Under +55; TOTAL up 3,6
+2026-12-05T19:44-05:00,Sat 12/5 9:00 PM,California Baptist,UC Riverside,401917383,2856,7.5,7.5,142.5,143.5,ESPN open,7.5,142.5,California Baptist +7.5,0,0,100,100,100,100,0,0,,,THIN spread sample,0
+2026-12-05T19:44-05:00,Sat 12/5 9:00 PM,Idaho State,Utah Tech,401913423,304,2.5,3.5,151.5,152.5,ESPN open,2.5,151.5,Idaho State +3.5,0,17,100,83,71,75,1,29,,,PUB Over 75%; THIN spread sample,1
+2026-12-05T19:44-05:00,Sat 12/5 9:00 PM,Seattle,San Jose State,401911474,2547,-2.5,-2.5,143.5,146.5,ESPN open,-2.5,143.5,Seattle -2.5,100,67,0,33,,,100,75,,,TOTAL up 3; THIN spread sample,1
+2026-12-05T19:44-05:00,Sat 12/5 10:00 PM,UC San Diego,UC Irvine,401917384,28,7.5,6.5,152.5,152.5,ESPN open,7.5,152.5,UC San Diego +6.5,55,25,45,75,5,50,0,0,,,PUB UC Irvine -6.5 75%; SHARP UC San Diego +6.5 +30; RLM UC San Diego +6.5 (+7.5→+6.5); SHARP Under +45,8
+2026-12-05T19:44-05:00,Sat 12/5 10:00 PM,Colorado State,Colorado,401909765,36,3.5,3.5,149.5,150.5,ESPN open,3.5,149.5,Colorado State +3.5,10,43,90,57,21,67,97,17,,,SHARP Colorado -3.5 +33; PUB Over 67%; SHARP Under +46,5
+2026-12-05T19:44-05:00,Sat 12/5 11:30 PM,Gonzaga,UCLA,401926138,2250,1.5,1.5,152.5,151.5,ESPN open,1.5,152.5,Gonzaga +1.5,19,25,81,75,92,78,40,30,,,PUB UCLA -1.5 75%; PUB Over 78%,2
+2026-12-05T19:44-05:00,Sun 12/6 12:00 PM,Maryland,Ohio State,401921881,120,7.5,7.5,155.5,155.5,ESPN open,7.5,155.5,Maryland +7.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-05T19:44-05:00,Sun 12/6 12:00 PM,Vermont,Florida,401906776,261,34.5,33.5,145.5,139.5,ESPN open,34.5,145.5,Vermont +33.5,20,50,80,50,,,,,,,SHARP Florida -33.5 +30; TOTAL down 6,3
+2026-12-05T19:44-05:00,Sun 12/6 12:00 PM,UT Martin,South Carolina,401921822,2630,13.5,13.5,137.5,138.5,ESPN open,13.5,137.5,UT Martin +13.5,100,100,0,0,,,,,,,THIN spread sample,0
+2026-12-05T19:44-05:00,Sun 12/6 1:00 PM,Marist,Iona,401921194,2368,4.5,4.5,127.5,127.5,ESPN open,4.5,127.5,Marist +4.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-05T19:44-05:00,Sun 12/6 1:00 PM,Fairfield,Merrimack,401924766,2217,6.5,6.5,128.5,129.5,ESPN open,6.5,128.5,Fairfield +6.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-05T19:44-05:00,Sun 12/6 2:00 PM,Rider,Niagara,401924846,2520,5.5,5.5,140.5,140.5,ESPN open,5.5,140.5,Rider +5.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-05T19:44-05:00,Sun 12/6 2:00 PM,Louisiana,Tulane,401919009,309,5.5,5.5,134.5,134.5,ESPN open,5.5,134.5,Louisiana +5.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-05T19:44-05:00,Sun 12/6 3:00 PM,Butler,North Carolina,401902284,2086,6.5,6.5,157.5,156.5,ESPN open,6.5,157.5,Butler +6.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-05T19:44-05:00,Sun 12/6 4:00 PM,Louisiana Tech,Jacksonville State,401926785,2348,2.5,2.5,133.5,134.5,ESPN open,2.5,133.5,Louisiana Tech +2.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-05T19:44-05:00,Sun 12/6 4:00 PM,Longwood,James Madison,401922050,2344,9.5,9.5,154.5,158.5,ESPN open,9.5,154.5,Longwood +9.5,0,0,100,100,,,,,,,TOTAL up 4; THIN spread sample,1
+2026-12-05T19:44-05:00,Sun 12/6 5:00 PM,Kansas,Missouri,401909791,2305,-5.5,-6.5,154.5,153.5,ESPN open,-5.5,154.5,Kansas -6.5,100,100,0,0,,,100,100,,,THIN spread sample,0
+2026-12-05T19:44-05:00,Sun 12/6 7:00 PM,NC State,Tennessee,401906855,152,3.5,4.5,146.5,146.5,ESPN open,3.5,146.5,NC State +4.5,0,0,100,100,,,0,0,,,THIN spread sample,0
+2026-12-05T19:44-05:00,Sun 12/6 8:00 PM,Vanderbilt,California,401918059,238,-9.5,-9.5,150.5,151.5,ESPN open,-9.5,150.5,Vanderbilt -9.5,100,100,0,0,,,,,,,THIN spread sample,0
