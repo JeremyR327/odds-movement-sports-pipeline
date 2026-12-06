@@ -1,0 +1,6 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-06T17:39-05:00,Sun 12/6 7:00 PM,Tulsa,Missouri State,401925868,202,-10.5,-11.5,141.5,141.5,ESPN open,-10.5,141.5,Tulsa -11.5,14,45,86,55,42,33,65,91,,,SHARP Missouri State +11.5 +31; RLM Tulsa -11.5 (-10.5→-11.5); PUB Under 67%,6
+2026-12-06T17:39-05:00,Sun 12/6 7:05 PM,NC State,Tennessee,401906855,152,3.5,4.5,146.5,146.5,ESPN open,3.5,146.5,NC State +4.5,5,12,95,88,90,58,2,6,,,PUB Tennessee -4.5 88%; SHARP Over +32,3
+2026-12-06T17:39-05:00,Sun 12/6 8:00 PM,Vanderbilt,California,401918059,238,-9.5,-9.5,150.5,151.5,ESPN open,-9.5,150.5,Vanderbilt -9.5,73,97,27,3,1,10,93,94,,,PUB Vanderbilt -9.5 97%; SHARP California +9.5 +24; PUB Under 90%,4
+2026-12-06T17:39-05:00,Mon 12/7 7:00 PM,Indiana,Iowa,401921882,84,2.5,3.5,139.5,139.5,ESPN open,2.5,139.5,Indiana +3.5,100,100,0,0,,,100,100,,,THIN spread sample,0
+2026-12-06T17:39-05:00,Mon 12/7 8:00 PM,William & Mary,Ole Miss,401918458,2729,24.5,24.5,156.5,158.5,ESPN open,24.5,156.5,William & Mary +24.5,0,0,100,100,,,,,,,THIN spread sample,0
