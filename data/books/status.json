@@ -1,13 +1,13 @@
 {
-  "pulled_et": "2026-12-06T15:33-05:00",
+  "pulled_et": "2026-12-06T19:44-05:00",
   "source": "The Odds API",
   "books": "pinnacle,draftkings,fanduel,novig,betonlineag,lowvig,kalshi",
-  "credits_remaining": 416,
-  "credits_used": "84",
+  "credits_remaining": 410,
+  "credits_used": "90",
   "NFL_cost": "2",
-  "NFL": "ok 6 games; lag flags 0; books with lines: pin 6, dk 6, fd 6, nov 6, bol 6, lv 6, kal 6",
+  "NFL": "ok 17 games; lag flags 2; books with lines: pin 2, dk 17, fd 17, nov 17, bol 12, lv 12, kal 14",
   "CFB_cost": "2",
-  "CFB": "ok 26 games; lag flags 1; books with lines: pin 4, dk 13, fd 18, nov 5, bol 5, lv 5, kal 1",
+  "CFB": "ok 49 games; lag flags 1; books with lines: pin 4, dk 13, fd 41, nov 5, bol 14, lv 12, kal 1",
   "CBB_cost": "2",
-  "CBB": "ok 14 games; lag flags 0; books with lines: pin 12, dk 13, fd 13, nov 13, bol 14, lv 14, kal 12"
+  "CBB": "ok 3 games; lag flags 0; books with lines: pin 2, dk 3, fd 3, nov 3, bol 3, lv 3, kal 3"
 }

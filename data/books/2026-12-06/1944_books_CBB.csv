@@ -1,0 +1,21 @@
+pulled_et,event_id,commence_et,away,home,book,last_update,spread_away,spread_away_price,spread_home_price,total,over_price,under_price
+2026-12-06T19:44-05:00,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-06T20:00-05:00,Vanderbilt Commodores,California Golden Bears,betonlineag,2026-12-07T00:43:34Z,-9.0,-110,-110,150.5,-110,-110
+2026-12-06T19:44-05:00,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-06T20:00-05:00,Vanderbilt Commodores,California Golden Bears,kalshi,2026-12-07T00:43:59Z,-9.5,100,-104,150.5,-108,100
+2026-12-06T19:44-05:00,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-06T20:00-05:00,Vanderbilt Commodores,California Golden Bears,novig,2026-12-07T00:43:53Z,-9.5,100,-102,150.5,-106,102
+2026-12-06T19:44-05:00,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-06T20:00-05:00,Vanderbilt Commodores,California Golden Bears,lowvig,2026-12-07T00:43:24Z,-9.0,-106,-106,150.5,-108,-108
+2026-12-06T19:44-05:00,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-06T20:00-05:00,Vanderbilt Commodores,California Golden Bears,draftkings,2026-12-07T00:43:34Z,-9.5,-112,-108,150.5,-116,-105
+2026-12-06T19:44-05:00,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-06T20:00-05:00,Vanderbilt Commodores,California Golden Bears,fanduel,2026-12-07T00:43:28Z,-9.5,-106,-114,151.5,-106,-114
+2026-12-06T19:44-05:00,4b623e9b4f63cef0f5a8d05d8656e5ef,2026-12-06T20:00-05:00,Vanderbilt Commodores,California Golden Bears,pinnacle,2026-12-07T00:43:59Z,-9.0,-114,-102,151.0,-113,-107
+2026-12-06T19:44-05:00,193bbfbe065a4824565bc1c1bcce5450,2026-12-07T19:00-05:00,Indiana Hoosiers,Iowa Hawkeyes,fanduel,2026-12-07T00:43:28Z,3.5,-115,-105,139.5,-110,-110
+2026-12-06T19:44-05:00,193bbfbe065a4824565bc1c1bcce5450,2026-12-07T19:00-05:00,Indiana Hoosiers,Iowa Hawkeyes,kalshi,2026-12-07T00:43:59Z,2.5,108,-113,139.5,-108,104
+2026-12-06T19:44-05:00,193bbfbe065a4824565bc1c1bcce5450,2026-12-07T19:00-05:00,Indiana Hoosiers,Iowa Hawkeyes,novig,2026-12-07T00:43:53Z,,,,139.5,-106,104
+2026-12-06T19:44-05:00,193bbfbe065a4824565bc1c1bcce5450,2026-12-07T19:00-05:00,Indiana Hoosiers,Iowa Hawkeyes,betonlineag,2026-12-07T00:43:34Z,3.0,-108,-112,140.0,-110,-110
+2026-12-06T19:44-05:00,193bbfbe065a4824565bc1c1bcce5450,2026-12-07T19:00-05:00,Indiana Hoosiers,Iowa Hawkeyes,lowvig,2026-12-07T00:43:24Z,3.0,-104,-108,140.0,-108,-108
+2026-12-06T19:44-05:00,193bbfbe065a4824565bc1c1bcce5450,2026-12-07T19:00-05:00,Indiana Hoosiers,Iowa Hawkeyes,draftkings,2026-12-07T00:43:34Z,2.5,-104,-116,139.5,-116,-105
+2026-12-06T19:44-05:00,193bbfbe065a4824565bc1c1bcce5450,2026-12-07T19:00-05:00,Indiana Hoosiers,Iowa Hawkeyes,pinnacle,2026-12-07T00:43:59Z,3.0,-105,-111,140.0,-107,-115
+2026-12-06T19:44-05:00,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-07T20:00-05:00,William & Mary Tribe,Ole Miss Rebels,betonlineag,2026-12-07T00:43:34Z,23.0,-110,-110,158.5,-110,-110
+2026-12-06T19:44-05:00,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-07T20:00-05:00,William & Mary Tribe,Ole Miss Rebels,kalshi,2026-12-07T00:43:59Z,,,,158.5,-104,-108
+2026-12-06T19:44-05:00,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-07T20:00-05:00,William & Mary Tribe,Ole Miss Rebels,novig,2026-12-07T00:43:53Z,,,,158.5,-108,-108
+2026-12-06T19:44-05:00,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-07T20:00-05:00,William & Mary Tribe,Ole Miss Rebels,lowvig,2026-12-07T00:43:24Z,23.0,-106,-106,158.5,-108,-108
+2026-12-06T19:44-05:00,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-07T20:00-05:00,William & Mary Tribe,Ole Miss Rebels,draftkings,2026-12-07T00:43:34Z,22.5,-106,-114,158.5,-108,-112
+2026-12-06T19:44-05:00,f7ec0efcf5d69952991e0e2c88c604d5,2026-12-07T20:00-05:00,William & Mary Tribe,Ole Miss Rebels,fanduel,2026-12-07T00:43:28Z,22.5,-102,-120,158.5,-110,-110
