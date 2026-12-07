@@ -1,14 +1,14 @@
 {
   "date": "2026-12-07",
-  "pulled_et": "2026-12-07T13:44-05:00",
+  "pulled_et": "2026-12-07T15:31-05:00",
   "espn": "ok 20 games",
   "torvik": "ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams",
-  "tr": "ok 365 teams (2026-12-06 1529)",
+  "tr": "ok 365 teams (2026-12-07 1529)",
   "bpi": "ok 365 teams",
   "espn_lines": "14/14 priced games have ESPN's DraftKings opener",
   "cbbd_lines": "skipped: ESPN has DraftKings open + current (saves the CBBD monthly quota)",
-  "dk_splits": "ok 14 games, pulled 12:39",
-  "books": "ok 14 games, pulled 10:41",
+  "dk_splits": "ok 14 games, pulled 15:29",
+  "books": "ok 38 games, pulled 15:31",
   "context": "ok 1133 box scores in view (0 fetched this run, 0 still to backfill), 507 teams",
   "check_names": [
     "Houston Christian @ SE Louisiana: TR -30.7 vs BPI -0.4"
@@ -17,11 +17,11 @@
   "with_line": 14,
   "with_espn_open": 14,
   "flags": 1,
-  "mkt_flags": 6,
+  "mkt_flags": 5,
   "tier1_mkt_flags": 1,
-  "total_flags": 5,
+  "total_flags": 4,
   "fade_flags": 9,
-  "lag_flags": 2,
+  "lag_flags": 1,
   "early_flags": 0,
   "rot_flags": 2,
   "fat_flags": 2,
@@ -33,7 +33,7 @@
     "Welch Flames @ Tennessee Tech Golden Eagles",
     "West Coast Baptist Eagles @ Montana State Bobcats"
   ],
-  "sources": "espn ok 20 games \u00b7 espn_lines 14/14 priced games have ESPN's DraftKings opener \u00b7 torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams \u00b7 tr ok 365 teams (2026-12-06 1529) \u00b7 bpi ok 365 teams",
+  "sources": "espn ok 20 games \u00b7 espn_lines 14/14 priced games have ESPN's DraftKings opener \u00b7 torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams \u00b7 tr ok 365 teams (2026-12-07 1529) \u00b7 bpi ok 365 teams",
   "calibration": {
     "games": 34,
     "with_open": 34,
