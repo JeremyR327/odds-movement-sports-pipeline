@@ -1,29 +1,28 @@
-# CBB lines — DraftKings via ESPN, pull 09:09 ET (first pull today 09:09 ET)
+# CBB lines — DraftKings via ESPN, pull 12:39 ET (first pull today 09:09 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Southern Virginia Knights @ Western Carolina Catamounts | Mon 12-07 11:00 AM | - → - → - | - → - → - | - → - | - → - | - |
 | Christendom Crusaders @ VMI Keydets | Mon 12-07 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | York (NY) Cardinals @ Army Black Knights | Mon 12-07 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Indiana Hoosiers @ Iowa Hawkeyes | Mon 12-07 07:00 PM | +2.5 → +1.5 → +1.5 | 139.5 → 138.5 → 138.5 | +130 → +110 | -155 → -130 | - |
-| Pennsylvania Quakers @ Lafayette Leopards | Mon 12-07 07:00 PM | -4.5 → -4.5 → -4.5 | 150.5 → 149.5 → 149.5 | -142 → -192 | +120 → +160 | - |
-| East Texas A&M Lions @ Lamar Cardinals | Mon 12-07 07:00 PM | +12.5 → +10.5 → +10.5 | 152.5 → 152.5 → 152.5 | +525 → +470 | -750 → -650 | STEAM away 2 |
-| NJIT Highlanders @ Seton Hall Pirates | Mon 12-07 07:00 PM | +25.5 → +26.5 → +26.5 | 136.5 → 136.5 → 136.5 | +3000 → +4000 | -10000 → -50000 | - |
-| Houston Christian Huskies @ SE Louisiana Lions | Mon 12-07 07:00 PM | -1.5 → -2.5 → -2.5 | 138.5 → 140.5 → 140.5 | -110 → -142 | -110 → +120 | TOTAL up 2 |
+| Indiana Hoosiers @ Iowa Hawkeyes | Mon 12-07 07:00 PM | +2.5 → +1.5 → +1.5 | 139.5 → 138.5 → 140.5 | +130 → +102 | -155 → -122 | TODAY tot +2 |
+| Pennsylvania Quakers @ Lafayette Leopards | Mon 12-07 07:00 PM | -4.5 → -4.5 → -4.5 | 150.5 → 149.5 → 151.5 | -142 → -185 | +120 → +154 | TODAY tot +2 |
+| East Texas A&M Lions @ Lamar Cardinals | Mon 12-07 07:00 PM | +12.5 → +10.5 → +10.5 | 152.5 → 152.5 → 151.5 | +525 → +440 | -750 → -600 | STEAM away 2; TODAY tot -1 |
+| NJIT Highlanders @ Seton Hall Pirates | Mon 12-07 07:00 PM | +25.5 → +26.5 → +25.5 | 136.5 → 136.5 → 136.5 | +3000 → +3500 | -10000 → -20000 | TODAY spr -1 |
+| Houston Christian Huskies @ SE Louisiana Lions | Mon 12-07 07:00 PM | -1.5 → -2.5 → -1.5 | 138.5 → 140.5 → 140.5 | -110 → -120 | -110 → +100 | TOTAL up 2; TODAY spr +1 |
 | North Carolina Central Eagles @ VCU Rams | Mon 12-07 07:00 PM | +32.5 → +30.5 → +30.5 | 143.5 → 140.5 → 140.5 | - → - | - → - | STEAM away 2; TOTAL down 3 |
-| Mercyhurst Lakers @ Coppin State Eagles | Mon 12-07 07:00 PM | -3.5 → -2.5 → -2.5 | 133.5 → 129.5 → 129.5 | -185 → -148 | +154 → +124 | TOTAL down 4 |
+| Mercyhurst Lakers @ Coppin State Eagles | Mon 12-07 07:00 PM | -3.5 → -2.5 → -2.5 | 133.5 → 129.5 → 129.5 | -185 → -135 | +154 → +114 | TOTAL down 4 |
 | Warren Wilson Owls @ Charleston Southern Buccaneers | Mon 12-07 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Fairleigh Dickinson Knights @ Fordham Rams | Mon 12-07 07:00 PM | +14.5 → +16.5 → +16.5 | 140.5 → 139.5 → 139.5 | +800 → +1200 | -1350 → -2400 | STEAM home 2 |
-| Alabama A&M Bulldogs @ Mississippi State Bulldogs | Mon 12-07 07:00 PM | +25.5 → +26.5 → +26.5 | 145.5 → 145.5 → 145.5 | +3000 → +3500 | -10000 → -20000 | - |
+| Fairleigh Dickinson Knights @ Fordham Rams | Mon 12-07 07:00 PM | +14.5 → +16.5 → +17.5 | 140.5 → 139.5 → 139.5 | +800 → +1300 | -1350 → -2800 | STEAM home 3; TODAY spr +1 |
+| Alabama A&M Bulldogs @ Mississippi State Bulldogs | Mon 12-07 07:00 PM | +25.5 → +26.5 → +25.5 | 145.5 → 145.5 → 145.5 | +3000 → +2500 | -10000 → -9000 | TODAY spr -1 |
 | Welch Flames @ Tennessee Tech Golden Eagles | Mon 12-07 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Texas A&M-Corpus Christi Islanders @ LSU New Orleans Privateers | Mon 12-07 07:30 PM | -2.5 → -3.5 → -3.5 | 147.5 → 146.5 → 146.5 | -205 → -170 | +170 → +142 | - |
-| Incarnate Word Cardinals @ McNeese Cowboys | Mon 12-07 07:30 PM | +19.5 → +17.5 → +17.5 | 141.5 → 142.5 → 142.5 | +1400 → +1200 | -3200 → -2400 | STEAM away 2 |
-| Florida Gulf Coast Eagles @ Loyola Marymount Lions | Mon 12-07 07:30 PM | +9.5 → +7.5 → +7.5 | 143.5 → 145.5 → 145.5 | +350 → +280 | -455 → -355 | STEAM away 2; TOTAL up 2 |
-| William & Mary Tribe @ Ole Miss Rebels | Mon 12-07 08:00 PM | +24.5 → +21.5 → +21.5 | 156.5 → 157.5 → 157.5 | +1800 → +1700 | -5000 → -4500 | STEAM away 3 |
+| Texas A&M-Corpus Christi Islanders @ LSU New Orleans Privateers | Mon 12-07 07:30 PM | -2.5 → -3.5 → -3.5 | 147.5 → 146.5 → 146.5 | -205 → -162 | +170 → +136 | - |
+| Incarnate Word Cardinals @ McNeese Cowboys | Mon 12-07 07:30 PM | +19.5 → +17.5 → +17.5 | 141.5 → 142.5 → 143.5 | +1400 → +1400 | -3200 → -3200 | STEAM away 2; TOTAL up 2; TODAY tot +1 |
+| Florida Gulf Coast Eagles @ Loyola Marymount Lions | Mon 12-07 07:30 PM | +9.5 → +7.5 → +7.5 | 143.5 → 145.5 → 146.5 | +350 → +260 | -455 → -325 | STEAM away 2; TOTAL up 3; TODAY tot +1 |
+| William & Mary Tribe @ Ole Miss Rebels | Mon 12-07 08:00 PM | +24.5 → +21.5 → +21.5 | 156.5 → 157.5 → 156.5 | +1800 → +2000 | -5000 → -6500 | STEAM away 3; TODAY tot -1 |
 | West Coast Baptist Eagles @ Montana State Bobcats | Mon 12-07 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Alabama State Hornets @ Oklahoma Sooners | Mon 12-07 09:00 PM | +25.5 → +25.5 → +25.5 | 139.5 → 141.5 → 141.5 | +3000 → +3000 | -10000 → -10000 | TOTAL up 2 |
+| Alabama State Hornets @ Oklahoma Sooners | Mon 12-07 09:00 PM | +25.5 → +25.5 → +24.5 | 139.5 → 141.5 → 139.5 | +3000 → +2500 | -10000 → -9000 | TODAY spr -1; TODAY tot -2 |
 | Bucknell Bison @ UMBC Retrievers | Tue 12-08 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Alabama Crimson Tide @ Houston Cougars (neutral) | Tue 12-08 06:30 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Wagner Seahawks @ St. John's Red Storm | Tue 12-08 06:30 PM | - → - → - | - → - → - | - → - | - → - | - |
