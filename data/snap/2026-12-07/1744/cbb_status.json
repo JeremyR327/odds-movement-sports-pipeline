@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-07",
+  "pulled_et": "2026-12-07T17:44-05:00",
+  "espn": "ok 20 games",
+  "torvik": "ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams",
+  "tr": "ok 365 teams (2026-12-07 1529)",
+  "bpi": "ok 365 teams",
+  "espn_lines": "14/14 priced games have ESPN's DraftKings opener",
+  "cbbd_lines": "skipped: ESPN has DraftKings open + current (saves the CBBD monthly quota)",
+  "dk_splits": "ok 22 games, pulled 17:39",
+  "books": "ok 38 games, pulled 15:31",
+  "context": "ok 1133 box scores in view (0 fetched this run, 0 still to backfill), 507 teams",
+  "check_names": [
+    "Houston Christian @ SE Louisiana: TR -30.7 vs BPI -0.4"
+  ],
+  "games_written": 14,
+  "with_line": 14,
+  "with_espn_open": 14,
+  "flags": 1,
+  "mkt_flags": 7,
+  "tier1_mkt_flags": 1,
+  "total_flags": 5,
+  "fade_flags": 9,
+  "lag_flags": 1,
+  "early_flags": 0,
+  "rot_flags": 2,
+  "fat_flags": 2,
+  "alt_flags": 0,
+  "unmatched": [
+    "Christendom Crusaders @ VMI Keydets",
+    "York (NY) Cardinals @ Army Black Knights",
+    "Warren Wilson Owls @ Charleston Southern Buccaneers",
+    "Welch Flames @ Tennessee Tech Golden Eagles",
+    "West Coast Baptist Eagles @ Montana State Bobcats"
+  ],
+  "sources": "espn ok 20 games \u00b7 espn_lines 14/14 priced games have ESPN's DraftKings opener \u00b7 torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams \u00b7 tr ok 365 teams (2026-12-07 1529) \u00b7 bpi ok 365 teams",
+  "calibration": {
+    "games": 34,
+    "with_open": 34,
+    "avg_gap_cons_vs_open": 2.04,
+    "avg_gap_cons_vs_close": 2.18,
+    "avg_move_open_to_close": 0.91,
+    "pct_moved_toward_consensus": 50.0,
+    "flagged_games_graded": 4,
+    "flagged_covered": 1
+  },
+  "results": "2026-12-06: 36 finals",
+  "season_graded": 1124
+}
