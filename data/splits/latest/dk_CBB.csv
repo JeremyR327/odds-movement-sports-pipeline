@@ -1,4 +1,13 @@
 pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
-2026-12-06T19:44-05:00,Sun 12/6 8:00 PM,Vanderbilt,California,401918059,238,-9.5,-9.5,150.5,150.5,ESPN open,-9.5,150.5,Vanderbilt -9.5,73,88,27,12,48,37,87,93,,,PUB Vanderbilt -9.5 88%; SHARP California +9.5 +15,3
-2026-12-06T19:44-05:00,Mon 12/7 7:00 PM,Indiana,Iowa,401921882,84,2.5,2.5,139.5,139.5,ESPN open,2.5,139.5,Indiana +2.5,16,67,84,33,100,100,3,80,,,PUB Indiana +2.5 67%; SHARP Iowa -2.5 +51,3
-2026-12-06T19:44-05:00,Mon 12/7 8:00 PM,William & Mary,Ole Miss,401918458,2729,24.5,22.5,156.5,158.5,ESPN open,24.5,156.5,William & Mary +22.5,0,0,100,100,0,0,,,,,STEAM away 2; THIN spread sample,1
+2026-12-06T22:41-05:00,Mon 12/7 7:00 PM,Indiana,Iowa,401921882,84,2.5,2.5,139.5,139.5,ESPN open,2.5,139.5,Indiana +2.5,23,67,77,33,100,100,33,94,,,PUB Indiana +2.5 67%; SHARP Iowa -2.5 +44,3
+2026-12-06T22:41-05:00,Mon 12/7 7:00 PM,Mercyhurst,Coppin State,401919832,2385,-3.5,-3.5,133.5,131.5,ESPN open,-3.5,133.5,Mercyhurst -3.5,0,0,100,100,,,100,100,,,THIN spread sample,0
+2026-12-06T22:41-05:00,Mon 12/7 7:00 PM,Pennsylvania,Lafayette,401921188,219,-4.5,-3.5,150.5,150.5,ESPN open,-4.5,150.5,,,,,,100,100,100,100,,,,0
+2026-12-06T22:41-05:00,Mon 12/7 7:00 PM,Alabama A&M,Mississippi State,401906796,2010,25.5,26.5,145.5,144.5,ESPN open,25.5,145.5,,,,,,100,100,,,,,,0
+2026-12-06T22:41-05:00,Mon 12/7 7:00 PM,NC Central,VCU,401920204,2428,32.5,31.5,143.5,141.5,ESPN open,32.5,143.5,,,,,,0,0,,,,,,0
+2026-12-06T22:41-05:00,Mon 12/7 7:00 PM,East Texas A&M,Lamar,401920986,2837,12.5,12.5,152.5,152.5,ESPN open,12.5,152.5,,,,,,100,100,,,,,,0
+2026-12-06T22:41-05:00,Mon 12/7 7:00 PM,Fairleigh Dickinson,Fordham,401911205,161,14.5,14.5,140.5,139.5,ESPN open,14.5,140.5,Fairleigh Dickinson +14.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-06T22:41-05:00,Mon 12/7 7:00 PM,NJIT,Seton Hall,401920871,2885,25.5,24.5,136.5,136.5,ESPN open,25.5,136.5,,,,,,0,0,,,,,,0
+2026-12-06T22:41-05:00,Mon 12/7 7:30 PM,Florida Gulf Coast,Loyola Marymount,401917562,526,9.5,8.5,143.5,145.5,ESPN open,9.5,143.5,,,,,,,,100,100,,,,0
+2026-12-06T22:41-05:00,Mon 12/7 7:30 PM,Incarnate Word,McNeese,401924994,2916,19.5,18.5,141.5,141.5,ESPN open,19.5,141.5,Incarnate Word +18.5,100,100,0,0,,,,,,,THIN spread sample,0
+2026-12-06T22:41-05:00,Mon 12/7 7:30 PM,A&M-Corpus Christi,New Orleans,401925052,357,-2.5,-3.5,147.5,146.5,ESPN open,-2.5,147.5,A&M-Corpus Christi -3.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-06T22:41-05:00,Mon 12/7 8:00 PM,William & Mary,Ole Miss,401918458,2729,24.5,21.5,156.5,157.5,ESPN open,24.5,156.5,William & Mary +21.5,0,0,100,100,0,0,0,0,,,STEAM away 3; THIN spread sample,1
