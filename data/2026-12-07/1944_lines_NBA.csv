@@ -1,0 +1,5 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-07T19:44-05:00,401937105,Mon 12-07 08:00 PM,Brooklyn Nets,Chicago Bulls,BKN,CHI,DraftKings,2.5,1.5,-105.0,233.5,226.5,116.0,106.0,-138.0,-125.0,,17,4,2.5,ok
+2026-12-07T19:44-05:00,401937106,Mon 12-07 08:00 PM,Golden State Warriors,New Orleans Pelicans,GS,NO,DraftKings,-3.5,-2.5,-115.0,228.5,234.5,-143.0,-148.0,121.0,124.0,,9,3,-3.5,ok
+2026-12-07T19:44-05:00,401937079,Tue 12-08 07:00 PM,Boston Celtics,Atlanta Hawks,BOS,ATL,DraftKings,-4.5,-4.5,-108.0,207.5,216.5,-180.0,-180.0,151.0,151.0,,2,1,-4.5,ok
+2026-12-07T19:44-05:00,401937080,Tue 12-08 09:30 PM,San Antonio Spurs,Memphis Grizzlies,SA,MEM,DraftKings,-7.5,-8.5,-112.0,215.5,219.5,-287.0,-354.0,234.0,283.0,,24,29,-7.5,ok
