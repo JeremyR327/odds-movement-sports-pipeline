@@ -1,7 +1,7 @@
-# CBB model brief — 2026-12-07 (pulled 19:44 ET)
+# CBB model brief — 2026-12-07 (pulled 22:41 ET)
 
 All numbers are the HOME team's margin (+ = home favored). Edge = fair minus current line; Model flags (Tier 2-3 only): EDGE = edge 3.0-5 pts, CHECK = 5+ (verify names/rosters first). Fair = market weight x opener + the rest x model consensus. MKT = market read from the DraftKings line path + DK splits (RLM, or sharp money with a same-way move); TOTAL = market read on the total (RLM, or sharp money with a same-way move of 1+); FADE = home favorite of 7+ (tracked, not a model call).
-Sources: espn ok 20 games · espn_lines 2/2 priced games have ESPN's DraftKings opener · torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams · tr ok 365 teams (2026-12-07 1529) · bpi ok 365 teams · DK splits ok 21 games, pulled 19:44
+Sources: espn ok 20 games · espn_lines 0/0 priced games have ESPN's DraftKings opener · torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams · tr ok 365 teams (2026-12-07 1529) · bpi ok 365 teams · DK splits ok 26 games, pulled 22:41
 
 ## Bets (pilot: $5 each, max 5 a day)
 
@@ -9,7 +9,7 @@ Sharp-money plays only, best first. Bet the better of FanDuel and Novig if it's 
 
 | Game (ET) | Bet (DK number now) | Best other book | Skip at | Why |
 |---|---|---|---|---|
-| William & Mary @ Ole Miss 8:00 PM | **William & Mary +21.5** | FanDuel +21.5 | William & Mary +20.5 or worse | line moved toward William & Mary even though most bettors are on the other side |
+| no qualifying plays this pull | | | | |
 
 ## Tier 1 market board (both teams top-100: read the market, not the models)
 
@@ -25,13 +25,11 @@ Books: ok 45 games, pulled 19:44 · Context: ok 1133 box scores in view (0 fetch
 
 | Game (ET) | Tier | Open→now (DK) | PIN / FD / NOV | DK h/b | Flags |
 |---|---|---|---|---|---|
-| Alabama State @ Oklahoma 9:00 PM | 3 | +25.5→+24.5 | +24.5 / +25.5 / +24.5 | 20/55 | ROT Alabama State: Paul McMillan IV DNP (avg 32) 11-29 |
+| no context flags this pull | | | | | |
 
 ## All games (flags first)
 
 | Game (ET) | Site | Tier | Line src | Open→now | Total open→now | Torvik | TR | BPI | Cons | Fair | Edge | To model | DK h/b | Flag | MKT | TOTAL | FADE |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| William & Mary @ Ole Miss 8:00 PM | H | 2 | ESPN/DraftKings open+now | +24.5→+21.5 | 156.5→158.5 | +19.8 | +23.3 | +23.6 | +22.7 | +23.6 | +2.1 | yes | 13/33 | — | RLM William & Mary (+24.5→+21.5) | TOTAL-MKT RLM Over (156.5→158.5, 33% of bets) + SHARP Over +32 · FAST | FADE home fav |
-| Alabama State @ Oklahoma 9:00 PM | H | 3 | ESPN/DraftKings open+now | +25.5→+24.5 | 139.5→138.5 | +11.0 | +26.3 | +26.9 | +23.5 | +24.3 | -0.2 | yes | 20/55 | — | — | — | FADE home fav |
 
 0 games had no line yet; they are in slate.csv only.
