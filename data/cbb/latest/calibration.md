@@ -1,32 +1,32 @@
-# CBB calibration, season to date — 1138 games graded (updated 2026-12-08 22:41 ET)
+# CBB calibration, season to date — 1181 games graded (updated 2026-12-09 07:04 ET)
 
 Mean absolute error vs the final margin; lower is better. The closing line is the benchmark to beat.
 
 | Predictor | All | Tier 1 | Tier 2 | Tier 3 |
 |---|---|---|---|---|
-| Closing line | 9.52 (n=1091) | 9.80 (n=142) | 9.47 (n=501) | 9.49 (n=448) |
-| Opener | 9.70 (n=1058) | 9.99 (n=138) | 9.73 (n=488) | 9.59 (n=432) |
-| Torvik | 12.52 (n=1135) | 11.62 (n=143) | 13.53 (n=530) | 11.63 (n=462) |
-| TeamRankings | 11.57 (n=1075) | 10.41 (n=143) | 12.17 (n=499) | 11.26 (n=433) |
-| BPI | 9.86 (n=1093) | 10.01 (n=142) | 9.96 (n=503) | 9.70 (n=448) |
-| Model consensus | 11.52 (n=1138) | 10.57 (n=143) | 12.36 (n=532) | 10.84 (n=463) |
-| Fair line | 9.66 (n=1091) | 9.92 (n=142) | 9.69 (n=501) | 9.56 (n=448) |
+| Closing line | 9.48 (n=1133) | 9.73 (n=146) | 9.46 (n=522) | 9.43 (n=465) |
+| Opener | 9.65 (n=1100) | 9.92 (n=142) | 9.69 (n=509) | 9.52 (n=449) |
+| Torvik | 12.45 (n=1178) | 11.60 (n=147) | 13.46 (n=551) | 11.56 (n=480) |
+| TeamRankings | 11.48 (n=1116) | 10.30 (n=147) | 12.06 (n=519) | 11.19 (n=450) |
+| BPI | 9.83 (n=1135) | 9.93 (n=146) | 9.94 (n=524) | 9.67 (n=465) |
+| Model consensus | 11.43 (n=1181) | 10.48 (n=147) | 12.25 (n=553) | 10.79 (n=481) |
+| Fair line | 9.62 (n=1133) | 9.85 (n=146) | 9.67 (n=522) | 9.50 (n=465) |
 
 Records vs the closing line (break-even at -110 is 52.4%):
-- All model flags (any tier, as logged): 76-76 (50.0%)
-- EDGE flags (Tier 2-3, edge 3-5 pts; from Nov 16): 68-67 (50.4%)
+- All model flags (any tier, as logged): 77-78 (49.7%)
+- EDGE flags (Tier 2-3, edge 3-5 pts; from Nov 16): 69-69 (50.0%)
 - CHECK flags (edge 5+, usually data problems): 8-9 (47.1%)
 - MKT flags, Tier 1 (RLM, or sharp money + steam): 29-18 (61.7%)
-- MKT flags, all tiers: 183-142 (56.3%)
-- FADE (away side vs a home favorite of 7+): 173-151 (53.4%)
-- TOTAL-MKT flags (total RLM, or sharp money + same-way move; from Nov 18): 94-93 (50.3%)
-- Baseline, every game's Under vs the closing total: 549-541 (50.4%) (a TOTAL family must beat this)
-- Pace FAST games, Under vs the closing total: 72-93
-- Pace SLOW games, Under vs the closing total: 87-87
-- Pace CLASH games, Under vs the closing total: 24-22
-- TOTAL-MKT agreeing with pace (Under + SLOW, Over + FAST): 25-30
-- Retired model-total rule (stand-in total 4+ off the close, not de-biased): 312-286
-- Totals MAE: Torvik 13.68 (n=1135) · TR projection 11.75 (n=33) vs closing total 12.14 (n=1090)
+- MKT flags, all tiers: 189-154 (55.1%)
+- FADE (away side vs a home favorite of 7+): 180-167 (51.9%)
+- TOTAL-MKT flags (total RLM, or sharp money + same-way move; from Nov 18): 102-97 (51.3%)
+- Baseline, every game's Under vs the closing total: 576-556 (50.9%) (a TOTAL family must beat this)
+- Pace FAST games, Under vs the closing total: 77-94
+- Pace SLOW games, Under vs the closing total: 92-88
+- Pace CLASH games, Under vs the closing total: 26-25
+- TOTAL-MKT agreeing with pace (Under + SLOW, Over + FAST): 28-31
+- Retired model-total rule (stand-in total 4+ off the close, not de-biased): 327-294
+- Totals MAE: Torvik 13.69 (n=1178) · TR projection 11.75 (n=33) vs closing total 12.17 (n=1132)
 - TR projected margin MAE (Tier 1-type games only): 8.82 (n=33) vs closing line 8.65 (n=33)
 - TR projected total 4+ off the close (side vs the closing total): 0-0
 
@@ -36,23 +36,23 @@ CLV = points the close moved toward the flagged side after the FIRST snapshot th
 
 | Family | n | Avg CLV (pts) | % CLV > 0 | Avg open CLV | % open CLV > 0 | Record vs close | Record at the flag's number |
 |---|---|---|---|---|---|---|---|
-| EDGE (Tier 2-3) | 211 | +0.63 | 41% | -0.26 | 35% | 102-108 (48.6%) | 104-106 (49.5%) |
-| MKT (all tiers) | 398 | -0.03 | 13% | +1.73 | 93% | 223-175 (56.0%) | 221-177 (55.5%) |
+| EDGE (Tier 2-3) | 222 | +0.67 | 43% | -0.21 | 36% | 108-113 (48.9%) | 111-110 (50.2%) |
+| MKT (all tiers) | 421 | -0.02 | 13% | +1.72 | 93% | 230-191 (54.6%) | 227-194 (53.9%) |
 | MKT Tier 1 | 60 | -0.08 | 13% | +1.80 | 85% | 36-24 (60.0%) | 35-25 (58.3%) |
-| TOTAL-MKT | 291 | +0.02 | 15% | +2.06 | 87% | 148-143 (50.9%) | 150-141 (51.5%) |
-| FADE home fav 7+ | 338 | +0.65 | 53% | +0.71 | 57% | 178-160 (52.7%) | 188-150 (55.6%) |
-| ROT (opponent of a team missing a core player) | 236 | +0.07 | 32% | +0.05 | 32% | 115-121 (48.7%) | 117-119 (49.6%) |
-| FAT (opponent of the tired team) | 93 | -0.13 | 26% | -0.27 | 32% | 51-42 (54.8%) | 49-44 (52.7%) |
-| ALT (home team at altitude) | 21 | +0.33 | 24% | +0.11 | 42% | 14-7 (66.7%) | 14-7 (66.7%) |
-| FIRST-MOVE (1.5+ off the opener before 10 AM) | 105 | +0.07 | 32% | +2.30 | 87% | 58-47 (55.2%) | 57-48 (54.3%) |
-| LAG (FanDuel/Novig 1+ off the market, at that book) | 180 | +0.82 | 57% | +0.09 | 38% | 100-80 (55.6%) | 103-77 (57.2%) |
-| MKT + FIRST-MOVE same side | 69 | -0.03 | 20% | +2.71 | 91% | 43-26 (62.3%) | 42-27 (60.9%) |
-| AWAY-DOG +3 to +10, night-before number (tracked) | 171 | +0.43 | 41% | +0.40 | 47% | 94-77 (55.0%) | 97-74 (56.7%) |
-| AWAY-DOG +3 to +10, game-day morning number (tracked) | 252 | +0.18 | 25% | +0.29 | 42% | 139-113 (55.2%) | 145-107 (57.5%) |
-| FAST-OVER: over in FAST-pace games (tracked) | 174 | -0.60 | 30% | -0.35 | 39% | 97-77 (55.7%) | 91-83 (52.3%) |
-| PIN-LEAD: DK number toward Pinnacle's side (tracked) | 208 | +0.15 | 22% | -1.05 | 18% | 107-101 (51.4%) | 110-98 (52.9%) |
+| TOTAL-MKT | 306 | +0.03 | 15% | +2.07 | 88% | 158-148 (51.6%) | 160-146 (52.3%) |
+| FADE home fav 7+ | 362 | +0.68 | 54% | +0.73 | 57% | 186-176 (51.4%) | 198-164 (54.7%) |
+| ROT (opponent of a team missing a core player) | 248 | +0.07 | 32% | +0.05 | 33% | 123-125 (49.6%) | 124-124 (50.0%) |
+| FAT (opponent of the tired team) | 97 | -0.11 | 27% | -0.25 | 32% | 53-44 (54.6%) | 50-47 (51.5%) |
+| ALT (home team at altitude) | 22 | +0.32 | 23% | +0.10 | 40% | 14-8 (63.6%) | 14-8 (63.6%) |
+| FIRST-MOVE (1.5+ off the opener before 10 AM) | 110 | +0.06 | 33% | +2.30 | 87% | 61-49 (55.5%) | 60-50 (54.5%) |
+| LAG (FanDuel/Novig 1+ off the market, at that book) | 187 | +0.81 | 57% | +0.08 | 38% | 104-83 (55.6%) | 106-81 (56.7%) |
+| MKT + FIRST-MOVE same side | 73 | -0.03 | 21% | +2.68 | 92% | 45-28 (61.6%) | 44-29 (60.3%) |
+| AWAY-DOG +3 to +10, night-before number (tracked) | 179 | +0.41 | 40% | +0.39 | 46% | 98-81 (54.7%) | 102-77 (57.0%) |
+| AWAY-DOG +3 to +10, game-day morning number (tracked) | 264 | +0.16 | 25% | +0.29 | 42% | 145-119 (54.9%) | 152-112 (57.6%) |
+| FAST-OVER: over in FAST-pace games (tracked) | 180 | -0.55 | 31% | -0.31 | 40% | 98-82 (54.4%) | 92-88 (51.1%) |
+| PIN-LEAD: DK number toward Pinnacle's side (tracked) | 224 | +0.15 | 22% | -1.03 | 19% | 115-109 (51.3%) | 118-106 (52.7%) |
 
-Away-team baseline vs the closing line (any away-side family must beat this): all 588-502 (53.9%) · conference games 44-36 (55.0%) · non-conference 544-466 (53.9%)
+Away-team baseline vs the closing line (any away-side family must beat this): all 608-524 (53.7%) · conference games 47-36 (56.6%) · non-conference 561-488 (53.5%)
 
 Flag families overlap (a game can be EDGE, FADE and TOTAL at once); judge each on its own record.
 Change weights or thresholds only after ~300 graded games, and only where a gap holds in every tier.
