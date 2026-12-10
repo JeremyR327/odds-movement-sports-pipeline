@@ -1,4 +1,4 @@
-# CBB calibration, season to date — 1181 games graded (updated 2026-12-09 19:44 ET)
+# CBB calibration, season to date — 1181 games graded (updated 2026-12-09 22:41 ET)
 
 Mean absolute error vs the final margin; lower is better. The closing line is the benchmark to beat.
 

@@ -1,0 +1,9 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-09T22:41-05:00,Thu 12/10 2:00 PM,Lamar,Portland,401917565,2320,1.5,1.5,160.5,161.5,ESPN open,1.5,160.5,Lamar +1.5,0,0,100,100,100,100,37,67,,,THIN spread sample,0
+2026-12-09T22:41-05:00,Thu 12/10 7:00 PM,Iowa State,Iowa,401909778,66,-1.5,-1.5,133.5,133.5,ESPN open,-1.5,133.5,Iowa State -1.5,100,100,0,0,0,0,26,71,,,THIN spread sample,0
+2026-12-09T22:41-05:00,Thu 12/10 7:00 PM,William & Mary,Delaware,401918459,2729,1.5,-2.5,153.5,154.5,ESPN open,1.5,153.5,William & Mary -2.5,0,0,100,100,,,15,17,,,STEAM away 4; FLIP favorite; THIN spread sample,1
+2026-12-09T22:41-05:00,Thu 12/10 7:00 PM,Vermont,Merrimack,401920697,261,3.5,3.5,127.5,127.5,ESPN open,3.5,127.5,Vermont +3.5,0,0,100,100,,,0,0,,,THIN spread sample,0
+2026-12-09T22:41-05:00,Thu 12/10 8:00 PM,Air Force,Austin Peay,401911341,2005,6.5,7.5,166.5,165.5,ESPN open,6.5,166.5,Air Force +7.5,0,0,100,100,,,0,0,,,THIN spread sample,0
+2026-12-09T22:41-05:00,Thu 12/10 8:00 PM,Nicholls State,Rice,401921100,2447,11.5,11.5,145.5,147.5,ESPN open,11.5,145.5,Nicholls State +11.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-09T22:41-05:00,Thu 12/10 8:00 PM,Loyola Chicago,Howard,401927394,2350,-1.5,-1.5,142.5,145.5,ESPN open,-1.5,142.5,,,,,,,,100,100,,,TOTAL up 3,1
+2026-12-09T22:41-05:00,Thu 12/10 10:00 PM,SE Louisiana,California,401918060,2545,19.5,20.5,143.5,143.5,ESPN open,19.5,143.5,SE Louisiana +20.5,0,0,100,100,,,,,,,THIN spread sample,0
