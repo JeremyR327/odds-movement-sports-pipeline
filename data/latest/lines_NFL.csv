@@ -14,3 +14,18 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2026-12-10T09:09-05:00,401873121,Sun 12-13 04:25 PM,New York Giants,Seattle Seahawks,NYG,SEA,DraftKings,7.5,7.5,-116.0,45.5,40.5,280.0,290.0,-355.0,-363.0,,19,26,7.5,ok
 2026-12-10T09:09-05:00,401873122,Sun 12-13 08:20 PM,Buffalo Bills,Green Bay Packers,BUF,GB,DraftKings,1.5,-2.5,-114.0,49.5,49.5,100.0,-143.0,-120.0,121.0,,2,9,1.5,ok
 2026-12-10T09:09-05:00,401873123,Mon 12-14 08:15 PM,Pittsburgh Steelers,Jacksonville Jaguars,PIT,JAX,DraftKings,3.0,6.5,-107.0,44.5,38.5,140.0,243.0,-166.0,-299.0,,23,30,3.0,ok
+2026-12-10T12:39-05:00,401873109,Thu 12-10 08:15 PM,Minnesota Vikings,New England Patriots,MIN,NE,DraftKings,4.5,-4.5,-114.0,43.5,39.5,185.0,-234.0,-225.0,194.0,,16,17,4.5,ok
+2026-12-10T12:39-05:00,401873119,Sun 12-13 01:00 PM,Kansas City Chiefs,Cincinnati Bengals,KC,CIN,DraftKings,1.5,-2.5,-120.0,48.5,46.5,-105.0,-144.0,-115.0,122.0,,12,4,1.5,ok
+2026-12-10T12:39-05:00,401873110,Sun 12-13 01:00 PM,Atlanta Falcons,Cleveland Browns,ATL,CLE,DraftKings,1.5,3.0,-102.0,40.5,35.5,-102.0,145.0,-118.0,-172.0,,1,5,1.5,ok
+2026-12-10T12:39-05:00,401873117,Sun 12-13 01:00 PM,Tennessee Titans,Detroit Lions,TEN,DET,DraftKings,7.5,9.5,-108.0,47.5,53.5,280.0,416.0,-355.0,-552.0,,10,8,7.5,ok
+2026-12-10T12:39-05:00,401873111,Sun 12-13 01:00 PM,Chicago Bears,Miami Dolphins,CHI,MIA,DraftKings,-5.5,-15.5,-110.0,46.5,40.5,-245.0,-1320.0,200.0,800.0,,3,15,-5.5,ok
+2026-12-10T12:39-05:00,401873112,Sun 12-13 01:00 PM,Denver Broncos,New York Jets,DEN,NYJ,DraftKings,-5.5,-3.0,-105.0,40.5,42.5,-245.0,-157.0,200.0,132.0,,7,20,-5.5,ok
+2026-12-10T12:39-05:00,401873114,Sun 12-13 01:00 PM,Indianapolis Colts,Philadelphia Eagles,IND,PHI,DraftKings,5.5,3.0,-114.0,46.5,42.5,200.0,135.0,-245.0,-160.0,,11,21,5.5,ok
+2026-12-10T12:39-05:00,401873113,Sun 12-13 01:00 PM,Houston Texans,Washington Commanders,HOU,WSH,DraftKings,-2.5,-3.0,-110.0,44.5,44.5,-130.0,-157.0,110.0,132.0,,34,28,-2.5,ok
+2026-12-10T12:39-05:00,401873115,Sun 12-13 01:00 PM,New Orleans Saints,Carolina Panthers,NO,CAR,DraftKings,2.5,5.5,-111.0,43.5,45.5,120.0,203.0,-142.0,-245.0,,18,29,2.5,ok
+2026-12-10T12:39-05:00,401873116,Sun 12-13 01:00 PM,Tampa Bay Buccaneers,Baltimore Ravens,TB,BAL,DraftKings,6.0,2.5,-111.0,48.5,43.5,215.0,118.0,-265.0,-140.0,,27,33,6.0,ok
+2026-12-10T12:39-05:00,401873118,Sun 12-13 04:05 PM,Los Angeles Chargers,Las Vegas Raiders,LAC,LV,DraftKings,-5.5,2.5,-102.0,43.5,43.5,-245.0,130.0,200.0,-154.0,,24,13,-5.5,ok
+2026-12-10T12:39-05:00,401873120,Sun 12-13 04:25 PM,Los Angeles Rams,San Francisco 49ers,LAR,SF,DraftKings,-1.5,5.5,-106.0,49.5,46.5,-120.0,215.0,100.0,-261.0,,14,25,-1.5,ok
+2026-12-10T12:39-05:00,401873121,Sun 12-13 04:25 PM,New York Giants,Seattle Seahawks,NYG,SEA,DraftKings,7.5,7.5,-116.0,45.5,40.5,280.0,291.0,-355.0,-365.0,,19,26,7.5,ok
+2026-12-10T12:39-05:00,401873122,Sun 12-13 08:20 PM,Buffalo Bills,Green Bay Packers,BUF,GB,DraftKings,1.5,-2.5,-114.0,49.5,49.5,100.0,-143.0,-120.0,121.0,,2,9,1.5,ok
+2026-12-10T12:39-05:00,401873123,Mon 12-14 08:15 PM,Pittsburgh Steelers,Jacksonville Jaguars,PIT,JAX,DraftKings,3.0,6.5,-107.0,44.5,38.5,140.0,245.0,-166.0,-301.0,,23,30,3.0,ok
