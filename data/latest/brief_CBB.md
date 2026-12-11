@@ -1,4 +1,4 @@
-# CBB lines — DraftKings via ESPN, pull 12:39 ET (first pull today 09:09 ET)
+# CBB lines — DraftKings via ESPN, pull 15:29 ET (first pull today 09:09 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
@@ -7,19 +7,19 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Cumberland Phoenix @ North Alabama Lions | Fri 12-11 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Kentucky Christian Knights @ Liberty Flames | Fri 12-11 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | South Carolina State Bulldogs @ Northern Kentucky Norse | Fri 12-11 07:00 PM | +10.5 → +8.5 → +8.5 | 146.5 → 147.5 → 145.5 | +303 → +325 | -383 → -414 | STEAM away 2; TODAY tot -2 |
-| UNC Greensboro Spartans @ NC State Wolfpack | Fri 12-11 07:00 PM | +24.5 → +23.5 → +23.5 | 152.5 → 149.5 → 148.5 | +2500 → +2200 | -6400 → -5300 | TOTAL down 4; TODAY tot -1 |
+| UNC Greensboro Spartans @ NC State Wolfpack | Fri 12-11 07:00 PM | +24.5 → +23.5 → +23.5 | 152.5 → 149.5 → 148.5 | +2500 → +2500 | -6400 → -6400 | TOTAL down 4; TODAY tot -1 |
 | Army Black Knights @ Columbia Lions | Fri 12-11 07:00 PM | +12.5 → +10.5 → +10.5 | 136.5 → 137.5 → 137.5 | +441 → +462 | -552 → -610 | STEAM away 2 |
-| Tennessee State Tigers @ Western Illinois Leathernecks | Fri 12-11 07:00 PM | -11.5 → -11.5 → -11.5 | 144.5 → 145.5 → 146.5 | -544 → -720 | +417 → +531 | TOTAL up 2; TODAY tot +1 |
+| Tennessee State Tigers @ Western Illinois Leathernecks | Fri 12-11 07:00 PM | -11.5 → -11.5 → -11.5 | 144.5 → 145.5 → 145.5 | -544 → -720 | +417 → +531 | - |
 | North Carolina Central Eagles @ Drake Bulldogs | Fri 12-11 07:30 PM | +18.5 → +17.5 → +17.5 | 137.5 → 138.5 → 138.5 | +1280 → +1280 | -2200 → -2200 | - |
-| Tennessee Volunteers @ Purdue Boilermakers | Fri 12-11 08:00 PM | -1.5 → -2.5 → -2.5 | 137.5 → 135.5 → 136.5 | -120 → -154 | +100 → +128 | TODAY tot +1 |
-| Wyoming Cowboys @ Colorado State Rams | Fri 12-11 08:00 PM | +1.5 → -1.5 → -1.5 | 147.5 → 149.5 → 148.5 | -101 → -121 | -120 → +101 | STEAM away 3; FLIP; TODAY tot -1 |
-| Grand Canyon Lopes @ Memphis Tigers | Fri 12-11 08:00 PM | +2.5 → +1.5 → +1.5 | 159.5 → 161.5 → 161.5 | +128 → +112 | -155 → -136 | TOTAL up 2 |
-| Wichita State Shockers @ Kansas State Wildcats (neutral) | Fri 12-11 08:30 PM | -7.5 → -6.5 → -6.5 | 155.5 → 155.5 → 155.5 | -330 → -261 | +264 → +212 | - |
-| Lamar Cardinals @ Oregon State Beavers | Fri 12-11 09:30 PM | +13.5 → +13.5 → +14.5 | 168.5 → 165.5 → 167.5 | +780 → +850 | -1140 → -1260 | TODAY spr +1; TODAY tot +2 |
+| Tennessee Volunteers @ Purdue Boilermakers | Fri 12-11 08:00 PM | -1.5 → -2.5 → -2.5 | 137.5 → 135.5 → 136.5 | -120 → -166 | +100 → +137 | TODAY tot +1 |
+| Wyoming Cowboys @ Colorado State Rams | Fri 12-11 08:00 PM | +1.5 → -1.5 → -1.5 | 147.5 → 149.5 → 149.5 | -101 → -117 | -120 → -103 | STEAM away 3; FLIP; TOTAL up 2 |
+| Grand Canyon Lopes @ Memphis Tigers | Fri 12-11 08:00 PM | +2.5 → +1.5 → +1.5 | 159.5 → 161.5 → 160.5 | +128 → +112 | -155 → -136 | TODAY tot -1 |
+| Wichita State Shockers @ Kansas State Wildcats (neutral) | Fri 12-11 08:30 PM | -7.5 → -6.5 → -6.5 | 155.5 → 155.5 → 154.5 | -330 → -271 | +264 → +220 | TODAY tot -1 |
+| Lamar Cardinals @ Oregon State Beavers | Fri 12-11 09:30 PM | +13.5 → +13.5 → +15.5 | 168.5 → 165.5 → 167.5 | +780 → +950 | -1140 → -1460 | STEAM home 2; TODAY spr +2; TODAY tot +2 |
 | Prairie View A&M Panthers @ San Diego Toreros | Fri 12-11 09:30 PM | +16.5 → +18.5 → +18.5 | 142.5 → 137.5 → 137.5 | +1540 → +1660 | -2900 → -3200 | STEAM home 2; TOTAL down 5 |
-| Northern Iowa Panthers @ UC Irvine Anteaters | Fri 12-11 10:00 PM | +11.5 → +11.5 → +11.5 | 145.5 → 146.5 → 146.5 | +515 → +547 | -690 → -740 | - |
+| Northern Iowa Panthers @ UC Irvine Anteaters | Fri 12-11 10:00 PM | +11.5 → +11.5 → +11.5 | 145.5 → 146.5 → 146.5 | +515 → +535 | -690 → -720 | - |
 | Montana State Bobcats @ San Diego State Aztecs | Fri 12-11 10:00 PM | +13.5 → +14.5 → +13.5 | 146.5 → 146.5 → 146.5 | +810 → +800 | -1200 → -1180 | TODAY spr -1 |
-| Georgia Tech Yellow Jackets @ Florida Gators (neutral) | Sat 12-12 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Georgia Tech Yellow Jackets @ Florida Gators (neutral) | Sat 12-12 12:00 PM | +23.5 → - → +23.5 | 159.5 → - → 159.5 | +2300 → +2300 | -5700 → -5700 | - |
 | UCF Knights @ Indiana Hoosiers | Sat 12-12 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Villanova Wildcats @ Wisconsin Badgers (neutral) | Sat 12-12 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | George Washington Revolutionaries @ Boston College Eagles | Sat 12-12 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
@@ -66,7 +66,7 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Chicago State Cougars @ Valparaiso Beacons | Sat 12-12 03:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | UC Riverside Highlanders @ California Golden Bears | Sat 12-12 03:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Florida State Seminoles @ Texas A&M Aggies (neutral) | Sat 12-12 03:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| St. John's Red Storm @ Alabama Crimson Tide (neutral) | Sat 12-12 03:30 PM | -5.5 → -4.5 → -4.5 | 172.5 → 172.5 → 172.5 | -251 → -216 | +204 → +177 | - |
+| St. John's Red Storm @ Alabama Crimson Tide (neutral) | Sat 12-12 03:30 PM | -5.5 → -4.5 → -4.5 | 172.5 → 172.5 → 172.5 | -251 → -200 | +204 → +164 | - |
 | Washington State Cougars @ UNLV Rebels (neutral) | Sat 12-12 03:45 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Louisville Cardinals @ Kentucky Wildcats | Sat 12-12 04:00 PM | -1.5 → -1.5 → -1.5 | 154.5 → 154.5 → 154.5 | -129 → -129 | +107 → +107 | - |
 | Indiana State Sycamores @ Oregon Ducks | Sat 12-12 04:00 PM | - → - → - | - → - → - | - → - | - → - | - |
@@ -87,7 +87,7 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | UNC Wilmington Seahawks @ Georgia Southern Eagles | Sat 12-12 05:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Utah Valley Wolverines @ Pacific Tigers | Sat 12-12 05:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Mercyhurst Lakers @ Syracuse Orange | Sat 12-12 05:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Miami Hurricanes @ Texas Longhorns (neutral) | Sat 12-12 05:30 PM | -1.5 → +1.5 → +1.5 | 153.5 → 153.5 → 153.5 | -140 → +110 | +116 → -133 | STEAM home 3; FLIP |
+| Miami Hurricanes @ Texas Longhorns (neutral) | Sat 12-12 05:30 PM | -1.5 → +1.5 → +1.5 | 153.5 → 153.5 → 153.5 | -140 → +105 | +116 → -127 | STEAM home 3; FLIP |
 | Idaho Vandals @ South Dakota State Jackrabbits | Sat 12-12 05:30 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Montana Grizzlies @ Cal Poly Mustangs | Sat 12-12 05:30 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Justice Lions @ Idaho State Bengals | Sat 12-12 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
@@ -101,16 +101,16 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | SUNY Oneonta Red Dragons @ Marist Red Foxes | Sat 12-12 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Siena Saints @ UAlbany Great Danes | Sat 12-12 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Kentucky Christian Knights @ Marshall Thundering Herd | Sat 12-12 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Colgate Raiders @ Iona Gaels | Sat 12-12 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Colgate Raiders @ Iona Gaels | Sat 12-12 07:00 PM | -2.5 → - → -2.5 | 128.5 → - → 129.5 | -132 → -132 | +109 → +109 | - |
 | UAB Blazers @ Western Kentucky Hilltoppers | Sat 12-12 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Santa Clara Broncos @ Murray State Racers (neutral) | Sat 12-12 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Santa Clara Broncos @ Murray State Racers (neutral) | Sat 12-12 11:59 PM | - → - → - | - → - → - | - → - | - → - | - |
 | South Florida Bulls @ Dayton Flyers | Sat 12-12 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Massachusetts Minutemen @ Kent State Golden Flashes | Sat 12-12 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Massachusetts Minutemen @ Kent State Golden Flashes | Sat 12-12 07:00 PM | +5.5 → - → +5.5 | 143.5 → - → 143.5 | +186 → +186 | -227 → -227 | - |
 | Canisius Golden Griffins @ Duquesne Dukes | Sat 12-12 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Kansas Jayhawks @ UConn Huskies | Sat 12-12 08:00 PM | -1.5 → -1.5 → -1.5 | 149.5 → 149.5 → 149.5 | -120 → -117 | -101 → -104 | - |
-| Yale Bulldogs @ UC Santa Barbara Gauchos (neutral) | Sat 12-12 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| IU Indianapolis Jaguars @ Loyola Chicago Ramblers | Sat 12-12 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Southern Illinois Salukis @ Little Rock Trojans | Sat 12-12 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Kansas Jayhawks @ UConn Huskies | Sat 12-12 08:00 PM | -1.5 → -1.5 → +1.5 | 149.5 → 149.5 → 149.5 | -120 → -101 | -101 → -120 | STEAM home 3; FLIP; TODAY spr +3 |
+| Yale Bulldogs @ UC Santa Barbara Gauchos (neutral) | Sat 12-12 08:00 PM | +8.5 → - → +8.5 | 133.5 → - → 133.5 | +324 → +324 | -412 → -412 | - |
+| IU Indianapolis Jaguars @ Loyola Chicago Ramblers | Sat 12-12 08:00 PM | +12.5 → - → +12.5 | 149.5 → - → 149.5 | - → - | - → - | - |
+| Southern Illinois Salukis @ Little Rock Trojans | Sat 12-12 08:00 PM | -3.5 → - → -3.5 | 153.5 → - → 153.5 | -166 → -166 | +137 → +137 | - |
 | Puget Sound Loggers @ Seattle U Redhawks | Sat 12-12 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Stanton Elks @ UC San Diego Tritons | Sat 12-12 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Southern Utah Thunderbirds @ San José State Spartans | Sat 12-12 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
@@ -119,5 +119,5 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Winthrop Eagles @ Utah State Aggies | Sat 12-12 10:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | North Dakota Fighting Hawks @ Cal State Northridge Matadors | Sat 12-12 10:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Sam Houston Bearkats @ Nevada Wolf Pack | Sat 12-12 10:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Gonzaga Bulldogs @ Creighton Bluejays | Sat 12-12 10:00 PM | -1.5 → -1.5 → -1.5 | 159.5 → 159.5 → 159.5 | -143 → -123 | +119 → +102 | - |
+| Gonzaga Bulldogs @ Creighton Bluejays | Sat 12-12 10:00 PM | -1.5 → -1.5 → -1.5 | 159.5 → 159.5 → 158.5 | -143 → -123 | +119 → +102 | TODAY tot -1 |
 | SE Louisiana Lions @ Hawai'i Rainbow Warriors | Sat 12-12 11:59 PM | - → - → - | - → - → - | - → - | - → - | - |
