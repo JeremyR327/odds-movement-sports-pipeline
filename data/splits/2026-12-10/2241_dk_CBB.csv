@@ -1,0 +1,18 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-10T22:41-05:00,Fri 12/11 12:00 PM,Denver,UTSA,401926231,2172,2.5,2.5,146.5,146.5,ESPN open,2.5,146.5,Denver +2.5,0,0,100,100,0,0,,,,,THIN spread sample,0
+2026-12-10T22:41-05:00,Fri 12/11 7:00 PM,UNC Greensboro,NC State,401918963,2430,24.5,24.5,152.5,151.5,ESPN open,24.5,152.5,UNC Greensboro +24.5,0,0,100,100,99,50,0,0,,,SHARP Over +49; THIN spread sample,2
+2026-12-10T22:41-05:00,Fri 12/11 7:00 PM,Tennessee State,Western Illinois,401911710,2634,-11.5,-12.5,144.5,144.5,ESPN open,-11.5,144.5,Tennessee State -12.5,100,100,0,0,0,0,100,100,,,THIN spread sample,0
+2026-12-10T22:41-05:00,Fri 12/11 7:00 PM,Army,Columbia,401912236,349,12.5,11.5,136.5,136.5,ESPN open,12.5,136.5,Army +11.5,0,0,100,100,0,0,,,,,THIN spread sample,0
+2026-12-10T22:41-05:00,Fri 12/11 7:30 PM,NC Central,Drake,401927355,2428,18.5,18.5,137.5,137.5,ESPN open,18.5,137.5,,,,,,100,100,,,,,,0
+2026-12-10T22:41-05:00,Fri 12/11 8:00 PM,Tennessee,Purdue,401906856,2633,-1.5,-1.5,137.5,136.5,ESPN open,-1.5,137.5,Tennessee -1.5,97,75,3,25,100,100,100,100,,,PUB Tennessee -1.5 75%; SHARP Tennessee -1.5 +22,3
+2026-12-10T22:41-05:00,Fri 12/11 8:00 PM,Grand Canyon,Memphis,401911402,2253,2.5,1.5,159.5,160.5,ESPN open,2.5,159.5,Grand Canyon +1.5,0,0,100,100,100,100,95,25,,,THIN spread sample,0
+2026-12-10T22:41-05:00,Fri 12/11 8:00 PM,Wyoming,Colorado State,401924923,2751,1.5,1.5,147.5,149.5,ESPN open,1.5,147.5,Wyoming +1.5,0,0,100,100,0,0,100,100,,,THIN spread sample,0
+2026-12-10T22:41-05:00,Fri 12/11 8:30 PM,Wichita State,Kansas State,401909803,2724,-7.5,-7.5,155.5,155.5,ESPN open,-7.5,155.5,Wichita State -7.5,100,100,0,0,0,0,100,100,,,THIN spread sample,0
+2026-12-10T22:41-05:00,Fri 12/11 9:30 PM,Lamar,Oregon State,401925016,2320,13.5,13.5,168.5,167.5,ESPN open,13.5,168.5,,,,,,0,0,,,,,,0
+2026-12-10T22:41-05:00,Fri 12/11 10:00 PM,Northern Iowa,UC Irvine,401927391,2460,11.5,11.5,145.5,145.5,ESPN open,11.5,145.5,Northern Iowa +11.5,0,0,100,100,100,100,,,,,THIN spread sample,0
+2026-12-10T22:41-05:00,Fri 12/11 10:00 PM,Montana State,San Diego State,401925883,147,13.5,14.5,146.5,146.5,ESPN open,13.5,146.5,,,,,,0,0,,,,,,0
+2026-12-10T22:41-05:00,Sat 12/12 3:30 PM,St. Johns,Alabama,,2599,,,,,,,,,,,,,,,100,89,,,,0
+2026-12-10T22:41-05:00,Sat 12/12 4:00 PM,Louisville,Kentucky,,97,,,,,,,,Louisville -1.5,0,0,100,100,,,27,75,,,THIN spread sample,0
+2026-12-10T22:41-05:00,Sat 12/12 5:30 PM,Miami FL,Texas,,2390,,,,,,,,Miami FL +1.5,0,0,100,100,,,9,33,,,THIN spread sample,0
+2026-12-10T22:41-05:00,Sat 12/12 8:00 PM,Kansas,UConn,,2305,,,,,,,,Kansas -1.5,0,0,100,100,,,84,78,,,THIN spread sample,0
+2026-12-10T22:41-05:00,Sat 12/12 10:00 PM,Gonzaga,Creighton,,2250,,,,,,,,Gonzaga -1.5,0,0,100,100,,,100,100,,,THIN spread sample,0
