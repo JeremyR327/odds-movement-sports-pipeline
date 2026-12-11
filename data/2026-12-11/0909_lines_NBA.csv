@@ -1,0 +1,10 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-11T09:09-05:00,401909456,Fri 12-11 08:00 PM,San Antonio Spurs,Boston Celtics,SA,BOS,DraftKings,-2.5,-1.5,-115.0,210.5,213.5,-148.0,-130.0,125.0,110.0,neutral,24,2,-2.5,ok
+2026-12-11T09:09-05:00,401910090,Sat 12-12 05:00 PM,Milwaukee Bucks,Memphis Grizzlies,MIL,MEM,,,,,,,,,,,,15,29,,no_spread
+2026-12-11T09:09-05:00,401910091,Sat 12-12 07:00 PM,Charlotte Hornets,Washington Wizards,CHA,WSH,,,,,,,,,,,,30,27,,no_spread
+2026-12-11T09:09-05:00,401910092,Sat 12-12 07:30 PM,Orlando Magic,Philadelphia 76ers,ORL,PHI,,,,,,,,,,,,19,20,,no_spread
+2026-12-11T09:09-05:00,401910093,Sat 12-12 08:00 PM,Golden State Warriors,Cleveland Cavaliers,GS,CLE,,,,,,,,,,,,9,5,,no_spread
+2026-12-11T09:09-05:00,401910094,Sat 12-12 08:30 PM,New York Knicks,Miami Heat,NY,MIA,,,,,,,,,,,,18,14,,no_spread
+2026-12-11T09:09-05:00,401910095,Sat 12-12 09:00 PM,Minnesota Timberwolves,Phoenix Suns,MIN,PHX,,,,,,,,,,,,16,21,,no_spread
+2026-12-11T09:09-05:00,401910096,Sat 12-12 09:30 PM,Denver Nuggets,Utah Jazz,DEN,UTAH,,,,,,,,,,,,7,26,,no_spread
+2026-12-11T09:09-05:00,401910097,Sat 12-12 10:00 PM,Atlanta Hawks,Portland Trail Blazers,ATL,POR,,,,,,,,,,,,1,22,,no_spread
