@@ -1,0 +1,9 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-10T19:44-05:00,401937112,Thu 12-10 08:00 PM,Toronto Raptors,Milwaukee Bucks,TOR,MIL,DraftKings,-6.5,-7.5,-106.0,224.5,228.5,-264.0,-285.0,217.0,232.0,,28,15,-6.5,ok
+2026-12-10T19:44-05:00,401938765,Thu 12-10 08:00 PM,Portland Trail Blazers,Dallas Mavericks,POR,DAL,DraftKings,1.5,1.5,-106.0,226.5,226.5,106.0,106.0,-126.0,-125.0,,22,6,1.5,ok
+2026-12-10T19:44-05:00,401937113,Thu 12-10 09:00 PM,Oklahoma City Thunder,Phoenix Suns,OKC,PHX,DraftKings,-2.5,-3.5,-115.0,222.5,222.5,-158.0,-166.0,133.0,140.0,,25,21,-2.5,ok
+2026-12-10T19:44-05:00,401937114,Thu 12-10 10:00 PM,Denver Nuggets,Golden State Warriors,DEN,GS,DraftKings,-1.5,-1.5,-116.0,231.5,234.5,-114.0,-130.0,-104.0,110.0,,7,9,-1.5,ok
+2026-12-10T19:44-05:00,401937115,Thu 12-10 10:00 PM,Utah Jazz,Los Angeles Lakers,UTAH,LAL,DraftKings,6.5,6.5,-114.0,223.5,223.5,194.0,197.0,-235.0,-238.0,,26,13,6.5,ok
+2026-12-10T19:44-05:00,401937116,Thu 12-10 10:00 PM,Minnesota Timberwolves,Sacramento Kings,MIN,SAC,DraftKings,-9.5,-10.5,-110.0,218.5,216.5,-368.0,-440.0,293.0,343.0,,16,23,-9.5,ok
+2026-12-10T19:44-05:00,401937117,Thu 12-10 10:30 PM,Houston Rockets,LA Clippers,HOU,LAC,DraftKings,-9.5,-9.5,-105.0,220.5,220.5,-405.0,-405.0,319.0,319.0,,10,12,-9.5,ok
+2026-12-10T19:44-05:00,401909456,Fri 12-11 08:00 PM,San Antonio Spurs,Boston Celtics,SA,BOS,DraftKings,-2.5,-1.5,-110.0,210.5,211.5,-148.0,-130.0,125.0,110.0,neutral,24,2,-2.5,ok
