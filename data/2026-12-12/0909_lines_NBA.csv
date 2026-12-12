@@ -1,0 +1,15 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-12T09:09-05:00,401910090,Sat 12-12 05:00 PM,Milwaukee Bucks,Memphis Grizzlies,MIL,MEM,DraftKings,8.5,8.5,-113.0,226.5,226.5,247.0,287.0,-305.0,-360.0,,15,29,8.5,ok
+2026-12-12T09:09-05:00,401910091,Sat 12-12 07:00 PM,Charlotte Hornets,Washington Wizards,CHA,WSH,DraftKings,1.5,1.5,-113.0,216.5,218.5,102.0,-101.0,-121.0,-117.0,,30,27,1.5,ok
+2026-12-12T09:09-05:00,401910092,Sat 12-12 07:30 PM,Orlando Magic,Philadelphia 76ers,ORL,PHI,DraftKings,3.5,3.5,-115.0,216.5,215.5,128.0,125.0,-152.0,-148.0,,19,20,3.5,ok
+2026-12-12T09:09-05:00,401910093,Sat 12-12 08:00 PM,Golden State Warriors,Cleveland Cavaliers,GS,CLE,DraftKings,3.5,2.5,-108.0,234.5,232.5,130.0,120.0,-154.0,-142.0,,9,5,3.5,ok
+2026-12-12T09:09-05:00,401910094,Sat 12-12 08:30 PM,New York Knicks,Miami Heat,NY,MIA,DraftKings,2.5,2.5,-110.0,225.5,223.5,112.0,110.0,-133.0,-130.0,,18,14,2.5,ok
+2026-12-12T09:09-05:00,401910095,Sat 12-12 09:00 PM,Minnesota Timberwolves,Phoenix Suns,MIN,PHX,DraftKings,-2.5,-1.5,-117.0,220.5,216.5,-134.0,-129.0,113.0,109.0,,16,21,-2.5,ok
+2026-12-12T09:09-05:00,401910096,Sat 12-12 09:30 PM,Denver Nuggets,Utah Jazz,DEN,UTAH,DraftKings,-6.5,-5.5,-110.0,231.5,235.5,-232.0,-217.0,192.0,180.0,,7,26,-6.5,ok
+2026-12-12T09:09-05:00,401910097,Sat 12-12 10:00 PM,Atlanta Hawks,Portland Trail Blazers,ATL,POR,DraftKings,1.5,1.5,-112.0,225.5,228.5,108.0,-101.0,-128.0,-117.0,,1,22,1.5,ok
+2026-12-12T09:09-05:00,401910098,Sun 12-13 03:00 PM,Boston Celtics,Brooklyn Nets,BOS,BKN,,,,,,,,,,,,2,17,,no_spread
+2026-12-12T09:09-05:00,401910099,Sun 12-13 03:30 PM,Toronto Raptors,Oklahoma City Thunder,TOR,OKC,,,,,,,,,,,,28,25,,no_spread
+2026-12-12T09:09-05:00,401910100,Sun 12-13 05:00 PM,Detroit Pistons,Indiana Pacers,DET,IND,,,,,,,,,,,,8,11,,no_spread
+2026-12-12T09:09-05:00,401910101,Sun 12-13 06:00 PM,Houston Rockets,Chicago Bulls,HOU,CHI,,,,,,,,,,,,10,4,,no_spread
+2026-12-12T09:09-05:00,401910102,Sun 12-13 07:00 PM,LA Clippers,San Antonio Spurs,LAC,SA,,,,,,,,,,,,12,24,,no_spread
+2026-12-12T09:09-05:00,401910103,Sun 12-13 09:00 PM,New Orleans Pelicans,Sacramento Kings,NO,SAC,,,,,,,,,,,,3,23,,no_spread
