@@ -1,17 +1,17 @@
-# NBA lines — DraftKings via ESPN, pull 09:09 ET (first pull today 09:09 ET)
+# NBA lines — DraftKings via ESPN, pull 09:59 ET (first pull today 09:09 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
 | Milwaukee Bucks @ Memphis Grizzlies | Sat 12-12 05:00 PM | +8.5 → +8.5 → +8.5 | 226.5 → 226.5 → 226.5 | +247 → +287 | -305 → -360 | - |
-| Charlotte Hornets @ Washington Wizards | Sat 12-12 07:00 PM | +1.5 → +1.5 → +1.5 | 216.5 → 218.5 → 218.5 | +102 → -101 | -121 → -117 | TOTAL up 2 |
-| Orlando Magic @ Philadelphia 76ers | Sat 12-12 07:30 PM | +3.5 → +3.5 → +3.5 | 216.5 → 215.5 → 215.5 | +128 → +125 | -152 → -148 | - |
+| Charlotte Hornets @ Washington Wizards | Sat 12-12 07:00 PM | +1.5 → +1.5 → -1.5 | 216.5 → 218.5 → 217.5 | +102 → -112 | -121 → -106 | STEAM away 3; FLIP; TODAY spr -3; TODAY tot -1 |
+| Orlando Magic @ Philadelphia 76ers | Sat 12-12 07:30 PM | +3.5 → +3.5 → +3.5 | 216.5 → 215.5 → 213.5 | +128 → +125 | -152 → -148 | TOTAL down 3; TODAY tot -2 |
 | Golden State Warriors @ Cleveland Cavaliers | Sat 12-12 08:00 PM | +3.5 → +2.5 → +2.5 | 234.5 → 232.5 → 232.5 | +130 → +120 | -154 → -142 | TOTAL down 2 |
-| New York Knicks @ Miami Heat | Sat 12-12 08:30 PM | +2.5 → +2.5 → +2.5 | 225.5 → 223.5 → 223.5 | +112 → +110 | -133 → -130 | TOTAL down 2 |
-| Minnesota Timberwolves @ Phoenix Suns | Sat 12-12 09:00 PM | -2.5 → -1.5 → -1.5 | 220.5 → 216.5 → 216.5 | -134 → -129 | +113 → +109 | TOTAL down 4 |
+| New York Knicks @ Miami Heat | Sat 12-12 08:30 PM | +2.5 → +2.5 → +2.5 | 225.5 → 223.5 → 224.5 | +112 → +110 | -133 → -130 | TODAY tot +1 |
+| Minnesota Timberwolves @ Phoenix Suns | Sat 12-12 09:00 PM | -2.5 → -1.5 → -1.5 | 220.5 → 216.5 → 215.5 | -134 → -129 | +113 → +109 | TOTAL down 5; TODAY tot -1 |
 | Denver Nuggets @ Utah Jazz | Sat 12-12 09:30 PM | -6.5 → -5.5 → -5.5 | 231.5 → 235.5 → 235.5 | -232 → -217 | +192 → +180 | TOTAL up 4 |
-| Atlanta Hawks @ Portland Trail Blazers | Sat 12-12 10:00 PM | +1.5 → +1.5 → +1.5 | 225.5 → 228.5 → 228.5 | +108 → -101 | -128 → -117 | TOTAL up 3 |
+| Atlanta Hawks @ Portland Trail Blazers | Sat 12-12 10:00 PM | +1.5 → +1.5 → +1.5 | 225.5 → 228.5 → 225.5 | +108 → -101 | -128 → -117 | TODAY tot -3 |
 | Boston Celtics @ Brooklyn Nets | Sun 12-13 03:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Toronto Raptors @ Oklahoma City Thunder | Sun 12-13 03:30 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Detroit Pistons @ Indiana Pacers | Sun 12-13 05:00 PM | - → - → - | - → - → - | - → - | - → - | - |
