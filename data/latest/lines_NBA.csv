@@ -79,3 +79,9 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2026-12-12T19:44-05:00,401910101,Sun 12-13 06:00 PM,Houston Rockets,Chicago Bulls,HOU,CHI,Draft Kings,-11.5,-11.5,-110.0,224.5,224.5,-474.0,-474.0,365.0,365.0,,10,4,-11.5,ok
 2026-12-12T19:44-05:00,401910102,Sun 12-13 07:00 PM,LA Clippers,San Antonio Spurs,LAC,SA,,,,,,,,,,,,12,24,,no_spread
 2026-12-12T19:44-05:00,401910103,Sun 12-13 09:00 PM,New Orleans Pelicans,Sacramento Kings,NO,SAC,,,,,,,,,,,,3,23,,no_spread
+2026-12-12T22:41-05:00,401910098,Sun 12-13 03:00 PM,Boston Celtics,Brooklyn Nets,BOS,BKN,Draft Kings,-8.5,-8.5,-110.0,211.5,212.5,-368.0,-337.0,293.0,271.0,,2,17,-8.5,ok
+2026-12-12T22:41-05:00,401910099,Sun 12-13 03:30 PM,Toronto Raptors,Oklahoma City Thunder,TOR,OKC,Draft Kings,5.5,4.5,-110.0,224.5,223.5,163.0,163.0,-195.0,-195.0,,28,25,5.5,ok
+2026-12-12T22:41-05:00,401910100,Sun 12-13 05:00 PM,Detroit Pistons,Indiana Pacers,DET,IND,Draft Kings,-1.5,1.5,-115.0,216.5,218.5,-109.0,-104.0,-109.0,-114.0,,8,11,-1.5,ok
+2026-12-12T22:41-05:00,401910101,Sun 12-13 06:00 PM,Houston Rockets,Chicago Bulls,HOU,CHI,Draft Kings,-11.5,-10.5,-106.0,224.5,225.5,-474.0,-448.0,365.0,348.0,,10,4,-11.5,ok
+2026-12-12T22:41-05:00,401910102,Sun 12-13 07:00 PM,LA Clippers,San Antonio Spurs,LAC,SA,Draft Kings,7.5,6.5,-105.0,221.5,222.5,214.0,196.0,-260.0,-237.0,,12,24,7.5,ok
+2026-12-12T22:41-05:00,401910103,Sun 12-13 09:00 PM,New Orleans Pelicans,Sacramento Kings,NO,SAC,Draft Kings,-4.5,-3.5,-115.0,229.5,230.5,-176.0,-166.0,147.0,140.0,,3,23,-4.5,ok
