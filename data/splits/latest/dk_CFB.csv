@@ -1,7 +1,10 @@
 pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
-2026-12-12T22:41-05:00,Tue 12/15 5:30 PM,Kennesaw State,Tulsa,,338,,,,,,,,Kennesaw State +6.5,70,48,30,52,60,63,2,1,,,SHARP Kennesaw State +6.5 +22,2
-2026-12-12T22:41-05:00,Tue 12/15 9:00 PM,North Texas,Buffalo,,249,,,,,,,,North Texas -11.5,74,55,26,45,82,60,86,92,,,SHARP North Texas -11.5 +19; SHARP Over +22,4
-2026-12-12T22:41-05:00,Wed 12/16 7:30 PM,Fresno State,South Alabama,,278,,,,,,,,Fresno State -4,38,47,62,53,100,100,74,79,,,,0
-2026-12-12T22:41-05:00,Fri 12/18 11:00 AM,UConn,Florida Atlantic,,41,,,,,,,,UConn -3,54,54,46,46,88,50,80,72,,,SHARP Over +38,2
-2026-12-12T22:41-05:00,Fri 12/18 2:30 PM,Cincinnati,Alabama,,2132,,,,,,,,Cincinnati +13.5,5,29,95,71,100,100,55,5,,,PUB Alabama -13.5 71%; SHARP Alabama -13.5 +24,3
-2026-12-12T22:41-05:00,Fri 12/18 8:00 PM,Indiana,BYU,,84,,,,,,,,Indiana +1.5,92,73,8,27,74,75,39,71,,,PUB Indiana +1.5 73%; SHARP Indiana +1.5 +19; PUB Over 75%,4
+2026-12-13T09:09-05:00,Tue 12/15 5:30 PM,Kennesaw State,Tulsa,401874403,338,6.5,6.5,53.5,53.5,first pull 12-13 0909,6.5,53.5,Kennesaw State +6.5,74,48,26,52,60,63,2,1,,,SHARP Kennesaw State +6.5 +26,2
+2026-12-13T09:09-05:00,Tue 12/15 9:00 PM,North Texas,Buffalo,,249,,,,,,,,North Texas -11.5,57,52,43,48,82,60,87,92,,,SHARP Over +22,2
+2026-12-13T09:09-05:00,Wed 12/16 7:30 PM,Fresno State,South Alabama,,278,,,,,,,,Fresno State -4,31,44,69,56,100,100,74,82,,,,0
+2026-12-13T09:09-05:00,Fri 12/18 11:00 AM,UConn,Florida Atlantic,401874405,41,-3.0,-3.0,65.5,65.5,first pull 12-13 0909,-3.0,65.5,UConn -3,48,50,52,50,88,50,82,73,,,SHARP Over +38,2
+2026-12-13T09:09-05:00,Fri 12/18 2:30 PM,Cincinnati,Alabama,401874406,2132,14.0,14.0,54.5,54.5,first pull 12-13 0909,11.5,54.5,Cincinnati +14,10,30,90,70,100,100,53,5,,,PUB Alabama -14 70%; SHARP Alabama -14 +20,3
+2026-12-13T09:09-05:00,Fri 12/18 8:00 PM,Indiana,BYU,401874295,84,1.5,1.5,43.5,43.5,first pull 12-13 0909,-2.5,43.5,Indiana +1.5,91,72,9,28,74,75,39,69,,,PUB Indiana +1.5 72%; SHARP Indiana +1.5 +19; PUB Over 75%,4
+2026-12-13T09:09-05:00,Sat 12/19 12:00 PM,Iowa,Tennessee,401874296,2294,4.0,4.0,36.5,36.5,first pull 12-13 0909,6.0,37.5,Iowa +4,33,49,67,51,50,63,82,25,,,SHARP Tennessee -4 +16,2
+2026-12-13T09:09-05:00,Sat 12/19 3:30 PM,Boise State,Texas,401874297,68,20.5,20.5,51.5,51.5,first pull 12-13 0909,21.0,50.5,Boise State +20.5,83,66,17,34,63,69,93,23,,,PUB Boise State +20.5 66%; SHARP Boise State +20.5 +17; PUB Over 69%,4
+2026-12-13T09:09-05:00,Sat 12/19 7:30 PM,Texas Tech,Miami FL,401874298,2641,7.0,7.0,64.5,64.5,first pull 12-13 0909,6.5,64.5,Texas Tech +7,72,62,28,38,98,73,49,22,,,PUB Over 73%; SHARP Over +25,3
