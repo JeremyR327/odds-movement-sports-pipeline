@@ -1,19 +1,15 @@
 pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
-2026-12-12T19:44-05:00,Sat 12/12 8:00 PM,Kansas,UConn,401909792,2305,-1.5,5.5,149.5,147.5,ESPN open,-1.5,149.5,Kansas +5.5,57,57,43,43,50,47,46,50,,,RLM UConn -5.5 (-1.5→+5.5); STEAM home 7; FLIP favorite,4
-2026-12-12T19:44-05:00,Sat 12/12 8:00 PM,Yale,UC Santa Barbara,401924747,43,8.5,8.5,133.5,137.5,ESPN open,8.5,133.5,Yale +8.5,47,50,53,50,0,30,15,4,,,TOTAL up 4,1
-2026-12-12T19:44-05:00,Sat 12/12 8:00 PM,IU Indianapolis,Loyola Chicago,401921178,85,12.5,13.5,149.5,153.5,ESPN open,12.5,149.5,IU Indianapolis +13.5,18,32,82,68,63,67,0,3,,,PUB Loyola Chicago -13.5 68%; PUB Over 67%; TOTAL up 4,3
-2026-12-12T19:44-05:00,Sat 12/12 8:00 PM,Southern Illinois,Little Rock,401920957,79,-3.5,-3.5,153.5,155.5,ESPN open,-3.5,153.5,Southern Illinois -3.5,81,58,19,42,46,50,45,72,,,SHARP Southern Illinois -3.5 +23,2
-2026-12-12T19:44-05:00,Sat 12/12 9:00 PM,Central Arkansas,Colorado,401909766,2110,11.5,11.5,147.5,148.5,ESPN open,11.5,147.5,Central Arkansas +11.5,0,6,100,94,99,67,3,3,,,PUB Over 67%; SHARP Over +32; THIN spread sample,3
-2026-12-12T19:44-05:00,Sat 12/12 9:00 PM,Southern Utah,San Jose State,401911476,253,15.5,13.5,152.5,149.5,ESPN open,15.5,152.5,Southern Utah +13.5,1,25,99,75,96,44,22,5,,,PUB San Jose State -13.5 75%; SHARP San Jose State -13.5 +24; RLM Southern Utah +13.5 (+15.5→+13.5); STEAM away 2; SHARP Over +52; TOTAL down 3,10
-2026-12-12T19:44-05:00,Sat 12/12 10:00 PM,Gonzaga,Creighton,401909498,2250,-1.5,1.5,159.5,160.5,ESPN open,-1.5,159.5,Gonzaga +1.5,36,55,64,45,96,81,74,63,,,SHARP Creighton -1.5 +19; RLM Creighton -1.5 (-1.5→+1.5); STEAM home 3; FLIP favorite; PUB Over 81%; SHARP Over +15,9
-2026-12-12T19:44-05:00,Sat 12/12 10:10 PM,Sam Houston,Nevada,401911462,2534,13.5,14.5,153.5,152.5,ESPN open,13.5,153.5,Sam Houston +14.5,97,54,3,46,2,25,10,2,,,SHARP Sam Houston +14.5 +43; RLM Nevada -14.5 (+13.5→+14.5); PUB Under 75%; SHARP Under +23,8
-2026-12-12T19:44-05:00,Sat 12/12 10:10 PM,North Dakota,CSUN,401920301,155,9.5,10.5,164.5,164.5,ESPN open,9.5,164.5,North Dakota +10.5,62,50,38,50,97,50,53,2,,,SHARP Over +47,2
-2026-12-12T19:44-05:00,Sat 12/12 10:10 PM,Winthrop,Utah State,401925714,2737,31.5,32.5,171.5,173.5,ESPN open,31.5,171.5,Winthrop +32.5,1,15,99,85,74,36,,,,,PUB Utah State -32.5 85%; SHARP Over +38,3
-2026-12-12T19:44-05:00,Sat 12/12 11:59 PM,Santa Clara,Murray State,401917570,2541,3.5,4.5,165.5,167.5,ESPN open,3.5,165.5,Santa Clara +4.5,87,46,13,54,100,86,32,20,,,SHARP Santa Clara +4.5 +41,2
-2026-12-12T19:44-05:00,Sat 12/12 11:59 PM,SE Louisiana,Hawaii,401929007,2545,11.5,11.5,136.5,136.5,ESPN open,11.5,136.5,SE Louisiana +11.5,25,58,75,42,72,60,0,0,,,SHARP Hawaii -11.5 +33,2
-2026-12-12T19:44-05:00,Sun 12/13 12:00 PM,Western Carolina,Virginia,401920432,2717,28.5,28.5,149.5,149.5,ESPN open,28.5,149.5,Western Carolina +28.5,100,100,0,0,,,,,,,THIN spread sample,0
-2026-12-12T19:44-05:00,Sun 12/13 1:00 PM,East Carolina,Appalachian State,401918983,151,5.5,6.5,138.5,138.5,ESPN open,5.5,138.5,East Carolina +6.5,0,0,100,100,,,,,,,THIN spread sample,0
-2026-12-12T19:44-05:00,Sun 12/13 2:00 PM,USC,Texas Tech,401921136,30,3.5,4.5,145.5,145.5,ESPN open,3.5,145.5,USC +4.5,0,0,100,100,,,0,0,,,THIN spread sample,0
-2026-12-12T19:44-05:00,Sun 12/13 3:00 PM,Abilene Christian,Utah,401917972,2000,11.5,12.5,139.5,139.5,ESPN open,11.5,139.5,Abilene Christian +12.5,100,100,0,0,,,,,,,THIN spread sample,0
-2026-12-12T19:44-05:00,Sun 12/13 3:30 PM,LSU,Houston,401921705,99,11.5,11.5,144.5,144.5,ESPN open,11.5,144.5,LSU +11.5,0,0,100,100,,,0,0,,,THIN spread sample,0
-2026-12-12T19:44-05:00,Sun 12/13 8:00 PM,UCLA,Washington,401921890,26,-7.5,-8.5,144.5,145.5,ESPN open,-7.5,144.5,UCLA -8.5,100,100,0,0,,,100,100,,,THIN spread sample,0
+2026-12-12T22:41-05:00,Sat 12/12 11:59 PM,Santa Clara,Murray State,401917570,2541,3.5,3.5,165.5,167.5,ESPN open,3.5,165.5,Santa Clara +3.5,70,52,30,48,93,50,51,21,,,SHARP Santa Clara +3.5 +18; SHARP Over +43,4
+2026-12-12T22:41-05:00,Sat 12/12 11:59 PM,SE Louisiana,Hawaii,401929007,2545,11.5,11.5,136.5,136.5,ESPN open,11.5,136.5,SE Louisiana +11.5,10,25,90,75,98,53,19,8,,,PUB Hawaii -11.5 75%; SHARP Hawaii -11.5 +15; SHARP Over +45,5
+2026-12-12T22:41-05:00,Sun 12/13 12:00 PM,Western Carolina,Virginia,401920432,2717,28.5,28.5,149.5,148.5,ESPN open,28.5,149.5,Western Carolina +28.5,100,100,0,0,100,100,,,,,THIN spread sample,0
+2026-12-12T22:41-05:00,Sun 12/13 1:00 PM,East Carolina,Appalachian State,401918983,151,5.5,5.5,138.5,139.5,ESPN open,5.5,138.5,East Carolina +5.5,0,0,100,100,,,0,0,,,THIN spread sample,0
+2026-12-12T22:41-05:00,Sun 12/13 2:00 PM,USC,Texas Tech,401921136,30,3.5,5.5,145.5,144.5,ESPN open,3.5,145.5,USC +5.5,0,20,100,80,100,100,0,0,,,STEAM home 2; THIN spread sample,1
+2026-12-12T22:41-05:00,Sun 12/13 2:00 PM,Monmouth,Robert Morris,401926832,2405,1.5,-1.5,136.5,136.5,ESPN open,1.5,136.5,,,,,,,,0,0,,,OPENER suspect (spread vs ML disagree),0
+2026-12-12T22:41-05:00,Sun 12/13 3:00 PM,Abilene Christian,Utah,401917972,2000,11.5,12.5,139.5,139.5,ESPN open,11.5,139.5,Abilene Christian +12.5,100,100,0,0,,,,,,,THIN spread sample,0
+2026-12-12T22:41-05:00,Sun 12/13 3:30 PM,LSU,Houston,401921705,99,11.5,11.5,144.5,144.5,ESPN open,11.5,144.5,LSU +11.5,0,0,100,100,100,100,24,6,,,THIN spread sample,0
+2026-12-12T22:41-05:00,Sun 12/13 4:00 PM,Eastern Washington,Portland,401917572,331,4.5,3.5,153.5,155.5,ESPN open,4.5,153.5,Eastern Washington +3.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-12T22:41-05:00,Sun 12/13 4:30 PM,Texas State,North Texas,401921421,326,-1.5,-2.5,133.5,133.5,ESPN open,-1.5,133.5,,,,,,,,100,100,,,,0
+2026-12-12T22:41-05:00,Sun 12/13 5:00 PM,North Dakota State,Illinois State,401927376,2449,11.5,12.5,146.5,147.5,ESPN open,11.5,146.5,,,,,,,,0,0,,,,0
+2026-12-12T22:41-05:00,Sun 12/13 5:00 PM,UT Arlington,Arkansas,401929360,250,23.5,23.5,156.5,156.5,ESPN open,23.5,156.5,,,,,,,,0,0,,,,0
+2026-12-12T22:41-05:00,Sun 12/13 7:00 PM,Loyola Marymount,McNeese,401917571,2351,2.5,2.5,146.5,144.5,ESPN open,2.5,146.5,Loyola Marymount +2.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-12T22:41-05:00,Sun 12/13 8:00 PM,UCLA,Washington,401921890,26,-7.5,-9.5,144.5,144.5,ESPN open,-7.5,144.5,UCLA -9.5,100,100,0,0,,,100,93,,,STEAM away 2; THIN spread sample,1
