@@ -92,3 +92,14 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2026-12-13T19:44-05:00,401910112,Mon 12-14 09:00 PM,Atlanta Hawks,Phoenix Suns,ATL,PHX,,,,,,,,,,,,1,21,,no_spread
 2026-12-13T19:44-05:00,401910113,Mon 12-14 09:00 PM,Minnesota Timberwolves,Utah Jazz,MIN,UTAH,,,,,,,,,,,,16,26,,no_spread
 2026-12-13T19:44-05:00,401910114,Mon 12-14 10:00 PM,New Orleans Pelicans,Los Angeles Lakers,NO,LAL,,,,,,,,,,,,3,13,,no_spread
+2026-12-13T22:41-05:00,401910104,Mon 12-14 07:00 PM,Toronto Raptors,Charlotte Hornets,TOR,CHA,Draft Kings,-1.5,-1.5,-113.0,210.5,210.5,-121.0,-121.0,102.0,102.0,,28,30,-1.5,ok
+2026-12-13T22:41-05:00,401910105,Mon 12-14 07:00 PM,Brooklyn Nets,Detroit Pistons,BKN,DET,,,,,,,,,,,,17,8,,no_spread
+2026-12-13T22:41-05:00,401910106,Mon 12-14 07:00 PM,Philadelphia 76ers,Orlando Magic,PHI,ORL,Draft Kings,-2.5,-2.5,-110.0,210.5,210.5,-147.0,-147.0,124.0,124.0,,20,19,-2.5,ok
+2026-12-13T22:41-05:00,401910107,Mon 12-14 07:30 PM,Washington Wizards,Boston Celtics,WSH,BOS,Draft Kings,11.5,11.5,-110.0,213.5,213.5,345.0,382.0,-444.0,-499.0,,27,2,11.5,ok
+2026-12-13T22:41-05:00,401910108,Mon 12-14 08:00 PM,Miami Heat,Chicago Bulls,MIA,CHI,Draft Kings,-8.5,-8.5,-105.0,236.5,236.5,-297.0,-297.0,242.0,242.0,,14,4,-8.5,ok
+2026-12-13T22:41-05:00,401910109,Mon 12-14 08:00 PM,Milwaukee Bucks,Dallas Mavericks,MIL,DAL,Draft Kings,6.5,6.5,-106.0,230.5,230.5,208.0,208.0,-253.0,-253.0,,15,6,6.5,ok
+2026-12-13T22:41-05:00,401910110,Mon 12-14 08:00 PM,Golden State Warriors,Memphis Grizzlies,GS,MEM,Draft Kings,-1.5,-1.5,-104.0,224.5,224.5,-113.0,-113.0,-105.0,-105.0,,9,29,-1.5,ok
+2026-12-13T22:41-05:00,401910111,Mon 12-14 08:30 PM,New York Knicks,Houston Rockets,NY,HOU,,,,,,,,,,,,18,10,,no_spread
+2026-12-13T22:41-05:00,401910112,Mon 12-14 09:00 PM,Atlanta Hawks,Phoenix Suns,ATL,PHX,Draft Kings,2.5,2.5,-110.0,221.5,222.5,112.0,113.0,-133.0,-134.0,,1,21,2.5,ok
+2026-12-13T22:41-05:00,401910113,Mon 12-14 09:00 PM,Minnesota Timberwolves,Utah Jazz,MIN,UTAH,,,,,,,,,,,,16,26,,no_spread
+2026-12-13T22:41-05:00,401910114,Mon 12-14 10:00 PM,New Orleans Pelicans,Los Angeles Lakers,NO,LAL,,,,,,,,,,,,3,13,,no_spread
