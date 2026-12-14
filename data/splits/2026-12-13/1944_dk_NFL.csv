@@ -1,0 +1,6 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-13T19:44-05:00,Sun 12/13 8:20 PM,BUF Bills,GB Packers,401873122,2,-2.5,-2.5,49.5,51.5,first pull 12-09 0909,1.5,49.5,BUF Bills -2.5,75,74,25,26,72,72,57,56,,,PUB BUF Bills -2.5 74%; PUB Over 72%; TOTAL up 2,3
+2026-12-13T19:44-05:00,Mon 12/14 8:15 PM,PIT Steelers,JAX Jaguars,401873123,23,6.5,6.5,39.5,37.5,first pull 12-09 0909,3.0,44.5,PIT Steelers +6.5,26,36,74,64,67,68,5,16,,,PUB Over 68%; TOTAL down 2,2
+2026-12-13T19:44-05:00,Thu 12/17 8:15 PM,SF 49ers,LA Chargers,,,,,,,,,,SF 49ers -12.5,98,75,2,25,2,50,96,77,,,PUB SF 49ers -12.5 75%; SHARP SF 49ers -12.5 +23; SHARP Under +48,5
+2026-12-13T19:44-05:00,Sat 12/19 5:00 PM,SEA Seahawks,PHI Eagles,,,,,,,,,,SEA Seahawks -8.5,96,71,4,29,100,100,26,85,,,PUB SEA Seahawks -8.5 71%; SHARP SEA Seahawks -8.5 +25,3
+2026-12-13T19:44-05:00,Sat 12/19 8:20 PM,CHI Bears,BUF Bills,,,,,,,,,,CHI Bears +2.5,60,30,40,70,0,0,70,59,,,PUB BUF Bills -2.5 70%; SHARP CHI Bears +2.5 +30,3

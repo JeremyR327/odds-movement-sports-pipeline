@@ -1,0 +1,11 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-13T19:44-05:00,Sun 12/13 8:00 PM,UCLA,Washington,401921890,26,-7.5,-9.5,144.5,144.5,ESPN open,-7.5,144.5,UCLA -9.5,71,61,29,39,91,54,93,87,,,STEAM away 2; SHARP Over +37,3
+2026-12-13T19:44-05:00,Mon 12/14 11:00 AM,Queens NC,Sacred Heart,401922235,2511,-4.5,-5.5,165.5,167.5,ESPN open,-4.5,165.5,Queens NC -5.5,100,100,0,0,0,0,100,100,,,THIN spread sample,0
+2026-12-13T19:44-05:00,Mon 12/14 7:00 PM,Northwestern State,UT Martin,401926737,2466,10.5,9.5,128.5,129.5,ESPN open,10.5,128.5,Northwestern State +9.5,0,0,100,100,100,100,,,,,THIN spread sample,0
+2026-12-13T19:44-05:00,Mon 12/14 7:00 PM,Stetson,Cincinnati,401921750,56,30.5,30.5,144.5,147.5,ESPN open,30.5,144.5,,,,,,100,100,,,,,TOTAL up 3,1
+2026-12-13T19:44-05:00,Mon 12/14 7:30 PM,Charleston,Belmont,401920764,232,1.5,1.5,155.5,154.5,ESPN open,1.5,155.5,Charleston +1.5,0,0,100,100,100,100,0,0,,,THIN spread sample,0
+2026-12-13T19:44-05:00,Mon 12/14 8:30 PM,Winthrop,Wyoming,401924924,2737,20.5,20.5,155.5,160.5,ESPN open,20.5,155.5,,,,,,100,100,,,,,TOTAL up 5,1
+2026-12-13T19:44-05:00,Mon 12/14 9:00 PM,California Baptist,UC Davis,401911527,2856,1.5,2.5,140.5,140.5,ESPN open,1.5,140.5,California Baptist +2.5,0,0,100,100,100,100,0,0,,,THIN spread sample,0
+2026-12-13T19:44-05:00,Mon 12/14 9:00 PM,Denver,Utah Tech,401925945,2172,2.5,2.5,146.5,146.5,ESPN open,2.5,146.5,Denver +2.5,0,0,100,100,,,100,100,,,THIN spread sample,0
+2026-12-13T19:44-05:00,Mon 12/14 9:00 PM,Santa Clara,McNeese,401917573,2541,-4.5,-4.5,153.5,153.5,ESPN open,-4.5,153.5,Santa Clara -4.5,100,100,0,0,,,100,100,,,THIN spread sample,0
+2026-12-13T19:44-05:00,Mon 12/14 10:00 PM,Arizona State,Oregon State,401921737,9,-1.5,1.5,151.5,153.5,ESPN open,-1.5,151.5,Arizona State -1.5,100,100,0,0,,,0,0,,,STEAM home 3; FLIP favorite; THIN spread sample,1
