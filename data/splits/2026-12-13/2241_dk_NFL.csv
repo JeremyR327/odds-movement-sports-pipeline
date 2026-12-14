@@ -1,0 +1,4 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-13T22:41-05:00,Mon 12/14 8:15 PM,PIT Steelers,JAX Jaguars,401873123,23,6.5,6.5,39.5,37.5,first pull 12-09 0909,3.0,44.5,PIT Steelers +6.5,25,35,75,65,68,69,10,16,,,PUB JAX Jaguars -6.5 65%; PUB Over 69%; TOTAL down 2,3
+2026-12-13T22:41-05:00,Thu 12/17 8:15 PM,SF 49ers,LA Chargers,,,,,,,,,,SF 49ers -12.5,94,76,6,24,98,60,95,74,,,PUB SF 49ers -12.5 76%; SHARP SF 49ers -12.5 +18; SHARP Over +38,5
+2026-12-13T22:41-05:00,Sat 12/19 5:00 PM,SEA Seahawks,PHI Eagles,,,,,,,,,,SEA Seahawks -9.5,97,83,3,17,99,50,92,86,,,PUB SEA Seahawks -9.5 83%; SHARP Over +49,3
