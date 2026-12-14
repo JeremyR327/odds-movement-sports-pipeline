@@ -208,3 +208,20 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2026-12-13T17:39-05:00,401911527,Mon 12-14 09:00 PM,California Baptist Lancers,UC Davis Aggies,CBU,UCD,DraftKings,1.5,2.5,-112.0,140.5,140.5,105.0,109.0,-127.0,-132.0,,2856,302,1.5,ok
 2026-12-13T17:39-05:00,401921737,Mon 12-14 10:00 PM,Arizona State Sun Devils,Oregon State Beavers,ASU,ORST,DraftKings,-1.5,-1.5,-101.0,151.5,152.5,-120.0,-120.0,-101.0,-101.0,,9,204,-1.5,ok
 2026-12-13T17:39-05:00,401921730,Mon 12-14 10:00 PM,Northern Colorado Bears,Stanford Cardinal,UNCO,STAN,DraftKings,22.5,22.5,-112.0,139.5,139.5,,,,,,2458,24,22.5,no_ml
+2026-12-13T19:44-05:00,401921890,Sun 12-13 08:00 PM,UCLA Bruins,Washington Huskies,UCLA,WASH,DraftKings,-7.5,-9.5,-110.0,144.5,144.5,-383.0,-485.0,303.0,376.0,,26,264,-7.5,ok
+2026-12-13T19:44-05:00,401922235,Mon 12-14 11:00 AM,Queens University Royals,Sacred Heart Pioneers,QUC,SHU,DraftKings,-4.5,-5.5,-115.0,165.5,167.5,-189.0,-225.0,156.0,184.0,,2511,2529,-4.5,ok
+2026-12-13T19:44-05:00,401927869,Mon 12-14 12:00 PM,Justice Lions,Northern Arizona Lumberjacks,JUS,NAU,,,,,,,,,,,,130183,2464,,no_spread
+2026-12-13T19:44-05:00,401919833,Mon 12-14 12:00 PM,Mount Aloysius Mounties,Mercyhurst Lakers,MTAL,MERC,,,,,,,,,,,,111943,2385,,no_spread
+2026-12-13T19:44-05:00,401926860,Mon 12-14 07:00 PM,Towson Tigers,Howard Bison,TOW,HOW,,,,,,,,,,,,119,47,,no_spread
+2026-12-13T19:44-05:00,401926737,Mon 12-14 07:00 PM,Northwestern State Demons,UT Martin Skyhawks,NWST,UTM,DraftKings,10.5,9.5,-103.0,128.5,129.5,,,,,,2466,2630,10.5,no_ml
+2026-12-13T19:44-05:00,401921750,Mon 12-14 07:00 PM,Stetson Hatters,Cincinnati Bearcats,STET,CIN,DraftKings,30.5,30.5,-110.0,144.5,147.5,,,,,,56,2132,30.5,no_ml
+2026-12-13T19:44-05:00,401920764,Mon 12-14 07:30 PM,Charleston Cougars,Belmont Bruins,COFC,BEL,DraftKings,1.5,1.5,-115.0,155.5,154.5,-106.0,-105.0,-114.0,-115.0,,232,2057,1.5,ok
+2026-12-13T19:44-05:00,401919036,Mon 12-14 07:30 PM,Cameron Aggies,Wichita State Shockers,CAMR,WICH,,,,,,,,,,,,2096,2724,,no_spread
+2026-12-13T19:44-05:00,401929443,Mon 12-14 08:00 PM,Tuskegee Golden Tigers,Southern Miss Golden Eagles,TUSK,USM,,,,,,,,,,,,2657,2572,,no_spread
+2026-12-13T19:44-05:00,401929435,Mon 12-14 08:00 PM,Buena Vista Beavers,South Dakota State Jackrabbits,BVU,SDST,,,,,,,,,,,,63,2571,,no_spread
+2026-12-13T19:44-05:00,401924924,Mon 12-14 08:30 PM,Winthrop Eagles,Wyoming Cowboys,WIN,WYO,DraftKings,20.5,20.5,-104.0,155.5,160.5,1700.0,1700.0,-3300.0,-3300.0,,2737,2751,20.5,ok
+2026-12-13T19:44-05:00,401925945,Mon 12-14 09:00 PM,Denver Pioneers,Utah Tech Trailblazers,DEN,UTU,DraftKings,2.5,2.5,-113.0,146.5,146.5,115.0,115.0,-139.0,-139.0,,2172,3101,2.5,ok
+2026-12-13T19:44-05:00,401917573,Mon 12-14 09:00 PM,Santa Clara Broncos,McNeese Cowboys,SCU,MCN,DraftKings,-4.5,-4.5,-114.0,153.5,153.5,-200.0,-200.0,164.0,164.0,neutral,2541,2377,-4.5,ok
+2026-12-13T19:44-05:00,401911527,Mon 12-14 09:00 PM,California Baptist Lancers,UC Davis Aggies,CBU,UCD,DraftKings,1.5,2.5,-112.0,140.5,140.5,105.0,117.0,-127.0,-141.0,,2856,302,1.5,ok
+2026-12-13T19:44-05:00,401921737,Mon 12-14 10:00 PM,Arizona State Sun Devils,Oregon State Beavers,ASU,ORST,DraftKings,-1.5,1.5,-118.0,151.5,153.5,-120.0,100.0,-101.0,-121.0,,9,204,-1.5,ok
+2026-12-13T19:44-05:00,401921730,Mon 12-14 10:00 PM,Northern Colorado Bears,Stanford Cardinal,UNCO,STAN,DraftKings,22.5,22.5,-112.0,139.5,139.5,2000.0,2200.0,-4300.0,-5200.0,,2458,24,22.5,ok
