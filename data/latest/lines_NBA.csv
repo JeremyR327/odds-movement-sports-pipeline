@@ -51,3 +51,12 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2026-12-14T17:39-05:00,401910114,Mon 12-14 10:00 PM,New Orleans Pelicans,Los Angeles Lakers,NO,LAL,DraftKings,6.5,7.5,-115.0,228.5,225.5,199.0,234.0,-241.0,-288.0,,3,13,6.5,ok
 2026-12-14T17:39-05:00,401910115,Tue 12-15 08:00 PM,San Antonio Spurs,Cleveland Cavaliers,SA,CLE,,,,,,,,,,,,24,5,,no_spread
 2026-12-14T17:39-05:00,401910116,Tue 12-15 11:00 PM,Denver Nuggets,Portland Trail Blazers,DEN,POR,,,,,,,,,,,,7,22,,no_spread
+2026-12-14T19:44-05:00,401910108,Mon 12-14 08:00 PM,Miami Heat,Chicago Bulls,MIA,CHI,DraftKings,-8.5,-8.5,-112.0,236.5,234.5,-297.0,-335.0,242.0,269.0,,14,4,-8.5,ok
+2026-12-14T19:44-05:00,401910109,Mon 12-14 08:00 PM,Milwaukee Bucks,Dallas Mavericks,MIL,DAL,DraftKings,6.5,7.5,-115.0,230.5,232.5,208.0,239.0,-253.0,-294.0,,15,6,6.5,ok
+2026-12-14T19:44-05:00,401910110,Mon 12-14 08:00 PM,Golden State Warriors,Memphis Grizzlies,GS,MEM,DraftKings,-1.5,-1.5,-102.0,224.5,224.5,-113.0,-111.0,-105.0,-106.0,,9,29,-1.5,ok
+2026-12-14T19:44-05:00,401910111,Mon 12-14 08:30 PM,New York Knicks,Houston Rockets,NY,HOU,DraftKings,3.5,2.5,,212.5,216.5,137.0,,-163.0,,,18,10,3.5,ok
+2026-12-14T19:44-05:00,401910112,Mon 12-14 09:00 PM,Atlanta Hawks,Phoenix Suns,ATL,PHX,DraftKings,2.5,1.5,-112.0,221.5,222.5,112.0,101.0,-133.0,-120.0,,1,21,2.5,ok
+2026-12-14T19:44-05:00,401910113,Mon 12-14 09:00 PM,Minnesota Timberwolves,Utah Jazz,MIN,UTAH,DraftKings,-6.5,-5.5,-107.0,222.5,228.5,-219.0,-202.0,182.0,168.0,,16,26,-6.5,ok
+2026-12-14T19:44-05:00,401910114,Mon 12-14 10:00 PM,New Orleans Pelicans,Los Angeles Lakers,NO,LAL,DraftKings,6.5,7.5,-115.0,228.5,225.5,199.0,234.0,-241.0,-288.0,,3,13,6.5,ok
+2026-12-14T19:44-05:00,401910115,Tue 12-15 08:00 PM,San Antonio Spurs,Cleveland Cavaliers,SA,CLE,,,,,,,,,,,,24,5,,no_spread
+2026-12-14T19:44-05:00,401910116,Tue 12-15 11:00 PM,Denver Nuggets,Portland Trail Blazers,DEN,POR,,,,,,,,,,,,7,22,,no_spread
