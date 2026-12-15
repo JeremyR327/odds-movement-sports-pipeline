@@ -1,4 +1,4 @@
-# CFB lines — DraftKings via ESPN, pull 19:44 ET (first pull today 09:09 ET)
+# CFB lines — DraftKings via ESPN, pull 22:41 ET (first pull today 09:09 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
@@ -33,7 +33,7 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Duke Blue Devils @ Arizona Wildcats (neutral) | Mon 12-28 05:00 PM | +5.5 → +4.5 → +4.5 | 51.5 → 51.5 → 51.5 | +170 → +170 | -205 → -205 | - |
 | East Carolina Pirates @ South Carolina Gamecocks (neutral) | Tue 12-29 02:00 PM | +11.5 → +12.5 → +14.5 | 45.5 → 45.5 → 45.5 | +410 → +425 | -550 → -575 | STEAM home 3; KEY 14; TODAY spr +2 |
 | Oklahoma State Cowboys @ Clemson Tigers (neutral) | Tue 12-29 05:30 PM | -2.5 → +2.5 → +2.5 | 52.5 → 51.5 → 51.5 | -142 → +110 | +120 → -130 | STEAM home 5; FLIP |
-| Houston Cougars @ Oregon Ducks (neutral) | Tue 12-29 09:00 PM | +4 → +4 → +3.5 | 55.5 → 55.5 → 55.5 | +154 → +154 | -185 → -185 | - |
+| Houston Cougars @ Oregon Ducks (neutral) | Tue 12-29 09:00 PM | +4 → +4 → +3.5 | 55.5 → 55.5 → 55.5 | +154 → +145 | -185 → -175 | - |
 | Louisville Cardinals @ Auburn Tigers (neutral) | Wed 12-30 11:30 AM | +7 → +7.5 → +7.5 | 49.5 → 49.5 → 49.5 | +220 → +220 | -270 → -270 | KEY 7 |
 | Penn State Nittany Lions @ Kentucky Wildcats (neutral) | Wed 12-30 03:00 PM | +3 → +3 → +3 | 46.5 → 46.5 → 46.5 | +145 → +124 | -175 → -148 | - |
 | TBD @ Utah Utes (neutral) | Wed 12-30 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |

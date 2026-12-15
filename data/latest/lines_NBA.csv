@@ -60,3 +60,5 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2026-12-14T19:44-05:00,401910114,Mon 12-14 10:00 PM,New Orleans Pelicans,Los Angeles Lakers,NO,LAL,DraftKings,6.5,7.5,-115.0,228.5,225.5,199.0,234.0,-241.0,-288.0,,3,13,6.5,ok
 2026-12-14T19:44-05:00,401910115,Tue 12-15 08:00 PM,San Antonio Spurs,Cleveland Cavaliers,SA,CLE,,,,,,,,,,,,24,5,,no_spread
 2026-12-14T19:44-05:00,401910116,Tue 12-15 11:00 PM,Denver Nuggets,Portland Trail Blazers,DEN,POR,,,,,,,,,,,,7,22,,no_spread
+2026-12-14T22:41-05:00,401910115,Tue 12-15 08:00 PM,San Antonio Spurs,Cleveland Cavaliers,SA,CLE,DraftKings,-4.5,-4.5,-109.0,227.5,227.5,-194.0,-194.0,162.0,162.0,,24,5,-4.5,ok
+2026-12-14T22:41-05:00,401910116,Tue 12-15 11:00 PM,Denver Nuggets,Portland Trail Blazers,DEN,POR,DraftKings,-1.5,-1.5,-114.0,230.5,230.5,-125.0,-124.0,106.0,105.0,,7,22,-1.5,ok
