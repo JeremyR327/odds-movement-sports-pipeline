@@ -35,12 +35,12 @@ SLOTS = [
     (9, 9, None, ["lines", "scores"]),     # + finals for yesterday's games (data/results/)
     (9, 59, {5, 6}, ["lines"]),
     (12, 39, None, ["lines", "scores"]),   # second finals pass (late West Coast games, ESPN lag)
-    (13, 44, None, ["cbb"]),        # CBB snapshot before the early-afternoon tips (weekend noon-3 PM games)
+    (13, 44, None, ["cbb", "picks"]),        # CBB snapshot before the early-afternoon tips (weekend noon-3 PM games)
     (15, 29, None, ["lines", "tr", "books", "cbb"]),   # + books (FD/Novig/Pinnacle) + CBB before 4-6 PM tips
     (17, 39, None, ["lines"]),
     (7, 4, None, ["cbb"]),          # early CBB read: FIRST-MOVE flags (opener -> before 10 AM)
-    (10, 41, None, ["books_cbb", "cbb"]),
-    (17, 44, None, ["cbb"]),        # after the 5:39 lines pull; read by the 5:57 PM CBB pre-tip task
+    (10, 41, None, ["books_cbb", "cbb", "picks"]),   # picks = free articles + player news from RSS feeds
+    (17, 44, None, ["cbb", "picks"]),        # after the 5:39 lines pull; read by the 5:57 PM CBB pre-tip task
     (19, 44, None, ["lines", "books", "cbb", "cbb_tomorrow"]),   # + tomorrow's CBB preview for the 8:13 PM bets scan  # last read before the 9 PM tips (lines + DK splits + books + CBB)
     (22, 41, None, ["lines", "cbb", "cbb_tomorrow"]),  # closing lines for grading + tomorrow's CBB openers
 ]
@@ -70,7 +70,8 @@ SNAP = {"data/splits/latest/status.json": "splits_status.json", "data/cbb/latest
         "data/cbb/latest/brief.md": "cbb_brief.md", "data/cbb/latest/calibration.md": "cbb_calibration.md",
         "data/lines_status.json": "lines_status.json", "data/tr_status.json": "tr_status.json",
         "data/results/status.json": "results_status.json", "data/books/status.json": "books_status.json",
-        "data/cbb/latest/brief_tomorrow.md": "cbb_brief_tomorrow.md"}
+        "data/cbb/latest/brief_tomorrow.md": "cbb_brief_tomorrow.md",
+        "data/picks/latest/CBB.md": "picks_CBB.md", "data/picks/latest/status.json": "picks_status.json"}
 
 
 def snapshot(when, kinds):
@@ -154,11 +155,13 @@ def main():
             sh(sys.executable, "cbb_pull.py")        # exit 2 = no slate possible; logged, loop continues
         if "cbb_tomorrow" in kinds:
             sh(sys.executable, "cbb_pull.py", "--tomorrow")   # tomorrow's openers -> data/cbb/<date>/0000_slate.csv
+        if "picks" in kinds:                         # after cbb: needs today's slate
+            sh(sys.executable, "picks_pull.py")      # outside picks + player news; never stops the loop
         try:
             snapshot(when, kinds)
         except Exception as e:
             print(f"snapshot failed: {e}", flush=True)
-        names = {"lines": "Lines pull", "scores": "Scores pull", "books_cbb": "Books pull", "tr": "TeamRankings pull", "cbb": "CBB pull"}
+        names = {"lines": "Lines pull", "scores": "Scores pull", "books_cbb": "Books pull", "tr": "TeamRankings pull", "cbb": "CBB pull", "picks": "Picks pull"}
         save("Pipeline pull" if len(kinds) > 1 else names[kinds[0]])
         restart_if_changed(deadline)
 
