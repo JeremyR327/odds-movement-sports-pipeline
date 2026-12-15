@@ -1,8 +1,21 @@
-# NBA lines — DraftKings via ESPN, pull 22:41 ET (first pull today 09:09 ET)
+# NBA lines — DraftKings via ESPN, pull 09:09 ET (first pull today 09:09 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| San Antonio Spurs @ Cleveland Cavaliers | Tue 12-15 08:00 PM | -4.5 → - → -4.5 | 227.5 → - → 227.5 | -194 → -194 | +162 → +162 | - |
-| Denver Nuggets @ Portland Trail Blazers | Tue 12-15 11:00 PM | -1.5 → - → -1.5 | 230.5 → - → 230.5 | -125 → -124 | +106 → +105 | - |
+| San Antonio Spurs @ Cleveland Cavaliers | Tue 12-15 08:00 PM | -4.5 → -4.5 → -4.5 | 227.5 → 224.5 → 224.5 | -194 → -194 | +162 → +162 | TOTAL down 3 |
+| Denver Nuggets @ Portland Trail Blazers | Tue 12-15 11:00 PM | -1.5 → -1.5 → -1.5 | 230.5 → 233.5 → 233.5 | -125 → -124 | +106 → +105 | TOTAL up 3 |
+| Washington Wizards @ Boston Celtics | Wed 12-16 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| LA Clippers @ Charlotte Hornets | Wed 12-16 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Phoenix Suns @ Detroit Pistons | Wed 12-16 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Golden State Warriors @ Indiana Pacers | Wed 12-16 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Cleveland Cavaliers @ Orlando Magic | Wed 12-16 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Dallas Mavericks @ Brooklyn Nets | Wed 12-16 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| San Antonio Spurs @ Toronto Raptors | Wed 12-16 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Utah Jazz @ Chicago Bulls | Wed 12-16 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Miami Heat @ Memphis Grizzlies | Wed 12-16 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| New York Knicks @ New Orleans Pelicans | Wed 12-16 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Sacramento Kings @ Oklahoma City Thunder | Wed 12-16 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Milwaukee Bucks @ Houston Rockets | Wed 12-16 08:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Los Angeles Lakers @ Minnesota Timberwolves | Wed 12-16 09:30 PM | - → - → - | - → - → - | - → - | - → - | - |
