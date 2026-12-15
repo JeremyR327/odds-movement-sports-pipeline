@@ -1,0 +1,11 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-15T17:39-05:00,Tue 12/15 9:00 PM,North Texas,Buffalo,,249,,,,,,,,North Texas -13.5,78,55,22,45,69,74,94,90,,,SHARP North Texas -13.5 +23; PUB Over 74%,3
+2026-12-15T17:39-05:00,Wed 12/16 7:30 PM,Fresno State,South Alabama,,278,,,,,,,,Fresno State -4,9,37,91,63,99,91,71,69,,,SHARP South Alabama +4 +28; PUB Over 91%,3
+2026-12-15T17:39-05:00,Fri 12/18 11:00 AM,UConn,Florida Atlantic,401874405,41,-3.0,-2.5,65.5,67.5,first pull 12-13 0909,-3.0,65.5,UConn -2.5,49,46,51,54,87,50,69,65,,,KEY 3; SHARP Over +37; TOTAL up 2,4
+2026-12-15T17:39-05:00,Fri 12/18 2:30 PM,Cincinnati,Alabama,401874406,2132,14.0,14.0,54.5,54.5,first pull 12-13 0909,11.5,54.5,Cincinnati +14,10,23,90,77,71,89,6,3,,,PUB Alabama -14 77%; PUB Over 89%; SHARP Under +18,4
+2026-12-15T17:39-05:00,Fri 12/18 8:00 PM,Indiana,BYU,401874295,84,1.5,1.5,43.5,44.5,first pull 12-13 0909,-2.5,43.5,Indiana +1.5,90,62,10,38,76,65,40,72,,,SHARP Indiana +1.5 +28; PUB Over 65%,3
+2026-12-15T17:39-05:00,Sat 12/19 12:00 PM,Iowa,Tennessee,401874296,2294,4.0,4.5,36.5,36.5,first pull 12-13 0909,6.0,37.5,Iowa +4.5,38,50,62,50,56,65,76,25,,,PUB Over 65%,1
+2026-12-15T17:39-05:00,Sat 12/19 3:30 PM,Boise State,Texas,401874297,68,20.5,18.5,51.5,51.5,first pull 12-13 0909,21.0,50.5,Boise State +18.5,73,66,27,34,63,74,82,22,,,PUB Boise State +18.5 66%; STEAM away 2; PUB Over 74%,3
+2026-12-15T17:39-05:00,Sat 12/19 7:30 PM,Texas Tech,Miami FL,401874298,2641,7.0,7.5,64.5,61.5,first pull 12-13 0909,6.5,64.5,Texas Tech +7.5,50,59,50,41,90,73,55,23,,,RLM Miami FL -7.5 (+7→+7.5); KEY 7; PUB Over 73%; SHARP Over +17; TOTAL down 3,8
+2026-12-15T17:39-05:00,Mon 12/21 11:00 AM,Appalachian State,Middle Tennessee,,2026,,,,,,,,Appalachian State -6,92,65,8,35,100,100,94,94,,,PUB Appalachian State -6 65%; SHARP Appalachian State -6 +27,3
+2026-12-15T17:39-05:00,Mon 12/21 2:30 PM,Western Michigan,Texas State,401874408,2711,12.5,13.5,56.5,55.5,first pull 12-13 0909,7.5,55.5,Western Michigan +13.5,3,68,97,32,100,100,45,9,,,PUB Western Michigan +13.5 68%; SHARP Texas State -13.5 +65; RLM Texas State -13.5 (+12.5→+13.5),6
