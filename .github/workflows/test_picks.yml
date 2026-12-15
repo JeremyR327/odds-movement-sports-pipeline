@@ -1,0 +1,36 @@
+name: Test picks pull
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: manual-pull
+  cancel-in-progress: false
+
+jobs:
+  picks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pull picks and news
+        id: pull
+        run: python picks_pull.py
+        continue-on-error: true
+      - name: Save data to the repo
+        run: |
+          git config user.name "picks-pull-bot"
+          git config user.email "actions@users.noreply.github.com"
+          python save_pull.py "Picks pull"
+      - name: Show results
+        if: always()
+        run: cat data/picks/latest/status.json data/picks/latest/CBB.md || true
+      - name: Fail if no feed could be read
+        if: steps.pull.outcome == 'failure'
+        run: exit 1
