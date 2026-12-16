@@ -38,11 +38,11 @@ SLOTS = [
     (13, 44, None, ["cbb", "picks"]),        # CBB snapshot before the early-afternoon tips (weekend noon-3 PM games)
     (15, 29, None, ["lines", "tr", "books", "cbb"]),   # + books (FD/Novig/Pinnacle) + CBB before 4-6 PM tips
     (17, 39, None, ["lines"]),
-    (7, 4, None, ["cbb"]),          # early CBB read: FIRST-MOVE flags (opener -> before 10 AM)
+    (7, 4, None, ["lines", "books_cbb", "cbb", "picks"]),   # read by the 7:15 AM CBB scan: lines, DK splits, FanDuel/Novig, picks, injuries
     (10, 41, None, ["books_cbb", "cbb", "picks"]),   # picks = free articles + player news from RSS feeds
     (17, 44, None, ["cbb", "picks"]),        # after the 5:39 lines pull; read by the 5:57 PM CBB pre-tip task
     (19, 44, None, ["lines", "books", "cbb", "cbb_tomorrow"]),   # + tomorrow's CBB preview for the 8:13 PM bets scan  # last read before the 9 PM tips (lines + DK splits + books + CBB)
-    (22, 41, None, ["lines", "cbb", "cbb_tomorrow"]),  # closing lines for grading + tomorrow's CBB openers
+    (22, 41, None, ["lines", "cbb", "cbb_tomorrow", "picks"]),   # read by the 11 PM CBB scan:  # closing lines for grading + tomorrow's CBB openers
 ]
 RUN_FOR = timedelta(minutes=int(os.environ.get("LOOP_MINUTES", "330")))
 
@@ -71,7 +71,9 @@ SNAP = {"data/splits/latest/status.json": "splits_status.json", "data/cbb/latest
         "data/lines_status.json": "lines_status.json", "data/tr_status.json": "tr_status.json",
         "data/results/status.json": "results_status.json", "data/books/status.json": "books_status.json",
         "data/cbb/latest/brief_tomorrow.md": "cbb_brief_tomorrow.md",
-        "data/picks/latest/CBB.md": "picks_CBB.md", "data/picks/latest/status.json": "picks_status.json"}
+        "data/picks/latest/CBB.md": "picks_CBB.md", "data/picks/latest/status.json": "picks_status.json",
+        "data/picks/latest/CBB_tomorrow.md": "picks_CBB_tomorrow.md", "data/picks/latest/status_tomorrow.json": "picks_status_tomorrow.json",
+        "data/injuries/latest/CBB.md": "injuries_CBB.md", "data/injuries/latest/CBB_tomorrow.md": "injuries_CBB_tomorrow.md"}
 
 
 def snapshot(when, kinds):

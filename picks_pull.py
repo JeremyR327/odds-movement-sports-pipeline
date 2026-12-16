@@ -9,15 +9,20 @@ stops asking that site for the run and writes "blocked" in status.json. VSiN is 
 This repo is public, so only the link, title, time, the pick and a one-line excerpt are saved,
 never the article text.
 
-Writes  data/picks/<date>/<HHMM>_CBB.csv   one row per article per game
-        data/picks/latest/CBB.csv, CBB.md, status.json
+Each run covers today's games and, once cbb_pull.py --tomorrow has written it, tomorrow's slate.
+It also reads the Covers injury report for both (injuries_pull.py).
+
+Writes  data/picks/<date>/<HHMM>_CBB.csv   one row per article per game (00<HH>_ = pulled the night before)
+        data/picks/latest/CBB.csv, CBB.md, status.json                              today
+        data/picks/latest/CBB_tomorrow.csv, CBB_tomorrow.md, status_tomorrow.json   tomorrow
+        data/injuries/latest/CBB.csv, CBB.md, status.json and CBB_tomorrow.* the same way
 Usage:  python3 picks_pull.py              (needs data/cbb/latest/slate.csv from cbb_pull.py)
 Exit 0 = at least one feed was read, 2 = none was, or there is no slate for today.
 
 A pick is marked "clear" only when the article labels it ("Pick: Clemson +3.5") and names one side.
 Everything else is "check": open the link before counting it.
 """
-import csv, html, json, os, re, sys, time
+import csv, glob, html, json, os, re, sys, time
 import urllib.error, urllib.request, urllib.robotparser
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
@@ -25,12 +30,14 @@ from email.utils import parsedate_to_datetime
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
+import injuries_pull
 import team_match as tm
 
 TZ = ZoneInfo("America/New_York")
 AGENT = "cbb-picks-reader"
 UA = f"{AGENT}/1.0 (personal RSS reader; github.com/JeremyR327/odds-movement-sports-pipeline)"
 OUT = os.path.join("data", "picks")
+INJ = os.path.join("data", "injuries", "latest")
 SLATE = os.path.join("data", "cbb", "latest", "slate.csv")
 # (site, feed, kind). ?paged=N is the standard WordPress way to ask a feed for older items.
 FEEDS = [
@@ -57,7 +64,7 @@ class Blocked(Exception):
 class Fetcher:
     """Polite reader: robots.txt, crawl delay, one refusal ends that host for the run."""
     def __init__(self):
-        self.robots, self.last, self.dead = {}, {}, {}
+        self.robots, self.last, self.dead, self.seen = {}, {}, {}, {}
         self.start = time.monotonic()
 
     def over_budget(self):
@@ -69,6 +76,12 @@ class Fetcher:
             return r.read(MAX_BYTES).decode(r.headers.get_content_charset() or "utf-8", "replace")
 
     def get(self, url):
+        """One request per address per run: today's and tomorrow's tables share it."""
+        if url not in self.seen:
+            self.seen[url] = self._get(url)
+        return self.seen[url]
+
+    def _get(self, url):
         host = urlsplit(url).netloc
         if host in self.dead:
             raise Blocked(self.dead[host])
@@ -150,6 +163,10 @@ def is_cbb(it):
     if CBB.search(head):
         return True
     return False if OTHER.search(head) else None
+
+
+def names_day(title, day):
+    return not other_day(title, day) and other_day(title, day + timedelta(days=200))
 
 
 def other_day(title, day):
@@ -284,7 +301,7 @@ def settle(picks):
     return (lab or picks)[-1], "check"
 
 
-def rows_for(it, site, kind, teams, day, stamp):
+def rows_for(it, site, kind, teams, day, stamp, ahead=False):
     base = {"date": day.isoformat(), "pulled_et": stamp, "kind": kind, "site": site, "title": it["title"],
             "url": it["url"], "published_et": f"{it['when']:%Y-%m-%d %H:%M}"}
     blank = {"pick_type": "", "pick_side": "", "pick_team": "", "pick_line": "", "clarity": "", "excerpt": ""}
@@ -301,8 +318,8 @@ def rows_for(it, site, kind, teams, day, stamp):
     if g:
         p, c = settle(read_picks(text, teams, g))
         return [{**base, **game_cols(g), **(cols(p, c) if p else {**blank, "clarity": "check"})}]
-    if is_cbb(it) is not True:
-        return []
+    if is_cbb(it) is not True or (ahead and not names_day(it["title"], day)):
+        return []                                                      # tomorrow: a roundup must name the date
     by = {}                                                            # a roundup: several games
     for p in read_picks(text, teams):
         by.setdefault(p["espn_id"], []).append(p)
@@ -311,7 +328,8 @@ def rows_for(it, site, kind, teams, day, stamp):
 
 
 # ---------------------------------------------------------------- run
-def collect(feeds, teams, fetch, now):
+def collect(feeds, teams, fetch, now, day=None):
+    day = day or now.date()
     rows, status = [], {}
     for site, url, kind in feeds:
         st = status[site] = {"state": "ok", "items": 0, "matched": 0}
@@ -330,14 +348,14 @@ def collect(feeds, teams, fetch, now):
                 fresh = [i for i in items if i["when"] and i["url"] not in seen and now - i["when"] <= timedelta(hours=MAX_AGE_H)]
                 for it in fresh:
                     seen.add(it["url"])
-                    if kind == "picks" and (is_cbb(it) is False or other_day(it["title"], now.date())):
+                    if kind == "picks" and (is_cbb(it) is False or other_day(it["title"], day)):
                         continue
                     if kind == "picks" and not it["body"] and teams.title_game(it["title"]) and not fetch.over_budget():
                         try:                                           # feed has only a summary: read the page once
                             it["body"] = plain(fetch.get(it["url"]))
                         except (Blocked, OSError):
                             pass
-                    got = rows_for(it, site, kind, teams, now.date(), f"{now:%Y-%m-%dT%H:%M}")
+                    got = rows_for(it, site, kind, teams, day, f"{now:%Y-%m-%dT%H:%M}", day != now.date())
                     st["matched"] += len(got)
                     rows += got
                 st["items"] += len(fresh)
@@ -353,8 +371,8 @@ def collect(feeds, teams, fetch, now):
 ML_MAX = 4.0            # "X to win" counts as a vote on the spread only in games this close
 
 
-def brief(rows, status, stamp, margins=None):
-    out = [f"# College basketball outside picks, pulled {stamp} ET", "",
+def brief(rows, status, stamp, margins=None, day=None):
+    out = [f"# College basketball outside picks{f' for {day}' if day else ''}, pulled {stamp} ET", "",
            "One vote per site per game. 'To win' picks don't count on spreads over 4. 'Check' = the script found the article but not a clearly labelled pick: open it.", "",
            "Sites: " + "; ".join(f"{s} {v['state']} ({v['matched']})" for s, v in status.items()), "",
            "| Game | Away side | Home side | Over / Under | Check these | Player news |", "|---|---|---|---|---|---|"]
@@ -391,37 +409,87 @@ def write_csv(path, rows):
         w.writerows(rows)
 
 
-def main(fetch=None, now=None):
-    now = now or datetime.now(TZ)
-    day, stamp = now.date().isoformat(), f"{now:%Y-%m-%d %H:%M}"
-    latest = os.path.join(OUT, "latest")
+def slate_for(day, today):
+    """Games on `day`: cbb_pull.py's latest slate for today, its newest night-before preview for tomorrow."""
+    paths = [SLATE] if day == today else sorted(glob.glob(os.path.join("data", "cbb", day.isoformat(), "00[0-9][0-9]_slate.csv")))[-1:]
+    for p in paths:
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                return [g for g in csv.DictReader(f) if g["date"] == day.isoformat()]
+    return []
+
+
+def write_json(path, d):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(d, f, indent=1)
+
+
+def injuries(games, fetch, now, day, tag):
+    """Covers report for these games -> data/injuries/latest/."""
+    os.makedirs(INJ, exist_ok=True)
+    stamp = f"{now:%Y-%m-%d %H:%M}"
+    ids, missing = {}, []
+    for g in games:
+        for s in ("away", "home"):
+            t = tm.team_id("espn", g[s])
+            if t:
+                ids[t] = g[s]
+            else:
+                missing.append(g[s])
+    rows, per, st = injuries_pull.run(fetch.get, ids, stamp)
+    per.update({m: "not Division I / not matched" for m in missing})
+    with open(os.path.join(INJ, f"CBB{tag}.csv"), "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, injuries_pull.FIELDS)
+        w.writeheader()
+        w.writerows(rows)
+    def side(name):
+        mine = [f"{r['player']} ({r['pos']}) **{r['status']}**, {r['injury'] or 'no detail'}, {r['reported']}" for r in rows if r["team"] == name]
+        return "; ".join(mine) + ("" if per[name] == "ok" else f" [{per[name]}]") if mine else per[name]
+    out = [f"# College basketball injuries for {day}, pulled {stamp} ET", "", f"Source: {injuries_pull.URL} ({st['state']})", "",
+           "'none listed' = Covers lists no injuries for that team. 'not found' or 'not checked' = unknown, look it up.", "",
+           "| Game | Away | Home |", "|---|---|---|"]
+    out += [f"| {g['away']} @ {g['home']} {g['tip_et']} | {side(g['away'])} | {side(g['home'])} |" for g in games]
+    with open(os.path.join(INJ, f"CBB{tag}.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(out) + "\n")
+    write_json(os.path.join(INJ, f"status{tag}.json"), {"pulled_et": stamp, "date": day.isoformat(), "games": len(games), **st})
+    return st
+
+
+def one_day(day, fetch, now):
+    today = now.date()
+    tag = "" if day == today else "_tomorrow"
+    stamp, latest = f"{now:%Y-%m-%d %H:%M}", os.path.join(OUT, "latest")
     os.makedirs(latest, exist_ok=True)
-    games = []
-    if os.path.exists(SLATE):
-        with open(SLATE, encoding="utf-8") as f:
-            games = [g for g in csv.DictReader(f) if g["date"] == day]
+    games = slate_for(day, today)
     if not games:
-        with open(os.path.join(latest, "status.json"), "w") as f:
-            json.dump({"pulled_et": stamp, "date": day, "error": "no slate for today"}, f, indent=1)
-        print("no slate for today")
-        return 2
-    rows, status = collect(FEEDS, Teams(games), fetch or Fetcher(), now)
-    old = []                                                           # keep what earlier pulls today found
-    prev = os.path.join(latest, "CBB.csv")
+        write_json(os.path.join(latest, f"status{tag}.json"), {"pulled_et": stamp, "date": day.isoformat(), "error": "no slate for this date"})
+        return None
+    rows, status = collect(FEEDS, Teams(games), fetch, now, day)
+    old, prev = [], os.path.join(latest, f"CBB{tag}.csv")              # keep what earlier pulls for this date found
     if os.path.exists(prev):
         with open(prev, encoding="utf-8") as f:
-            old = [r for r in csv.DictReader(f) if r["date"] == day]
+            old = [r for r in csv.DictReader(f) if r["date"] == day.isoformat()]
     merged = {(r["url"], r["espn_id"], r["pick_team"] if r["kind"] == "news" else ""): r for r in old + rows}
-    write_csv(os.path.join(OUT, day, f"{now:%H%M}_CBB.csv"), rows)
+    write_csv(os.path.join(OUT, day.isoformat(), (f"{now:%H%M}" if not tag else f"00{now:%H}") + "_CBB.csv"), rows)
     write_csv(prev, list(merged.values()))
-    with open(os.path.join(latest, "CBB.md"), "w", encoding="utf-8") as f:
-        f.write(brief(list(merged.values()), status, stamp, {g["espn_id"]: float(g["cur_home_margin"] or 0) for g in games}))
-    good = [s for s, v in status.items() if v["state"].startswith(("ok", "partial"))]
-    with open(os.path.join(latest, "status.json"), "w") as f:
-        json.dump({"pulled_et": stamp, "date": day, "games_on_slate": len(games), "articles": len(merged),
-                   "games_with_articles": len({r["espn_id"] for r in merged.values()}), "sites": status}, f, indent=1)
-    print(json.dumps(status, indent=1))
-    return 0 if good else 2
+    with open(os.path.join(latest, f"CBB{tag}.md"), "w", encoding="utf-8") as f:
+        f.write(brief(list(merged.values()), status, stamp, {g["espn_id"]: float(g["cur_home_margin"] or 0) for g in games}, day))
+    try:
+        inj = injuries(games, fetch, now, day, tag)
+    except Exception as e:                                             # injuries must never cost us the picks
+        inj = {"state": f"error: {type(e).__name__} {str(e)[:100]}"}
+        write_json(os.path.join(INJ, f"status{tag}.json"), {"pulled_et": stamp, "date": day.isoformat(), **inj})
+    write_json(os.path.join(latest, f"status{tag}.json"),
+               {"pulled_et": stamp, "date": day.isoformat(), "games_on_slate": len(games), "articles": len(merged),
+                "games_with_articles": len({r["espn_id"] for r in merged.values()}), "sites": status, "injuries": inj["state"]})
+    print(day, json.dumps(status, indent=1), "injuries:", json.dumps(inj))
+    return any(v["state"].startswith(("ok", "partial")) for v in status.values())
+
+
+def main(fetch=None, now=None):
+    now, fetch = now or datetime.now(TZ), fetch or Fetcher()
+    done = [one_day(now.date() + timedelta(days=n), fetch, now) for n in (0, 1)]
+    return 0 if any(done) else 2
 
 
 if __name__ == "__main__":
