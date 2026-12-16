@@ -18,6 +18,10 @@ MIN_TEAMS = 250
 STATUS = r"(Out(?: For (?:The )?Season| Indefinitely)?|Doubtful|Questionable|Probable|Day[- ]To[- ]Day|Suspended|Game[- ]Time Decision|GTD)"
 ROW = re.compile(r"(?P<name>[A-Z][^\n]{1,40}?)\s+(?P<pos>(?:[GFC]|PG|SG|SF|PF)(?:[-/][GFC])?)\s+(?P<status>" + STATUS[1:-1]
                  + r")\s*(?:-\s*(?P<what>[^\n(]*?))?\s*\(\s*(?P<date>(?:\w{3},? )?\w{3} \d{1,2})\s*\)\s*(?P<note>[^\n]*)", re.I)
+# Covers headings that no reviewed spelling covers -> ESPN name.
+COVERS_NAMES = {"University at Albany Great Danes": "UAlbany", "Central Connecticut State Blue Devils": "Central Connecticut",
+                "Delaware Fightin' Blue Hens": "Delaware", "FDU Knights": "Fairleigh Dickinson",
+                "North Carolina State Wolfpack": "NC State"}
 COUNT = re.compile(r"\((\d{1,2})\)\s*$")
 NONE = re.compile(r"no injuries to report", re.I)
 
@@ -37,6 +41,8 @@ def all_names():
         if src != "espn_abbr":
             for k, tid in names.items():
                 out.setdefault(k, tid)
+    for covers, espn in COVERS_NAMES.items():
+        out[tm.key(covers)] = tm.team_id("espn", espn)
     return out
 
 
