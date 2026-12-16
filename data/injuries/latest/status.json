@@ -1,0 +1,35 @@
+{
+ "pulled_et": "2026-12-16 17:44",
+ "date": "2026-12-16",
+ "games": 46,
+ "state": "ok",
+ "teams_on_page": 353,
+ "injuries_on_page": 172,
+ "rows_read": 165,
+ "slate_teams_not_found": [
+  "UT Martin",
+  "Miami",
+  "South Carolina Upstate",
+  "UL Monroe",
+  "Utah",
+  "Southern"
+ ],
+ "slate_teams_mismatch": [
+  "Florida State",
+  "Oklahoma State"
+ ],
+ "unknown_headings": [
+  "Jaguars",
+  "Minutemen",
+  "Hurricanes",
+  "Rebels",
+  "Quakers",
+  "Lions",
+  "Jaguars",
+  "Skyhawks",
+  "Warhawks",
+  "Runnin' Rebels",
+  "Spartans",
+  "Runnin' Utes"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-16",
+  "pulled_et": "2026-12-16T17:44-05:00",
+  "espn": "ok 53 games",
+  "torvik": "ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams",
+  "tr": "ok 365 teams (2026-12-16 1529)",
+  "bpi": "ok 365 teams",
+  "espn_lines": "44/44 priced games have ESPN's DraftKings opener",
+  "cbbd_lines": "skipped: ESPN has DraftKings open + current (saves the CBBD monthly quota)",
+  "dk_splits": "ok 49 games, pulled 17:39",
+  "books": "ok 58 games, pulled 15:32",
+  "context": "ok 999 box scores in view (0 fetched this run, 0 still to backfill), 503 teams",
+  "check_names": [
+    "Maryland Eastern Shore @ Saint Joseph's: TR -6.4 vs BPI +23.0"
+  ],
+  "games_written": 46,
+  "with_line": 44,
+  "with_espn_open": 44,
+  "flags": 6,
+  "mkt_flags": 17,
+  "tier1_mkt_flags": 1,
+  "total_flags": 13,
+  "fade_flags": 32,
+  "lag_flags": 4,
+  "early_flags": 0,
+  "rot_flags": 20,
+  "fat_flags": 2,
+  "alt_flags": 2,
+  "unmatched": [
+    "Fisher Eagles @ UMass Lowell River Hawks",
+    "Mid Atlantic Christian Mustangs @ Hampton Pirates",
+    "Toccoa Falls Eagles @ The Citadel Bulldogs",
+    "UT Permian Basin Falcons @ UTEP Miners"
+  ],
+  "sources": "espn ok 53 games \u00b7 espn_lines 44/44 priced games have ESPN's DraftKings opener \u00b7 torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams \u00b7 tr ok 365 teams (2026-12-16 1529) \u00b7 bpi ok 365 teams",
+  "calibration": {
+    "games": 35,
+    "with_open": 34,
+    "avg_gap_cons_vs_open": 3.58,
+    "avg_gap_cons_vs_close": 2.89,
+    "avg_move_open_to_close": 1.35,
+    "pct_moved_toward_consensus": 76.9,
+    "flagged_games_graded": 5,
+    "flagged_covered": 2
+  },
+  "results": "2026-12-15: 37 finals",
+  "season_graded": 1414
+}
