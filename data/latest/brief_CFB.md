@@ -1,22 +1,21 @@
-# CFB lines — DraftKings via ESPN, pull 17:39 ET (first pull today 09:09 ET)
+# CFB lines — DraftKings via ESPN, pull 19:44 ET (first pull today 09:09 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| South Alabama Jaguars @ Fresno State Bulldogs (neutral) | Wed 12-16 07:30 PM | +6 → +4 → +3 | 55.5 → 55.5 → 56.5 | +185 → +130 | -225 → -155 | STEAM away 3; KEY 3; TODAY spr -1; TODAY tot +1 |
 | UConn Huskies @ Florida Atlantic Owls | Fri 12-18 11:00 AM | -3 → -2.5 → -2.5 | 65.5 → 67.5 → 68.5 | -155 → -130 | +130 → +110 | KEY 3; TOTAL up 3; TODAY tot +1 |
 | Cincinnati Bearcats @ Alabama Crimson Tide (neutral) | Fri 12-18 02:30 PM | +11.5 → +14 → +16.5 | 54.5 → 54.5 → 54.5 | +310 → +470 | -395 → -650 | STEAM home 5; KEY 14; TODAY spr +2.5 |
 | Indiana Hoosiers @ BYU Cougars | Fri 12-18 08:00 PM | -2.5 → -1.5 → -1.5 | 43.5 → 44.5 → 43.5 | -142 → -118 | +120 → -102 | TODAY tot -1 |
 | Iowa Hawkeyes @ Tennessee Volunteers | Sat 12-19 12:00 PM | +6 → +4.5 → +4.5 | 37.5 → 36.5 → 36.5 | +205 → +170 | -250 → -205 | STEAM away 1.5 |
 | Boise State Broncos @ Texas Longhorns | Sat 12-19 03:30 PM | +21 → +18.5 → +18.5 | 50.5 → 51.5 → 51.5 | +950 → +700 | -1650 → -1100 | STEAM away 2.5 |
-| Texas Tech Red Raiders @ Miami Hurricanes | Sat 12-19 07:30 PM | +6.5 → +7.5 → +7.5 | 64.5 → 62.5 → 62.5 | +200 → +260 | -245 → -325 | KEY 7; TOTAL down 2 |
+| Texas Tech Red Raiders @ Miami Hurricanes | Sat 12-19 07:30 PM | +6.5 → +7.5 → +8.5 | 64.5 → 62.5 → 62.5 | +200 → +275 | -245 → -345 | STEAM home 2; KEY 7; TOTAL down 2; TODAY spr +1 |
 | App State Mountaineers @ Middle Tennessee Blue Raiders (neutral) | Mon 12-21 11:00 AM | -4 → -6 → -6 | 53.5 → 52.5 → 52.5 | -185 → -225 | +160 → +185 | STEAM away 2 |
-| Western Michigan Broncos @ Texas State Bobcats (neutral) | Mon 12-21 02:30 PM | +7.5 → +13.5 → +13.5 | 55.5 → 55.5 → 55.5 | +245 → +340 | -305 → -440 | STEAM home 6 |
+| Western Michigan Broncos @ Texas State Bobcats (neutral) | Mon 12-21 02:30 PM | +7.5 → +13.5 → +13.5 | 55.5 → 55.5 → 56.5 | +245 → +340 | -305 → -440 | STEAM home 6; TODAY tot +1 |
 | Delaware Blue Hens @ Miami (OH) RedHawks (neutral) | Tue 12-22 01:30 PM | +2.5 → -3 → -3 | 55.5 → 55.5 → 55.5 | +105 → -142 | -125 → +120 | STEAM away 5.5; FLIP |
 | Toledo Rockets @ Georgia Southern Eagles (neutral) | Tue 12-22 05:00 PM | +7.5 → +7.5 → +10.5 | 51.5 → 53.5 → 52.5 | +225 → +310 | -278 → -395 | STEAM home 3; TODAY spr +3; TODAY tot -1 |
 | Arizona State Sun Devils @ Washington Huskies (neutral) | Tue 12-22 08:30 PM | +4.5 → +6 → +6 | 49.5 → 50.5 → 50.5 | +160 → +190 | -192 → -230 | STEAM home 1.5 |
-| Louisiana Ragin' Cajuns @ Jacksonville State Gamecocks (neutral) | Wed 12-23 02:00 PM | +1.5 → -2.5 → -2.5 | 51.5 → 50.5 → 50.5 | -105 → -135 | -115 → +114 | STEAM away 4; FLIP |
+| Louisiana Ragin' Cajuns @ Jacksonville State Gamecocks (neutral) | Wed 12-23 02:00 PM | +1.5 → -2.5 → -3 | 51.5 → 50.5 → 50.5 | -105 → -142 | -115 → +120 | STEAM away 4.5; FLIP |
 | UTSA Roadrunners @ Air Force Falcons (neutral) | Wed 12-23 05:30 PM | +7.5 → +8.5 → +8.5 | 53.5 → 53.5 → 53.5 | +225 → +260 | -278 → -325 | - |
 | Stanford Cardinal @ Oregon State Beavers (neutral) | Wed 12-23 07:30 PM | +1.5 → +2.5 → +2.5 | 65.5 → 65.5 → 65.5 | +100 → +114 | -120 → -135 | - |
 | Liberty Flames @ New Mexico Lobos (neutral) | Wed 12-23 09:00 PM | -2.5 → -3 → -3 | 41.5 → 43.5 → 44.5 | -135 → -155 | +114 → +130 | KEY 3; TOTAL up 3; TODAY tot +1 |
@@ -31,7 +30,7 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Duke Blue Devils @ Arizona Wildcats (neutral) | Mon 12-28 05:00 PM | +5.5 → +4.5 → +4.5 | 51.5 → 51.5 → 51.5 | +170 → +170 | -205 → -205 | - |
 | East Carolina Pirates @ South Carolina Gamecocks (neutral) | Tue 12-29 02:00 PM | +11.5 → +14.5 → +14.5 | 45.5 → 45.5 → 45.5 | +410 → +425 | -550 → -575 | STEAM home 3; KEY 14 |
 | Oklahoma State Cowboys @ Clemson Tigers (neutral) | Tue 12-29 05:30 PM | -2.5 → +2.5 → +2.5 | 52.5 → 51.5 → 51.5 | -142 → +110 | +120 → -130 | STEAM home 5; FLIP |
-| Houston Cougars @ Oregon Ducks (neutral) | Tue 12-29 09:00 PM | +4 → +3.5 → +3.5 | 55.5 → 55.5 → 55.5 | +154 → +145 | -185 → -175 | - |
+| Houston Cougars @ Oregon Ducks (neutral) | Tue 12-29 09:00 PM | +4 → +3.5 → +3.5 | 55.5 → 55.5 → 56.5 | +154 → +145 | -185 → -175 | TODAY tot +1 |
 | Louisville Cardinals @ Auburn Tigers (neutral) | Wed 12-30 11:30 AM | +7 → +7 → +7 | 49.5 → 49.5 → 49.5 | +220 → +220 | -270 → -270 | - |
 | Penn State Nittany Lions @ Kentucky Wildcats (neutral) | Wed 12-30 03:00 PM | +3 → +3 → +3 | 46.5 → 46.5 → 46.5 | +145 → +124 | -175 → -148 | - |
 | TBD @ Utah Utes (neutral) | Wed 12-30 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
