@@ -1,5 +1,5 @@
 {
- "pulled_et": "2026-12-17 13:44",
+ "pulled_et": "2026-12-17 17:44",
  "date": "2026-12-17",
  "games_on_slate": 14,
  "articles": 63,
@@ -7,7 +7,7 @@
  "sites": {
   "Pick Dawgz": {
    "state": "ok",
-   "items": 55,
+   "items": 38,
    "matched": 14
   },
   "Sports Gambling Podcast": {
@@ -17,17 +17,17 @@
   },
   "DK Network": {
    "state": "ok",
-   "items": 78,
+   "items": 80,
    "matched": 0
   },
   "Predictem": {
    "state": "ok",
-   "items": 27,
+   "items": 13,
    "matched": 13
   },
   "Bang the Book": {
    "state": "ok",
-   "items": 33,
+   "items": 31,
    "matched": 7
   },
   "YouWager": {
