@@ -1,8 +1,8 @@
-# College basketball outside picks for 2026-12-17, pulled 2026-12-17 07:04 ET
+# College basketball outside picks for 2026-12-17, pulled 2026-12-17 10:41 ET
 
 One vote per site per game. 'To win' picks don't count on spreads over 4. 'Check' = the script found the article but not a clearly labelled pick: open it.
 
-Sites: Pick Dawgz ok (12); Sports Gambling Podcast ok (4); DK Network ok (0); Predictem ok (13); Bang the Book ok (7); YouWager ok (25); RotoWire ok (0)
+Sites: Pick Dawgz ok (12); Sports Gambling Podcast ok (4); DK Network ok (0); Predictem ok (13); Bang the Book ok (7); YouWager ok (11); RotoWire ok (0)
 
 | Game | Away side | Home side | Over / Under | Check these | Player news |
 |---|---|---|---|---|---|
