@@ -1,0 +1,4 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-16T22:41-05:00,401910130,Thu 12-17 07:00 PM,Portland Trail Blazers,Indiana Pacers,POR,IND,,,,,,,,,,,,22,11,,no_spread
+2026-12-16T22:41-05:00,401910131,Thu 12-17 07:00 PM,Dallas Mavericks,Philadelphia 76ers,DAL,PHI,Draft Kings,5.5,7.5,-110.0,224.5,223.5,185.0,229.0,-223.0,-280.0,,6,20,5.5,ok
+2026-12-16T22:41-05:00,401910132,Thu 12-17 09:00 PM,Atlanta Hawks,Denver Nuggets,ATL,DEN,Draft Kings,7.5,5.5,-104.0,232.5,232.5,200.0,189.0,-242.0,-229.0,,1,7,7.5,ok

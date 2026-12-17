@@ -1,7 +1,7 @@
-# CBB model brief — 2026-12-17 (pulled 19:44 ET)
+# CBB model brief — 2026-12-17 (pulled 22:41 ET)
 
 All numbers are the HOME team's margin (+ = home favored). Edge = fair minus current line; Model flags (Tier 2-3 only): EDGE = edge 3.0-5 pts, CHECK = 5+ (verify names/rosters first). Fair = market weight x opener + the rest x model consensus. MKT = market read from the DraftKings line path + DK splits (RLM, or sharp money with a same-way move); TOTAL = market read on the total (RLM, or sharp money with a same-way move of 1+); FADE = home favorite of 7+ (tracked, not a model call).
-Sources: espn ok 18 games · espn_lines 14/14 priced games have ESPN's DraftKings opener · torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams · tr ok 365 teams (2026-12-16 1529) · bpi ok 365 teams · DK splits ok 26 games, pulled 19:44
+Sources: espn ok 18 games · espn_lines 14/14 priced games have ESPN's DraftKings opener · torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams · tr ok 365 teams (2026-12-16 1529) · bpi ok 365 teams · DK splits ok 14 games, pulled 22:41
 
 ## Bets (pilot: $5 each, max 5 a day)
 
@@ -21,34 +21,34 @@ Sharp-money plays only, best first. Bet the better of FanDuel and Novig if it's 
 
 LAG = FanDuel/Novig 1+ pt off the market (median of Pinnacle, DK, BetOnline, LowVig). FIRST-MOVE = 1.5+ off the DK opener before 10 AM. ROT = a core player (24+ min avg) sat or played under half his minutes last game. FAT = B2B / 3-in-4 / 3rd+ straight road game. ALT = home team at altitude.
 
-Books: ok 29 games, pulled 19:44 · Context: ok 934 box scores in view (4 fetched this run, 0 still to backfill), 501 teams
+Books: ok 29 games, pulled 19:44 · Context: ok 976 box scores in view (42 fetched this run, 0 still to backfill), 501 teams
 
 | Game (ET) | Tier | Open→now (DK) | PIN / FD / NOV | DK h/b | Flags |
 |---|---|---|---|---|---|
-| Illinois State @ Murray State 6:00 PM | 2 | +9.5→+8.5 | — / +8.5 / +8.5 | n/a | ROT Illinois State: Noah Cleveland DNP (avg 25) 12-13 |
-| Grambling @ Duke 8:00 PM | 2 | +34.5→+34.5 | — / +34.5 / — | thin | ROT Duke: Patrick Ngongba II 6 min (avg 29) 12-15 |
-| Coppin State @ Liberty 7:00 PM | 3 | +21.5→+21.5 | — / — / — | n/a | ROT Coppin State: Baasil Saunders 12 min (avg 25) 12-13, Camaren Sparrow 10 min (avg 28) 12-13 |
-| Manhattan @ Wagner 7:00 PM | 3 | +2.5→+2.5 | — / — / +3.5 | thin | ROT Manhattan: Ben Pearce DNP (avg 32) 12-12 |
+| Illinois State @ Murray State 6:00 PM | 2 | +9.5→+9.5 | — / +8.5 / +8.5 | thin | ROT Illinois State: Noah Cleveland DNP (avg 25) 12-13 |
+| Grambling @ Duke 8:00 PM | 2 | +34.5→+34.5 | — / +34.5 / — | 18/25 | ROT Duke: Patrick Ngongba II 6 min (avg 29) 12-15 |
+| Coppin State @ Liberty 7:00 PM | 3 | +21.5→+21.5 | — / — / — | thin | ROT Coppin State: Baasil Saunders 12 min (avg 25) 12-13, Camaren Sparrow 10 min (avg 28) 12-13 |
+| Manhattan @ Wagner 7:00 PM | 3 | +2.5→+1.5 | — / — / +3.5 | thin | ROT Manhattan: Ben Pearce DNP (avg 32) 12-12 |
 | Middle Tennessee @ UAB 7:30 PM | 3 | +5.5→+5.5 | — / +4.5 / +5.5 | thin | ROT Middle Tennessee: Quintero Barnett DNP (avg 28) 12-15, Marcus Whitlock Jr. DNP (avg 29) 12-15, Jahvin Carter DNP (avg 32) 12-15; ROT UAB: KyeRon Lindsay-Martin 12 min (avg 28) 12-12 |
-| North Carolina A&T @ Howard 8:00 PM | 3 | +5.5→+5.5 | — / — / +5.5 | thin | ROT North Carolina A&T: Ponce James DNP (avg 29) 12-12; ROT Howard: Alex Cotton DNP (avg 24) 12-14 |
+| North Carolina A&T @ Howard 8:00 PM | 3 | +5.5→+6.5 | — / — / +5.5 | thin | ROT North Carolina A&T: Ponce James DNP (avg 29) 12-12; ROT Howard: Alex Cotton DNP (avg 24) 12-14 |
 
 ## All games (flags first)
 
 | Game (ET) | Site | Tier | Line src | Open→now | Total open→now | Torvik | TR | BPI | Cons | Fair | Edge | To model | DK h/b | Flag | MKT | TOTAL | FADE |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Bethune-Cookman @ Iowa 9:00 PM | H | 2 | ESPN/DraftKings open+now | +25.5→+27.5 | 140.5→140.5 | +15.9 | +21.4 | +21.0 | +20.1 | +22.8 | -4.7 | no | thin | EDGE Bethune-Cookman 4.7 · line moved away | — | SLOW CLASH | FADE home fav |
-| Holy Cross @ Texas A&M 7:00 PM | H | 2 | ESPN/DraftKings open+now | +41.5→+41.5 | 161.5→161.5 | +34.6 | +37.0 | +32.5 | +34.5 | +38.0 | -3.5 | — | thin | EDGE Holy Cross 3.5 | — | FAST CLASH | FADE home fav |
-| Jackson State @ Oklahoma 9:00 PM | H | 3 | ESPN/DraftKings open+now | +28.5→+27.5 | 142.5→145.5 | +17.3 | +26.1 | +23.8 | +23.3 | +25.4 | -2.1 | yes | 99/33 | — | RLM Jackson State (+28.5→+27.5) | — | FADE home fav |
-| Nicholls @ Houston Christian 8:30 PM | H | 3 | ESPN/DraftKings open+now | +8.5→+8.5 | 143.5→143.5 | +13.0 | +37.6 | +7.5 | +19.1 | +14.9 | +6.4 | — | thin | — | — | — | FADE home fav |
-| Coppin State @ Liberty 7:00 PM | H | 3 | ESPN/DraftKings open+now | +21.5→+21.5 | 134.5→136.5 | +17.3 | +18.7 | +17.7 | +18.0 | +19.4 | -2.1 | — | n/a | — | — | SLOW | FADE home fav |
-| Mount St. Mary's @ Nebraska 7:00 PM | H | 2 | ESPN/DraftKings open+now | +33.5→+34.5 | 145.5→145.5 | +30.2 | +34.8 | +31.7 | +32.5 | +33.0 | -1.5 | no | 93/25 | — | — | — | FADE home fav |
-| Manhattan @ Wagner 7:00 PM | H | 3 | ESPN/DraftKings open+now | +2.5→+2.5 | 136.5→136.5 | +3.0 | +6.1 | +5.0 | +5.0 | +4.0 | +1.5 | — | thin | — | — | — | — |
-| Grambling @ Duke 8:00 PM | H | 2 | ESPN/DraftKings open+now | +34.5→+34.5 | 147.5→148.5 | +24.7 | +35.5 | +31.8 | +31.7 | +33.1 | -1.4 | — | thin | — | — | FAST | FADE home fav |
-| Idaho State @ UC Davis 9:00 PM | H | 3 | ESPN/DraftKings open+now | +5.5→+4.5 | 146.5→146.5 | +2.3 | +8.0 | +5.7 | +5.8 | +5.7 | +1.2 | no | thin | — | — | — | — |
-| Middle Tennessee @ UAB 7:30 PM | H | 3 | ESPN/DraftKings open+now | +5.5→+5.5 | 149.5→148.5 | +2.2 | +4.2 | +3.8 | +3.6 | +4.4 | -1.1 | — | thin | — | — | — | — |
-| Green Bay @ North Dakota 8:00 PM | H | 3 | ESPN/DraftKings open+now | +1.5→+1.5 | 148.5→148.5 | +0.3 | -1.4 | +0.1 | -0.4 | +0.4 | -1.1 | — | thin | — | — | — | — |
-| Cleveland State @ Oregon State 9:30 PM | H | 2 | ESPN/DraftKings open+now | +23.5→+22.5 | 156.5→156.5 | +21.2 | +22.0 | +19.5 | +20.7 | +22.1 | -0.4 | yes | n/a | — | — | — | FADE home fav |
-| Illinois State @ Murray State 6:00 PM | H | 2 | ESPN/DraftKings open+now | +9.5→+8.5 | 149.5→151.5 | +8.3 | +8.7 | +5.2 | +7.0 | +8.3 | -0.2 | yes | n/a | — | — | CLASH | FADE home fav |
-| North Carolina A&T @ Howard 8:00 PM | H | 3 | ESPN/DraftKings open+now | +5.5→+5.5 | 146.5→146.5 | +0.3 | +7.4 | +5.8 | +5.2 | +5.3 | -0.2 | — | thin | — | — | — | — |
+| Bethune-Cookman @ Iowa 9:00 PM | H | 2 | ESPN/Draft Kings open+now | +25.5→+27.5 | 140.5→140.5 | +15.9 | +21.4 | +21.0 | +20.1 | +22.8 | -4.7 | no | 45/33 | EDGE Bethune-Cookman 4.7 · line moved away | — | SLOW CLASH | FADE home fav |
+| Holy Cross @ Texas A&M 7:00 PM | H | 2 | ESPN/Draft Kings open+now | +41.5→+41.5 | 161.5→161.5 | +34.6 | +37.0 | +32.5 | +34.5 | +38.0 | -3.5 | — | 92/33 | EDGE Holy Cross 3.5 | — | FAST CLASH | FADE home fav |
+| Nicholls @ Houston Christian 8:30 PM | H | 3 | ESPN/Draft Kings open+now | +8.5→+8.5 | 143.5→143.5 | +13.0 | +37.6 | +7.5 | +19.1 | +14.9 | +6.4 | — | thin | — | — | — | FADE home fav |
+| Manhattan @ Wagner 7:00 PM | H | 3 | ESPN/Draft Kings open+now | +2.5→+1.5 | 136.5→137.5 | +3.0 | +6.1 | +5.0 | +5.0 | +4.0 | +2.5 | no | thin | — | — | — | — |
+| Coppin State @ Liberty 7:00 PM | H | 3 | ESPN/Draft Kings open+now | +21.5→+21.5 | 134.5→134.5 | +17.3 | +18.7 | +17.7 | +18.0 | +19.4 | -2.1 | — | thin | — | — | SLOW | FADE home fav |
+| Jackson State @ Oklahoma 9:00 PM | H | 3 | ESPN/Draft Kings open+now | +28.5→+27.5 | 142.5→144.5 | +17.3 | +26.1 | +23.8 | +23.3 | +25.4 | -2.1 | yes | 99/50 | — | — | — | FADE home fav |
+| Mount St. Mary's @ Nebraska 7:00 PM | H | 2 | ESPN/Draft Kings open+now | +33.5→+34.5 | 145.5→145.5 | +30.2 | +34.8 | +31.7 | +32.5 | +33.0 | -1.5 | no | 95/43 | — | — | — | FADE home fav |
+| Grambling @ Duke 8:00 PM | H | 2 | ESPN/Draft Kings open+now | +34.5→+34.5 | 147.5→147.5 | +24.7 | +35.5 | +31.8 | +31.7 | +33.1 | -1.4 | — | 18/25 | — | — | FAST | FADE home fav |
+| Illinois State @ Murray State 6:00 PM | H | 2 | ESPN/Draft Kings open+now | +9.5→+9.5 | 149.5→151.5 | +8.3 | +8.7 | +5.2 | +7.0 | +8.3 | -1.2 | — | thin | — | — | CLASH | FADE home fav |
+| North Carolina A&T @ Howard 8:00 PM | H | 3 | ESPN/Draft Kings open+now | +5.5→+6.5 | 146.5→145.5 | +0.3 | +7.4 | +5.8 | +5.2 | +5.3 | -1.2 | no | thin | — | — | — | — |
+| Idaho State @ UC Davis 9:00 PM | H | 3 | ESPN/Draft Kings open+now | +5.5→+4.5 | 146.5→146.5 | +2.3 | +8.0 | +5.7 | +5.8 | +5.7 | +1.2 | no | thin | — | — | — | — |
+| Middle Tennessee @ UAB 7:30 PM | H | 3 | ESPN/Draft Kings open+now | +5.5→+5.5 | 149.5→148.5 | +2.2 | +4.2 | +3.8 | +3.6 | +4.4 | -1.1 | — | thin | — | — | — | — |
+| Green Bay @ North Dakota 8:00 PM | H | 3 | ESPN/Draft Kings open+now | +1.5→+1.5 | 148.5→149.5 | +0.3 | -1.4 | +0.1 | -0.4 | +0.4 | -1.1 | — | thin | — | — | — | — |
+| Cleveland State @ Oregon State 9:30 PM | H | 2 | ESPN/Draft Kings open+now | +23.5→+22.5 | 156.5→156.5 | +21.2 | +22.0 | +19.5 | +20.7 | +22.1 | -0.4 | yes | thin | — | — | — | FADE home fav |
 
 0 games had no line yet; they are in slate.csv only.
