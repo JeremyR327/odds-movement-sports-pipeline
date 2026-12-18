@@ -1,24 +1,24 @@
 {
- "pulled_et": "2026-12-18 07:04",
+ "pulled_et": "2026-12-18 10:41",
  "date": "2026-12-18",
  "games_on_slate": 35,
- "articles": 124,
+ "articles": 134,
  "games_with_articles": 35,
  "sites": {
   "Pick Dawgz": {
    "state": "ok",
-   "items": 58,
-   "matched": 16
+   "items": 68,
+   "matched": 23
   },
   "Sports Gambling Podcast": {
    "state": "ok",
-   "items": 40,
+   "items": 19,
    "matched": 9
   },
   "DK Network": {
    "state": "ok",
-   "items": 67,
-   "matched": 0
+   "items": 66,
+   "matched": 2
   },
   "Predictem": {
    "state": "ok",
@@ -26,19 +26,19 @@
    "matched": 16
   },
   "Bang the Book": {
-   "state": "ok",
-   "items": 40,
-   "matched": 14
+   "state": "error: HTTPError HTTP Error 415: Unsupported Media Type",
+   "items": 0,
+   "matched": 0
   },
   "YouWager": {
    "state": "ok",
-   "items": 159,
-   "matched": 68
+   "items": 200,
+   "matched": 43
   },
   "RotoWire": {
    "state": "ok",
    "items": 5,
-   "matched": 1
+   "matched": 0
   }
  },
  "injuries": "ok"
