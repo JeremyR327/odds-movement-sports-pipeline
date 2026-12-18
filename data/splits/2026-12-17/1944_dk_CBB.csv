@@ -1,0 +1,24 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-17T19:44-05:00,Thu 12/17 8:00 PM,North Carolina A&T,Howard,401921163,2448,5.5,7.5,146.5,143.5,ESPN open,5.5,146.5,North Carolina A&T +7.5,43,45,57,55,5,38,21,17,,,STEAM home 2; SHARP Under +33; TOTAL down 3,4
+2026-12-17T19:44-05:00,Thu 12/17 8:05 PM,Green Bay,North Dakota,401928809,2739,1.5,1.5,148.5,151.5,ESPN open,1.5,148.5,Green Bay +1.5,9,36,91,64,97,48,15,36,,,SHARP North Dakota -1.5 +27; SHARP Over +49; TOTAL up 3,5
+2026-12-17T19:44-05:00,Thu 12/17 8:05 PM,Grambling,Duke,401909691,2755,34.5,35.5,147.5,147.5,ESPN open,34.5,147.5,Grambling +35.5,25,30,75,70,5,42,,,,,PUB Duke -35.5 70%; SHARP Under +37,3
+2026-12-17T19:44-05:00,Thu 12/17 8:30 PM,Nicholls State,Houston Christian,401924957,2447,8.5,9.5,143.5,143.5,ESPN open,8.5,143.5,Nicholls State +9.5,15,43,85,58,72,53,6,10,,,SHARP Houston Christian -9.5 +27; SHARP Over +19,4
+2026-12-17T19:44-05:00,Thu 12/17 9:00 PM,Idaho State,UC Davis,401911528,304,5.5,5.5,146.5,147.5,ESPN open,5.5,146.5,Idaho State +5.5,12,47,88,53,100,71,3,12,,,SHARP UC Davis -5.5 +35,2
+2026-12-17T19:44-05:00,Thu 12/17 9:00 PM,Bethune-Cookman,Iowa,401920730,2065,25.5,24.5,140.5,140.5,ESPN open,25.5,140.5,Bethune-Cookman +24.5,64,33,36,67,97,50,24,13,,,PUB Iowa -24.5 67%; SHARP Bethune-Cookman +24.5 +31; RLM Bethune-Cookman +24.5 (+25.5→+24.5); SHARP Over +47,8
+2026-12-17T19:44-05:00,Thu 12/17 9:00 PM,Jackson State,Oklahoma,401906812,2296,28.5,24.5,142.5,141.5,ESPN open,28.5,142.5,Jackson State +24.5,47,30,53,70,1,40,40,14,,,PUB Oklahoma -24.5 70%; SHARP Jackson State +24.5 +17; RLM Jackson State +24.5 (+28.5→+24.5); STEAM away 4; SHARP Under +39,9
+2026-12-17T19:44-05:00,Thu 12/17 9:30 PM,Cleveland State,Oregon State,401921172,325,23.5,22.5,156.5,157.5,ESPN open,23.5,156.5,Cleveland State +22.5,7,28,93,72,82,39,51,15,,,PUB Oregon State -22.5 72%; SHARP Oregon State -22.5 +21; RLM Cleveland State +22.5 (+23.5→+22.5); SHARP Over +43,8
+2026-12-17T19:44-05:00,Fri 12/18 12:00 PM,Charlotte,Illinois Chicago,401925825,2429,1.5,1.5,141.5,141.5,ESPN open,1.5,141.5,Charlotte +1.5,100,100,0,0,,,,,,,THIN spread sample,0
+2026-12-17T19:44-05:00,Fri 12/18 2:00 PM,Florida Atlantic,Loyola Chicago,401911235,2226,2.5,2.5,149.5,148.5,ESPN open,2.5,149.5,Florida Atlantic +2.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-17T19:44-05:00,Fri 12/18 4:30 PM,Colorado State,Nevada,401911463,36,5.5,4.5,149.5,149.5,ESPN open,5.5,149.5,Colorado State +4.5,26,40,74,60,,,,,,,RLM Colorado State +4.5 (+5.5→+4.5),3
+2026-12-17T19:44-05:00,Fri 12/18 5:00 PM,Southern Indiana,Vanderbilt,401921828,88,38.5,38.5,148.5,149.5,ESPN open,38.5,148.5,Southern Indiana +38.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-17T19:44-05:00,Fri 12/18 5:30 PM,Missouri,Indiana,401916294,142,9.5,8.5,147.5,148.5,ESPN open,9.5,147.5,Missouri +8.5,96,50,4,50,,,,,,,SHARP Missouri +8.5 +46,2
+2026-12-17T19:44-05:00,Fri 12/18 6:00 PM,Grand Canyon,Florida,401911353,2253,10.5,10.5,150.5,149.5,ESPN open,10.5,150.5,Grand Canyon +10.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-17T19:44-05:00,Fri 12/18 7:00 PM,William & Mary,Richmond,401911246,2729,6.5,6.5,162.5,162.5,ESPN open,6.5,162.5,William & Mary +6.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-17T19:44-05:00,Fri 12/18 7:00 PM,Drake,Davidson,401925777,2181,4.5,3.5,136.5,136.5,ESPN open,4.5,136.5,Drake +3.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-17T19:44-05:00,Fri 12/18 7:00 PM,Georgia State,Pittsburgh,401909714,2247,19.5,19.5,149.5,149.5,ESPN open,19.5,149.5,,,,,,,,0,0,,,,0
+2026-12-17T19:44-05:00,Fri 12/18 8:00 PM,High Point,LSU,401920419,2272,9.5,7.5,154.5,154.5,ESPN open,9.5,154.5,High Point +7.5,0,0,100,100,,,1,13,,,STEAM away 2; THIN spread sample,1
+2026-12-17T19:44-05:00,Fri 12/18 8:00 PM,Northern Iowa,Southern Illinois,401922515,2460,7.5,7.5,154.5,155.5,ESPN open,7.5,154.5,Northern Iowa +7.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-17T19:44-05:00,Fri 12/18 8:00 PM,Utah Tech,UC Riverside,401925946,3101,4.5,4.5,155.5,155.5,ESPN open,4.5,155.5,Utah Tech +4.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-17T19:44-05:00,Fri 12/18 9:00 PM,Weber State,UC Santa Barbara,401925952,2692,20.5,20.5,147.5,148.5,ESPN open,20.5,147.5,,,,,,,,0,0,,,,0
+2026-12-17T19:44-05:00,Fri 12/18 9:30 PM,Iowa State,Missouri State,401909780,66,-31.5,-31.5,132.5,133.5,ESPN open,-31.5,132.5,Iowa State -31.5,100,100,0,0,,,,,,,THIN spread sample,0
+2026-12-17T19:44-05:00,Fri 12/18 10:00 PM,Iona,Saint Marys,401917577,314,22.5,22.5,144.5,144.5,ESPN open,22.5,144.5,,,,,,,,0,0,,,,0

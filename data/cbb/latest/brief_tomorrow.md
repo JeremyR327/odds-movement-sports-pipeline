@@ -1,7 +1,7 @@
-# CBB model brief — 2026-12-17 (pulled 22:41 ET)
+# CBB model brief — 2026-12-18 (pulled 19:44 ET)
 
 All numbers are the HOME team's margin (+ = home favored). Edge = fair minus current line; Model flags (Tier 2-3 only): EDGE = edge 3.0-5 pts, CHECK = 5+ (verify names/rosters first). Fair = market weight x opener + the rest x model consensus. MKT = market read from the DraftKings line path + DK splits (RLM, or sharp money with a same-way move); TOTAL = market read on the total (RLM, or sharp money with a same-way move of 1+); FADE = home favorite of 7+ (tracked, not a model call).
-Sources: espn ok 18 games · espn_lines 14/14 priced games have ESPN's DraftKings opener · torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams · tr ok 365 teams (2026-12-16 1529) · bpi ok 365 teams · DK splits ok 14 games, pulled 22:41
+Sources: espn ok 41 games · espn_lines 23/24 priced games have ESPN's DraftKings opener · torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams · tr ok 365 teams (2026-12-17 1529) · bpi ok 365 teams · DK splits ok 23 games, pulled 19:44
 
 ## Bets (pilot: $5 each, max 5 a day)
 
@@ -9,46 +9,64 @@ Sharp-money plays only, best first. Bet the better of FanDuel and Novig if it's 
 
 | Game (ET) | Bet (DK number now) | Best other book | Skip at | Why |
 |---|---|---|---|---|
-| no qualifying plays this pull | | | | |
+| Colorado State @ Nevada 4:30 PM | **Colorado State +4.5** | FanDuel +4.5 | Colorado State +3.5 or worse | line moved toward Colorado State even though most bettors are on the other side |
 
 ## Tier 1 market board (both teams top-100: read the market, not the models)
 
 | Game (ET) | Site | Open→now | Total open→now | DK spr h/b (away) | Market | MKT flag | Cons / Fair · TR proj (info) |
 |---|---|---|---|---|---|---|---|
-| no Tier 1 games with a line | | | | | | | |
+| Missouri @ Indiana 5:30 PM | H | +9.5→+8.5 | 147.5→148.5 | 96/50 | SHARP Missouri +46 | — | +7.1 / +8.8 |
+| Grand Canyon @ Florida 6:00 PM | N | +10.5→+10.5 | 150.5→149.5 | thin | — | — | +8.9 / +10.0 |
+| High Point @ LSU 8:00 PM | H | +9.5→+7.5 | 154.5→154.5 | thin | STEAM High Point 2.0 | — | +6.4 / +8.6 |
 
 ## Context flags (tracked on CLV, not bets): LAG · FIRST-MOVE · ROT · FAT · ALT
 
 LAG = FanDuel/Novig 1+ pt off the market (median of Pinnacle, DK, BetOnline, LowVig). FIRST-MOVE = 1.5+ off the DK opener before 10 AM. ROT = a core player (24+ min avg) sat or played under half his minutes last game. FAT = B2B / 3-in-4 / 3rd+ straight road game. ALT = home team at altitude.
 
-Books: ok 29 games, pulled 19:44 · Context: ok 976 box scores in view (42 fetched this run, 0 still to backfill), 501 teams
+Books: ok 32 games, pulled 19:44 · Context: ok 963 box scores in view (1 fetched this run, 0 still to backfill), 504 teams
 
 | Game (ET) | Tier | Open→now (DK) | PIN / FD / NOV | DK h/b | Flags |
 |---|---|---|---|---|---|
-| Illinois State @ Murray State 6:00 PM | 2 | +9.5→+9.5 | — / +8.5 / +8.5 | thin | ROT Illinois State: Noah Cleveland DNP (avg 25) 12-13 |
-| Grambling @ Duke 8:00 PM | 2 | +34.5→+34.5 | — / +34.5 / — | 18/25 | ROT Duke: Patrick Ngongba II 6 min (avg 29) 12-15 |
-| Coppin State @ Liberty 7:00 PM | 3 | +21.5→+21.5 | — / — / — | thin | ROT Coppin State: Baasil Saunders 12 min (avg 25) 12-13, Camaren Sparrow 10 min (avg 28) 12-13 |
-| Manhattan @ Wagner 7:00 PM | 3 | +2.5→+1.5 | — / — / +3.5 | thin | ROT Manhattan: Ben Pearce DNP (avg 32) 12-12 |
-| Middle Tennessee @ UAB 7:30 PM | 3 | +5.5→+5.5 | — / +4.5 / +5.5 | thin | ROT Middle Tennessee: Quintero Barnett DNP (avg 28) 12-15, Marcus Whitlock Jr. DNP (avg 29) 12-15, Jahvin Carter DNP (avg 32) 12-15; ROT UAB: KyeRon Lindsay-Martin 12 min (avg 28) 12-12 |
-| North Carolina A&T @ Howard 8:00 PM | 3 | +5.5→+6.5 | — / — / +5.5 | thin | ROT North Carolina A&T: Ponce James DNP (avg 29) 12-12; ROT Howard: Alex Cotton DNP (avg 24) 12-14 |
+| Southern Indiana @ Vanderbilt 5:00 PM | 2 | +38.5→+38.5 | — / +38.5 / — | thin | LAG FD Vanderbilt -38.5 vs MKT -39.5 |
+| William & Mary @ Richmond 7:00 PM | 2 | +6.5→+6.5 | — / +7.5 / +6.5 | thin | LAG FD William & Mary +7.5 vs MKT +6.5 |
+| Northern Colorado @ Charleston 7:00 PM | 3 | +11.5→+11.5 | — / +12.5 / +13.5 | n/a | LAG FD Northern Colorado +12.5 vs MKT +11.0 |
+| Campbell @ East Carolina 7:00 PM | 3 | —→+1.5 | — / +1.5 / +1.5 | n/a | LAG FD Campbell +1.5 vs MKT +0.0 · ROT East Carolina: Kaseem Watson 7 min (avg 31) 12-13 · FAT Campbell ROAD3in7 |
+| Belmont @ Bradley 8:00 PM | 3 | -3.5→-2.5 | — / -3.5 / -2.5 | n/a | LAG FD Bradley +3.5 vs MKT +2.0 |
+| New Mexico @ UC Irvine 10:00 PM | 2 | -4.5→-4.5 | — / -4.5 / -4.5 | n/a | ROT New Mexico: Hudson Mayes DNP (avg 30) 12-15 |
+| Iona @ Saint Mary's 10:00 PM | 2 | +22.5→+22.5 | — / +22.5 / — | thin | ROT Iona: Ore Odutayo DNP (avg 24) 12-15 |
+| San José State @ Stanford 10:00 PM | 2 | +11.5→+11.5 | — / +11.5 / — | n/a | ROT San José State: Oliver Kullamae 11 min (avg 26) 12-12; ROT Stanford: Austin Maurer DNP (avg 26) 12-14 |
+| Florida Atlantic @ Loyola Chicago 2:00 PM | 2 | +2.5→+2.5 | — / +2.5 / +2.5 | thin | ROT Loyola Chicago: Ryan Agarwal 12 min (avg 25) 12-12 |
+| South Dakota State @ Eastern Kentucky 7:00 PM | 2 | -3.5→-3.5 | — / -3.5 / -4.5 | n/a | ROT South Dakota State: EJ Ryans 17 min (avg 34) 12-14, Joe Sayler 15 min (avg 36) 12-14 |
+| Georgia State @ Pittsburgh 7:00 PM | 2 | +19.5→+19.5 | — / +19.5 / +19.5 | thin | ROT Georgia State: Jaden Jackson DNP (avg 35) 12-16 |
+| SIU Edwardsville @ Valparaiso 7:00 PM | 3 | +12.5→+12.5 | — / +12.5 / — | n/a | ROT SIU Edwardsville: Brennan Miller 12 min (avg 26) 12-13 |
 
 ## All games (flags first)
 
 | Game (ET) | Site | Tier | Line src | Open→now | Total open→now | Torvik | TR | BPI | Cons | Fair | Edge | To model | DK h/b | Flag | MKT | TOTAL | FADE |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Bethune-Cookman @ Iowa 9:00 PM | H | 2 | ESPN/Draft Kings open+now | +25.5→+27.5 | 140.5→140.5 | +15.9 | +21.4 | +21.0 | +20.1 | +22.8 | -4.7 | no | 45/33 | EDGE Bethune-Cookman 4.7 · line moved away | — | SLOW CLASH | FADE home fav |
-| Holy Cross @ Texas A&M 7:00 PM | H | 2 | ESPN/Draft Kings open+now | +41.5→+41.5 | 161.5→161.5 | +34.6 | +37.0 | +32.5 | +34.5 | +38.0 | -3.5 | — | 92/33 | EDGE Holy Cross 3.5 | — | FAST CLASH | FADE home fav |
-| Nicholls @ Houston Christian 8:30 PM | H | 3 | ESPN/Draft Kings open+now | +8.5→+8.5 | 143.5→143.5 | +13.0 | +37.6 | +7.5 | +19.1 | +14.9 | +6.4 | — | thin | — | — | — | FADE home fav |
-| Manhattan @ Wagner 7:00 PM | H | 3 | ESPN/Draft Kings open+now | +2.5→+1.5 | 136.5→137.5 | +3.0 | +6.1 | +5.0 | +5.0 | +4.0 | +2.5 | no | thin | — | — | — | — |
-| Coppin State @ Liberty 7:00 PM | H | 3 | ESPN/Draft Kings open+now | +21.5→+21.5 | 134.5→134.5 | +17.3 | +18.7 | +17.7 | +18.0 | +19.4 | -2.1 | — | thin | — | — | SLOW | FADE home fav |
-| Jackson State @ Oklahoma 9:00 PM | H | 3 | ESPN/Draft Kings open+now | +28.5→+27.5 | 142.5→144.5 | +17.3 | +26.1 | +23.8 | +23.3 | +25.4 | -2.1 | yes | 99/50 | — | — | — | FADE home fav |
-| Mount St. Mary's @ Nebraska 7:00 PM | H | 2 | ESPN/Draft Kings open+now | +33.5→+34.5 | 145.5→145.5 | +30.2 | +34.8 | +31.7 | +32.5 | +33.0 | -1.5 | no | 95/43 | — | — | — | FADE home fav |
-| Grambling @ Duke 8:00 PM | H | 2 | ESPN/Draft Kings open+now | +34.5→+34.5 | 147.5→147.5 | +24.7 | +35.5 | +31.8 | +31.7 | +33.1 | -1.4 | — | 18/25 | — | — | FAST | FADE home fav |
-| Illinois State @ Murray State 6:00 PM | H | 2 | ESPN/Draft Kings open+now | +9.5→+9.5 | 149.5→151.5 | +8.3 | +8.7 | +5.2 | +7.0 | +8.3 | -1.2 | — | thin | — | — | CLASH | FADE home fav |
-| North Carolina A&T @ Howard 8:00 PM | H | 3 | ESPN/Draft Kings open+now | +5.5→+6.5 | 146.5→145.5 | +0.3 | +7.4 | +5.8 | +5.2 | +5.3 | -1.2 | no | thin | — | — | — | — |
-| Idaho State @ UC Davis 9:00 PM | H | 3 | ESPN/Draft Kings open+now | +5.5→+4.5 | 146.5→146.5 | +2.3 | +8.0 | +5.7 | +5.8 | +5.7 | +1.2 | no | thin | — | — | — | — |
-| Middle Tennessee @ UAB 7:30 PM | H | 3 | ESPN/Draft Kings open+now | +5.5→+5.5 | 149.5→148.5 | +2.2 | +4.2 | +3.8 | +3.6 | +4.4 | -1.1 | — | thin | — | — | — | — |
-| Green Bay @ North Dakota 8:00 PM | H | 3 | ESPN/Draft Kings open+now | +1.5→+1.5 | 148.5→149.5 | +0.3 | -1.4 | +0.1 | -0.4 | +0.4 | -1.1 | — | thin | — | — | — | — |
-| Cleveland State @ Oregon State 9:30 PM | H | 2 | ESPN/Draft Kings open+now | +23.5→+22.5 | 156.5→156.5 | +21.2 | +22.0 | +19.5 | +20.7 | +22.1 | -0.4 | yes | thin | — | — | — | FADE home fav |
+| Colorado State @ Nevada 4:30 PM | N | 2 | ESPN/Draft Kings open+now | +5.5→+4.5 | 149.5→149.5 | +5.9 | +3.7 | +3.0 | +3.9 | +4.7 | +0.2 | yes | 26/40 | — | RLM Colorado State (+5.5→+4.5) | — | — |
+| Iona @ Saint Mary's 10:00 PM | H | 2 | ESPN/Draft Kings open+now | +22.5→+22.5 | 144.5→144.5 | +18.7 | +19.7 | +17.6 | +18.5 | +20.5 | -2.0 | — | thin | — | — | — | FADE home fav |
+| Southern Indiana @ Vanderbilt 5:00 PM | H | 2 | ESPN/Draft Kings open+now | +38.5→+38.5 | 148.5→149.5 | +32.7 | +37.5 | +33.3 | +34.6 | +36.6 | -1.9 | — | thin | — | — | — | FADE home fav |
+| Iowa State @ Missouri State 9:30 PM | N | 2 | ESPN/Draft Kings open+now | -31.5→-31.5 | 132.5→133.5 | -20.2 | -30.0 | -29.5 | -27.8 | -29.7 | +1.8 | — | thin | — | — | — | — |
+| SIU Edwardsville @ Valparaiso 7:00 PM | H | 3 | ESPN/Draft Kings open+now | +12.5→+12.5 | 138.5→138.5 | +10.7 | — | +9.6 | +9.9 | +11.0 | -1.5 | — | n/a | — | — | — | FADE home fav |
+| Drake @ Davidson 7:00 PM | N | 2 | ESPN/Draft Kings open+now | +4.5→+3.5 | 136.5→136.5 | +7.5 | +4.8 | +4.1 | +5.0 | +4.8 | +1.3 | no | thin | — | — | SLOW | — |
+| William & Mary @ Richmond 7:00 PM | H | 2 | ESPN/Draft Kings open+now | +6.5→+6.5 | 162.5→162.5 | +7.3 | +8.9 | +10.2 | +9.2 | +7.8 | +1.3 | — | thin | — | — | FAST | — |
+| High Point @ LSU 8:00 PM | H | 1 | ESPN/Draft Kings open+now | +9.5→+7.5 | 154.5→154.5 | +8.9 | +8.2 | +3.9 | +6.4 | +8.6 | +1.1 | yes | thin | — | — | FAST | FADE home fav |
+| Campbell @ East Carolina 7:00 PM | H | 3 | ESPN/Draft Kings (current only) | —→+1.5 | —→148.5 | -3.2 | +0.3 | +0.9 | -0.1 | +0.5 | -1.0 | — | n/a | — | — | — | — |
+| Georgia State @ Pittsburgh 7:00 PM | H | 2 | ESPN/Draft Kings open+now | +19.5→+19.5 | 149.5→149.5 | +17.0 | +18.6 | +17.2 | +17.7 | +18.6 | -0.9 | — | thin | — | — | — | FADE home fav |
+| Belmont @ Bradley 8:00 PM | H | 3 | ESPN/Draft Kings open+now | -3.5→-2.5 | 130.5→129.5 | -5.5 | -4.1 | -1.9 | -3.4 | -3.4 | -0.9 | yes | n/a | — | — | SLOW | — |
+| Little Rock @ Kansas State 8:00 PM | H | 3 | ESPN/Draft Kings open+now | +14.5→+13.5 | 156.5→156.5 | +9.0 | +12.3 | +11.8 | +11.4 | +12.7 | -0.8 | yes | n/a | — | — | FAST | FADE home fav |
+| Pepperdine @ Montana 9:00 PM | H | 3 | ESPN/Draft Kings open+now | -3.5→-3.5 | 137.5→138.5 | -2.8 | -2.5 | -1.8 | -2.2 | -2.7 | +0.8 | — | n/a | — | — | — | — |
+| Northern Colorado @ Charleston 7:00 PM | H | 3 | ESPN/Draft Kings open+now | +11.5→+11.5 | 163.5→162.5 | +11.1 | +10.1 | +10.1 | +10.3 | +10.8 | -0.7 | — | n/a | — | — | FAST | FADE home fav |
+| New Mexico @ UC Irvine 10:00 PM | H | 2 | ESPN/Draft Kings open+now | -4.5→-4.5 | 151.5→152.5 | -3.8 | -3.5 | -2.4 | -3.1 | -3.8 | +0.7 | — | n/a | — | — | FAST | — |
+| Grand Canyon @ Florida 6:00 PM | N | 1 | ESPN/Draft Kings open+now | +10.5→+10.5 | 150.5→149.5 | +6.9 | +9.9 | +8.9 | +8.9 | +10.0 | -0.5 | — | thin | — | — | — | — |
+| Utah Tech @ UC Riverside 8:00 PM | H | 3 | ESPN/Draft Kings open+now | +4.5→+4.5 | 155.5→155.5 | +3.0 | +4.5 | +3.3 | +3.7 | +4.0 | -0.5 | — | thin | — | — | FAST | — |
+| Florida Atlantic @ Loyola Chicago 2:00 PM | N | 2 | ESPN/Draft Kings open+now | +2.5→+2.5 | 149.5→148.5 | +2.8 | +0.9 | +2.0 | +1.8 | +2.1 | -0.4 | — | thin | — | — | — | — |
+| Weber State @ UC Santa Barbara 9:00 PM | H | 2 | ESPN/Draft Kings open+now | +20.5→+20.5 | 147.5→148.5 | +22.5 | — | +18.6 | +19.8 | +20.1 | -0.4 | — | thin | — | — | FAST | FADE home fav |
+| Charlotte @ UIC 12:00 PM | H | 2 | ESPN/Draft Kings open+now | +1.5→+1.5 | 141.5→141.5 | -1.0 | — | +3.5 | +2.1 | +1.8 | +0.3 | — | thin | — | — | — | — |
+| Missouri @ Indiana 5:30 PM | H | 1 | ESPN/Draft Kings open+now | +9.5→+8.5 | 147.5→148.5 | +8.4 | +7.3 | +6.5 | +7.1 | +8.8 | +0.3 | yes | 96/50 | — | — | — | FADE home fav |
+| South Dakota State @ Eastern Kentucky 7:00 PM | H | 2 | ESPN/Draft Kings open+now | -3.5→-3.5 | 150.5→150.5 | -5.5 | -2.2 | -2.7 | -3.1 | -3.3 | +0.2 | — | n/a | — | — | — | — |
+| San José State @ Stanford 10:00 PM | H | 2 | ESPN/Draft Kings open+now | +11.5→+11.5 | 142.5→143.5 | +9.0 | +11.2 | +11.8 | +11.0 | +11.3 | -0.2 | — | n/a | — | — | — | FADE home fav |
+| Northern Iowa @ Southern Illinois 8:00 PM | H | 3 | ESPN/Draft Kings open+now | +7.5→+7.5 | 154.5→155.5 | +10.9 | +5.7 | +7.2 | +7.4 | +7.4 | -0.1 | — | thin | — | — | — | FADE home fav |
 
-0 games had no line yet; they are in slate.csv only.
+11 games had no line yet; they are in slate.csv only.

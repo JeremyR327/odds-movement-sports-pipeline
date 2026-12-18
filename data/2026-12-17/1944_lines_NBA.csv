@@ -1,0 +1,14 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-17T19:44-05:00,401910132,Thu 12-17 09:00 PM,Atlanta Hawks,Denver Nuggets,ATL,DEN,Draft Kings,7.5,4.5,-112.0,232.5,234.5,200.0,149.0,-242.0,-178.0,,1,7,7.5,ok
+2026-12-17T19:44-05:00,401910133,Fri 12-18 07:00 PM,Oklahoma City Thunder,Charlotte Hornets,OKC,CHA,Draft Kings,-3.5,-3.5,-117.0,213.5,212.5,-151.0,-165.0,127.0,139.0,,25,30,-3.5,ok
+2026-12-17T19:44-05:00,401910135,Fri 12-18 07:00 PM,New York Knicks,Washington Wizards,NY,WSH,Draft Kings,-7.5,-7.5,-104.0,219.5,219.5,-268.0,-251.0,219.0,207.0,,18,27,-7.5,ok
+2026-12-17T19:44-05:00,401910139,Fri 12-18 07:00 PM,Golden State Warriors,Toronto Raptors,GS,TOR,Draft Kings,1.5,1.5,-113.0,222.5,222.5,-102.0,-102.0,-116.0,-116.0,,9,28,1.5,ok
+2026-12-17T19:44-05:00,401910136,Fri 12-18 07:30 PM,Utah Jazz,Boston Celtics,UTAH,BOS,Draft Kings,13.5,13.5,-114.0,221.5,221.5,544.0,529.0,-780.0,-750.0,,26,2,13.5,ok
+2026-12-17T19:44-05:00,401910137,Fri 12-18 07:30 PM,Orlando Magic,Brooklyn Nets,ORL,BKN,Draft Kings,-2.5,-2.5,-112.0,215.5,215.5,-143.0,-143.0,121.0,121.0,,19,17,-2.5,ok
+2026-12-17T19:44-05:00,401910138,Fri 12-18 07:30 PM,Cleveland Cavaliers,Detroit Pistons,CLE,DET,Draft Kings,1.5,1.5,-114.0,223.5,223.5,-103.0,-101.0,-115.0,-117.0,,5,8,1.5,ok
+2026-12-17T19:44-05:00,401910134,Fri 12-18 08:00 PM,LA Clippers,Miami Heat,LAC,MIA,Draft Kings,11.5,10.5,-106.0,228.5,228.5,392.0,390.0,-516.0,-513.0,,12,14,11.5,ok
+2026-12-17T19:44-05:00,401910140,Fri 12-18 08:00 PM,Houston Rockets,Memphis Grizzlies,HOU,MEM,Draft Kings,-3.5,-3.5,-109.0,222.5,222.5,-158.0,-152.0,133.0,128.0,,10,29,-3.5,ok
+2026-12-17T19:44-05:00,401910141,Fri 12-18 08:00 PM,Phoenix Suns,Milwaukee Bucks,PHX,MIL,Draft Kings,-6.5,-6.5,-110.0,227.5,227.5,-240.0,-241.0,198.0,199.0,,21,15,-6.5,ok
+2026-12-17T19:44-05:00,401910142,Fri 12-18 08:00 PM,Los Angeles Lakers,Minnesota Timberwolves,LAL,MIN,Draft Kings,1.5,1.5,-104.0,224.5,223.5,-107.0,108.0,-111.0,-127.0,,13,16,1.5,ok
+2026-12-17T19:44-05:00,401910143,Fri 12-18 08:00 PM,Sacramento Kings,New Orleans Pelicans,SAC,NO,Draft Kings,8.5,8.5,-106.0,232.5,232.5,285.0,286.0,-358.0,-358.0,,23,3,8.5,ok
+2026-12-17T19:44-05:00,401910144,Fri 12-18 08:00 PM,Chicago Bulls,San Antonio Spurs,CHI,SA,Draft Kings,13.5,13.5,-110.0,225.5,225.5,492.0,491.0,-680.0,-680.0,,4,24,13.5,ok
