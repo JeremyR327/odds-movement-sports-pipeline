@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-18, pulled 2026-12-18 10:41 ET
+# College basketball injuries for 2026-12-18, pulled 2026-12-18 13:44 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,8 +6,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| Penn State Shenango @ Youngstown State 11:00 AM | not Division I / not matched | none listed |
-| Charlotte @ UIC 12:00 PM | none listed | none listed |
 | Florida Atlantic @ Loyola Chicago 2:00 PM | none listed | D. Hand Jr. (G) **Out**, Knee, Wed, Nov 18 |
 | Colorado State @ Nevada 4:30 PM | J. Ghoreishi (F) **Out**, Undisclosed, Fri, Dec 4 | none listed |
 | Southern Indiana @ Vanderbilt 5:00 PM | none listed | G. Nesmith (G) **Out**, Ankle, Sun, Nov 1 |
