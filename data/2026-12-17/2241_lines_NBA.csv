@@ -1,0 +1,13 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-17T22:41-05:00,401910133,Fri 12-18 07:00 PM,Oklahoma City Thunder,Charlotte Hornets,OKC,CHA,DraftKings,-3.5,-4.5,-105.0,213.5,212.5,-151.0,-167.0,127.0,140.0,,25,30,-3.5,ok
+2026-12-17T22:41-05:00,401910135,Fri 12-18 07:00 PM,New York Knicks,Washington Wizards,NY,WSH,DraftKings,-7.5,-6.5,-115.0,219.5,219.5,-268.0,-251.0,219.0,207.0,,18,27,-7.5,ok
+2026-12-17T22:41-05:00,401910139,Fri 12-18 07:00 PM,Golden State Warriors,Toronto Raptors,GS,TOR,DraftKings,1.5,1.5,-115.0,222.5,222.5,-102.0,-103.0,-116.0,-115.0,,9,28,1.5,ok
+2026-12-17T22:41-05:00,401910136,Fri 12-18 07:30 PM,Utah Jazz,Boston Celtics,UTAH,BOS,DraftKings,13.5,13.5,-114.0,221.5,222.5,544.0,529.0,-780.0,-750.0,,26,2,13.5,ok
+2026-12-17T22:41-05:00,401910137,Fri 12-18 07:30 PM,Orlando Magic,Brooklyn Nets,ORL,BKN,DraftKings,-2.5,-2.5,-112.0,215.5,215.5,-143.0,-143.0,121.0,121.0,,19,17,-2.5,ok
+2026-12-17T22:41-05:00,401910138,Fri 12-18 07:30 PM,Cleveland Cavaliers,Detroit Pistons,CLE,DET,DraftKings,1.5,1.5,-115.0,223.5,223.5,-103.0,-103.0,-115.0,-115.0,,5,8,1.5,ok
+2026-12-17T22:41-05:00,401910134,Fri 12-18 08:00 PM,LA Clippers,Miami Heat,LAC,MIA,DraftKings,11.5,10.5,-107.0,228.5,228.5,392.0,374.0,-516.0,-488.0,,12,14,11.5,ok
+2026-12-17T22:41-05:00,401910140,Fri 12-18 08:00 PM,Houston Rockets,Memphis Grizzlies,HOU,MEM,DraftKings,-3.5,-3.5,-110.0,222.5,223.5,-158.0,-157.0,133.0,132.0,,10,29,-3.5,ok
+2026-12-17T22:41-05:00,401910141,Fri 12-18 08:00 PM,Phoenix Suns,Milwaukee Bucks,PHX,MIL,DraftKings,-6.5,-6.5,-110.0,227.5,226.5,-240.0,-240.0,198.0,199.0,,21,15,-6.5,ok
+2026-12-17T22:41-05:00,401910142,Fri 12-18 08:00 PM,Los Angeles Lakers,Minnesota Timberwolves,LAL,MIN,DraftKings,1.5,2.5,-115.0,224.5,223.5,-107.0,109.0,-111.0,-129.0,,13,16,1.5,ok
+2026-12-17T22:41-05:00,401910143,Fri 12-18 08:00 PM,Sacramento Kings,New Orleans Pelicans,SAC,NO,DraftKings,8.5,8.5,-110.0,232.5,233.5,285.0,270.0,-358.0,-335.0,,23,3,8.5,ok
+2026-12-17T22:41-05:00,401910144,Fri 12-18 08:00 PM,Chicago Bulls,San Antonio Spurs,CHI,SA,DraftKings,13.5,13.5,-110.0,225.5,225.5,492.0,492.0,-680.0,-680.0,,4,24,13.5,ok
