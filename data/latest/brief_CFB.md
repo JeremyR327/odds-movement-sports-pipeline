@@ -1,4 +1,4 @@
-# CFB lines — DraftKings via ESPN, pull 19:44 ET (first pull today 07:04 ET)
+# CFB lines — DraftKings via ESPN, pull 22:41 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
@@ -9,9 +9,9 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Indiana Hoosiers @ BYU Cougars | Fri 12-18 08:00 PM | -2.5 → -1.5 → -1.5 | 43.5 → 43.5 → 43.5 | -142 → -118 | +120 → -102 | - |
 | Iowa Hawkeyes @ Tennessee Volunteers | Sat 12-19 12:00 PM | +6 → +4.5 → +4 | 37.5 → 36.5 → 36.5 | +205 → +164 | -250 → -198 | STEAM away 2 |
 | Boise State Broncos @ Texas Longhorns | Sat 12-19 03:30 PM | +21 → +18.5 → +18.5 | 50.5 → 51.5 → 51.5 | +950 → +650 | -1650 → -1000 | STEAM away 2.5 |
-| Texas Tech Red Raiders @ Miami Hurricanes | Sat 12-19 07:30 PM | +6.5 → +8.5 → +8.5 | 64.5 → 62.5 → 61.5 | +200 → +270 | -245 → -340 | STEAM home 2; KEY 7; TOTAL down 3; TODAY tot -1 |
+| Texas Tech Red Raiders @ Miami Hurricanes | Sat 12-19 07:30 PM | +6.5 → +8.5 → +7 | 64.5 → 62.5 → 63.5 | +200 → +235 | -245 → -290 | KEY 7; TODAY spr -1.5; TODAY tot +1 |
 | App State Mountaineers @ Middle Tennessee Blue Raiders (neutral) | Mon 12-21 11:00 AM | -4 → -6 → -6.5 | 53.5 → 52.5 → 51.5 | -185 → -245 | +160 → +200 | STEAM away 2.5; TOTAL down 2; TODAY tot -1 |
-| Western Michigan Broncos @ Texas State Bobcats (neutral) | Mon 12-21 02:30 PM | +7.5 → +13.5 → +13.5 | 55.5 → 56.5 → 55.5 | +245 → +340 | -305 → -440 | STEAM home 6; TODAY tot -1 |
+| Western Michigan Broncos @ Texas State Bobcats (neutral) | Mon 12-21 02:30 PM | +7.5 → +13.5 → +13.5 | 55.5 → 56.5 → 56.5 | +245 → +360 | -305 → -470 | STEAM home 6 |
 | Delaware Blue Hens @ Miami (OH) RedHawks (neutral) | Tue 12-22 01:30 PM | +2.5 → -3 → -3 | 55.5 → 55.5 → 55.5 | +105 → -155 | -125 → +130 | STEAM away 5.5; FLIP |
 | Toledo Rockets @ Georgia Southern Eagles (neutral) | Tue 12-22 05:00 PM | +7.5 → +10.5 → +10.5 | 51.5 → 52.5 → 53.5 | +225 → +330 | -278 → -425 | STEAM home 3; TOTAL up 2; TODAY tot +1 |
 | Arizona State Sun Devils @ Washington Huskies (neutral) | Tue 12-22 08:30 PM | +4.5 → +6 → +8.5 | 49.5 → 50.5 → 49.5 | +160 → +245 | -192 → -305 | STEAM home 4; KEY 7; TODAY spr +2.5; TODAY tot -1 |
