@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-19, pulled 2026-12-19 07:04 ET
+# College basketball injuries for 2026-12-19, pulled 2026-12-19 10:41 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -63,7 +63,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 | Morehead State @ UNC Asheville 4:30 PM | none listed | none listed |
 | Virginia Tech @ UCF 4:30 PM | none listed | I. Malone (F) **Out**, Knee, Mon, Nov 30 |
 | Sacramento State @ Fresno State 4:30 PM | none listed | N. Zulemie (G) **Out**, Knee, Sun, Oct 4 |
-| Old Dominion @ South Alabama 4:30 PM | N. Eddy (G) **Questionable**, Undisclosed, Tue, Dec 15; Z. Weluche-Ume (F) **Questionable**, Undisclosed, Mon, Nov 23 | D. Hueitt (F) **Questionable**, Undisclosed, Tue, Dec 15; O. Kenney (F) **Questionable**, Undisclosed, Tue, Dec 15; A. Goldstein (G) **Out**, Knee, Wed, Nov 11 |
 | Coastal Carolina @ Troy 4:30 PM | none listed | D. Oday (G) **Questionable**, Undisclosed, Tue, Dec 15; W. Piggott Jr. (G) **Questionable**, Undisclosed, Tue, Dec 15; A. Pacheco (C) **Questionable**, Undisclosed, Tue, Dec 15 |
 | Gonzaga @ Michigan State 5:00 PM | J. Bennett (G) **Out**, Knee, Mon, Nov 23 | J. McCulloch (F) **Out**, Knee, Wed, Dec 2 |
 | Nicholls @ Incarnate Word 5:00 PM | none listed | none listed |
@@ -71,6 +70,7 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 | Holy Cross @ TCU 5:00 PM | none listed | L. Bamgboye (F) **Out**, Undisclosed, Tue, Nov 10 |
 | Wofford @ Samford 5:00 PM | none listed | none listed |
 | Stephen F. Austin @ UT Rio Grande Valley 5:30 PM | none listed | none listed |
+| Old Dominion @ South Alabama 5:30 PM | N. Eddy (G) **Questionable**, Undisclosed, Tue, Dec 15; Z. Weluche-Ume (F) **Questionable**, Undisclosed, Mon, Nov 23 | D. Hueitt (F) **Questionable**, Undisclosed, Tue, Dec 15; O. Kenney (F) **Questionable**, Undisclosed, Tue, Dec 15; A. Goldstein (G) **Out**, Knee, Wed, Nov 11 |
 | Colorado @ Purdue 5:30 PM | none listed | none listed |
 | North Florida @ UT Arlington 6:00 PM | none listed | none listed |
 | SE Louisiana @ East Texas A&M 6:00 PM | not found | none listed |
