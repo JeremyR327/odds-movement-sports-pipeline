@@ -1,0 +1,15 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-19T09:09-05:00,401910145,Sat 12-19 06:00 PM,Portland Trail Blazers,Charlotte Hornets,POR,CHA,DraftKings,-4.5,-4.5,-108.0,209.5,213.5,-174.0,-179.0,146.0,150.0,,22,30,-4.5,ok
+2026-12-19T09:09-05:00,401910146,Sat 12-19 07:00 PM,Orlando Magic,Atlanta Hawks,ORL,ATL,DraftKings,4.5,4.5,-110.0,219.5,216.5,139.0,154.0,-166.0,-184.0,,19,1,4.5,ok
+2026-12-19T09:09-05:00,401910147,Sat 12-19 08:00 PM,Chicago Bulls,Dallas Mavericks,CHI,DAL,DraftKings,6.5,5.5,-110.0,228.5,228.5,194.0,184.0,-235.0,-221.0,,4,6,6.5,ok
+2026-12-19T09:09-05:00,401910148,Sat 12-19 09:00 PM,Los Angeles Lakers,Denver Nuggets,LAL,DEN,DraftKings,2.5,5.5,-112.0,231.5,233.5,114.0,169.0,-135.0,-203.0,,13,7,2.5,ok
+2026-12-19T09:09-05:00,401910149,Sun 12-20 03:00 PM,Washington Wizards,Brooklyn Nets,WSH,BKN,,,,,,,,,,,,27,17,,no_spread
+2026-12-19T09:09-05:00,401910150,Sun 12-20 03:30 PM,Houston Rockets,Toronto Raptors,HOU,TOR,,,,,,,,,,,,10,28,,no_spread
+2026-12-19T09:09-05:00,401910151,Sun 12-20 04:00 PM,Phoenix Suns,Memphis Grizzlies,PHX,MEM,,,,,,,,,,,,21,29,,no_spread
+2026-12-19T09:09-05:00,401910152,Sun 12-20 06:00 PM,Utah Jazz,Cleveland Cavaliers,UTAH,CLE,,,,,,,,,,,,26,5,,no_spread
+2026-12-19T09:09-05:00,401910153,Sun 12-20 06:00 PM,Sacramento Kings,Miami Heat,SAC,MIA,,,,,,,,,,,,23,14,,no_spread
+2026-12-19T09:09-05:00,401910154,Sun 12-20 07:00 PM,Oklahoma City Thunder,Atlanta Hawks,OKC,ATL,,,,,,,,,,,,25,1,,no_spread
+2026-12-19T09:09-05:00,401910155,Sun 12-20 07:00 PM,San Antonio Spurs,New Orleans Pelicans,SA,NO,,,,,,,,,,,,24,3,,no_spread
+2026-12-19T09:09-05:00,401910156,Sun 12-20 08:00 PM,Detroit Pistons,Boston Celtics,DET,BOS,,,,,,,,,,,,8,2,,no_spread
+2026-12-19T09:09-05:00,401910157,Sun 12-20 08:00 PM,Golden State Warriors,Milwaukee Bucks,GS,MIL,,,,,,,,,,,,9,15,,no_spread
+2026-12-19T09:09-05:00,401910158,Sun 12-20 10:00 PM,Indiana Pacers,LA Clippers,IND,LAC,,,,,,,,,,,,11,12,,no_spread
