@@ -1,0 +1,11 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-18T19:44-05:00,401910134,Fri 12-18 08:00 PM,LA Clippers,Miami Heat,LAC,MIA,Draft Kings,11.5,9.5,-107.0,228.5,232.5,392.0,303.0,-516.0,-382.0,,12,14,11.5,ok
+2026-12-18T19:44-05:00,401910140,Fri 12-18 08:00 PM,Houston Rockets,Memphis Grizzlies,HOU,MEM,Draft Kings,-3.5,-5.5,-104.0,222.5,223.5,-158.0,-213.0,133.0,177.0,,10,29,-3.5,ok
+2026-12-18T19:44-05:00,401910141,Fri 12-18 08:00 PM,Phoenix Suns,Milwaukee Bucks,PHX,MIL,Draft Kings,-6.5,-7.5,-114.0,227.5,223.5,-240.0,-270.0,198.0,221.0,,21,15,-6.5,ok
+2026-12-18T19:44-05:00,401910142,Fri 12-18 08:00 PM,Los Angeles Lakers,Minnesota Timberwolves,LAL,MIN,Draft Kings,1.5,1.5,-116.0,224.5,225.5,-107.0,-104.0,-111.0,-114.0,,13,16,1.5,ok
+2026-12-18T19:44-05:00,401910143,Fri 12-18 08:00 PM,Sacramento Kings,New Orleans Pelicans,SAC,NO,Draft Kings,8.5,8.5,-115.0,232.5,232.5,285.0,250.0,-358.0,-308.0,,23,3,8.5,ok
+2026-12-18T19:44-05:00,401910144,Fri 12-18 08:00 PM,Chicago Bulls,San Antonio Spurs,CHI,SA,Draft Kings,13.5,12.5,-105.0,225.5,225.5,492.0,444.0,-680.0,-598.0,,4,24,13.5,ok
+2026-12-18T19:44-05:00,401910145,Sat 12-19 06:00 PM,Portland Trail Blazers,Charlotte Hornets,POR,CHA,,,,,,,,,,,,22,30,,no_spread
+2026-12-18T19:44-05:00,401910146,Sat 12-19 07:00 PM,Orlando Magic,Atlanta Hawks,ORL,ATL,,,,,,,,,,,,19,1,,no_spread
+2026-12-18T19:44-05:00,401910147,Sat 12-19 08:00 PM,Chicago Bulls,Dallas Mavericks,CHI,DAL,,,,,,,,,,,,4,6,,no_spread
+2026-12-18T19:44-05:00,401910148,Sat 12-19 09:00 PM,Los Angeles Lakers,Denver Nuggets,LAL,DEN,,,,,,,,,,,,13,7,,no_spread
