@@ -1,12 +1,12 @@
-# NBA lines — DraftKings via ESPN, pull 15:29 ET (first pull today 07:04 ET)
+# NBA lines — DraftKings via ESPN, pull 17:39 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Portland Trail Blazers @ Charlotte Hornets | Sat 12-19 06:00 PM | -4.5 → -4.5 → -3.5 | 209.5 → 212.5 → 213.5 | -174 → -162 | +146 → +136 | TOTAL up 4; TODAY spr +1; TODAY tot +1 |
-| Orlando Magic @ Atlanta Hawks | Sat 12-19 07:00 PM | +4.5 → +4.5 → +4.5 | 219.5 → 218.5 → 216.5 | +139 → +145 | -166 → -173 | TOTAL down 3; TODAY tot -2 |
-| Chicago Bulls @ Dallas Mavericks | Sat 12-19 08:00 PM | +6.5 → +6.5 → +6.5 | 228.5 → 228.5 → 226.5 | +194 → +196 | -235 → -238 | TOTAL down 2; TODAY tot -2 |
+| Portland Trail Blazers @ Charlotte Hornets | Sat 12-19 06:00 PM | -4.5 → -4.5 → -4.5 | 209.5 → 212.5 → 213.5 | -174 → -169 | +146 → +142 | TOTAL up 4; TODAY tot +1 |
+| Orlando Magic @ Atlanta Hawks | Sat 12-19 07:00 PM | +4.5 → +4.5 → +4.5 | 219.5 → 218.5 → 217.5 | +139 → +145 | -166 → -172 | TOTAL down 2; TODAY tot -1 |
+| Chicago Bulls @ Dallas Mavericks | Sat 12-19 08:00 PM | +6.5 → +6.5 → +6.5 | 228.5 → 228.5 → 226.5 | +194 → +197 | -235 → -238 | TOTAL down 2; TODAY tot -2 |
 | Los Angeles Lakers @ Denver Nuggets | Sat 12-19 09:00 PM | +2.5 → +5.5 → +7.5 | 231.5 → 232.5 → 231.5 | +114 → +217 | -135 → -264 | STEAM home 5; TODAY spr +2; TODAY tot -1 |
 | Washington Wizards @ Brooklyn Nets | Sun 12-20 03:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Houston Rockets @ Toronto Raptors | Sun 12-20 03:30 PM | - → - → - | - → - → - | - → - | - → - | - |
