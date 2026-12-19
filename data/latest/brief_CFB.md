@@ -1,11 +1,11 @@
-# CFB lines — DraftKings via ESPN, pull 12:39 ET (first pull today 07:04 ET)
+# CFB lines — DraftKings via ESPN, pull 15:29 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Boise State Broncos @ Texas Longhorns | Sat 12-19 03:30 PM | +21 → +17.5 → +17.5 | 50.5 → 51.5 → 51.5 | +950 → +625 | -1650 → -950 | STEAM away 3.5 |
-| Texas Tech Red Raiders @ Miami Hurricanes | Sat 12-19 07:30 PM | +6.5 → +7.5 → +7.5 | 64.5 → 63.5 → 62.5 | +200 → +245 | -245 → -305 | KEY 7; TOTAL down 2; TODAY tot -1 |
+| Boise State Broncos @ Texas Longhorns | Sat 12-19 03:30 PM | +21 → +17.5 → +18.5 | 50.5 → 51.5 → 51.5 | +950 → +650 | -1650 → -1000 | STEAM away 2.5; TODAY spr +1 |
+| Texas Tech Red Raiders @ Miami Hurricanes | Sat 12-19 07:30 PM | +6.5 → +7.5 → +7.5 | 64.5 → 63.5 → 61.5 | +200 → +245 | -245 → -305 | KEY 7; TOTAL down 3; TODAY tot -2 |
 | App State Mountaineers @ Middle Tennessee Blue Raiders (neutral) | Mon 12-21 11:00 AM | -4 → -7 → -7 | 53.5 → 51.5 → 51.5 | -185 → -270 | +160 → +220 | STEAM away 3; KEY 7; TOTAL down 2 |
 | Western Michigan Broncos @ Texas State Bobcats (neutral) | Mon 12-21 02:30 PM | +7.5 → +13.5 → +13.5 | 55.5 → 56.5 → 56.5 | +245 → +380 | -305 → -500 | STEAM home 6 |
 | Delaware Blue Hens @ Miami (OH) RedHawks (neutral) | Tue 12-22 01:30 PM | +2.5 → -3 → -3 | 55.5 → 55.5 → 55.5 | +105 → -148 | -125 → +124 | STEAM away 5.5; FLIP |
