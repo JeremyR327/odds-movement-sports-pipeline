@@ -1,17 +1,17 @@
-# NFL lines — DraftKings via ESPN, pull 07:04 ET (first pull today 07:04 ET)
+# NFL lines — DraftKings via ESPN, pull 09:09 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 1.5+; KEY = crossed a key number (3/7/10); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Seattle Seahawks @ Philadelphia Eagles | Sat 12-19 05:00 PM | +1.5 → -11.5 → -11.5 | 43.5 → 39.5 → 39.5 | -105 → -720 | -115 → +515 | STEAM away 13; FLIP; TOTAL down 4 |
-| Chicago Bears @ Buffalo Bills | Sat 12-19 08:20 PM | +3.5 → +3 → +3 | 51.5 → 55.5 → 55.5 | +154 → +145 | -185 → -173 | KEY 3; TOTAL up 4 |
-| Miami Dolphins @ Green Bay Packers | Sun 12-20 01:00 PM | +10.5 → +14 → +14 | 45.5 → 42.5 → 42.5 | +425 → +660 | -575 → -990 | STEAM home 3.5; TOTAL down 3 |
-| Indianapolis Colts @ Tennessee Titans | Sun 12-20 01:00 PM | -1.5 → -1.5 → -1.5 | 47.5 → 48.5 → 48.5 | -125 → -119 | +105 → +100 | - |
+| Seattle Seahawks @ Philadelphia Eagles | Sat 12-19 05:00 PM | +1.5 → -11.5 → -11.5 | 43.5 → 39.5 → 39.5 | -105 → -740 | -115 → +525 | STEAM away 13; FLIP; TOTAL down 4 |
+| Chicago Bears @ Buffalo Bills | Sat 12-19 08:20 PM | +3.5 → +3 → +3.5 | 51.5 → 55.5 → 55.5 | +154 → +152 | -185 → -181 | TOTAL up 4 |
+| Miami Dolphins @ Green Bay Packers | Sun 12-20 01:00 PM | +10.5 → +14 → +14 | 45.5 → 42.5 → 42.5 | +425 → +650 | -575 → -980 | STEAM home 3.5; TOTAL down 3 |
+| Indianapolis Colts @ Tennessee Titans | Sun 12-20 01:00 PM | -1.5 → -1.5 → -1.5 | 47.5 → 48.5 → 48.5 | -125 → -118 | +105 → +100 | - |
 | Cleveland Browns @ New York Giants | Sun 12-20 01:00 PM | +4.5 → +3 → +3 | 40.5 → 41.5 → 41.5 | +185 → +127 | -225 → -150 | STEAM away 1.5; KEY 3 |
 | Baltimore Ravens @ Pittsburgh Steelers | Sun 12-20 01:00 PM | -2.5 → +2.5 → +2.5 | 45.5 → 39.5 → 39.5 | -135 → +118 | +114 → -140 | STEAM home 5; FLIP; TOTAL down 6 |
 | New Orleans Saints @ Tampa Bay Buccaneers | Sun 12-20 01:00 PM | +3.5 → +6.5 → +6.5 | 45.5 → 42.5 → 42.5 | +170 → +246 | -205 → -302 | STEAM home 3; TOTAL down 3 |
-| Atlanta Falcons @ Washington Commanders | Sun 12-20 01:00 PM | +3.5 → +5.5 → +5.5 | 46.5 → 41.5 → 41.5 | +154 → +210 | -185 → -254 | STEAM home 2; TOTAL down 5 |
+| Atlanta Falcons @ Washington Commanders | Sun 12-20 01:00 PM | +3.5 → +5.5 → +5.5 | 46.5 → 41.5 → 41.5 | +154 → +212 | -185 → -257 | STEAM home 2; TOTAL down 5 |
 | Cincinnati Bengals @ Carolina Panthers | Sun 12-20 01:00 PM | -2.5 → -3.5 → -3.5 | 47.5 → 55.5 → 55.5 | -142 → -186 | +120 → +156 | KEY 3; TOTAL up 8 |
 | Jacksonville Jaguars @ Houston Texans | Sun 12-20 01:00 PM | +3 → +3.5 → +3.5 | 43.5 → 40.5 → 40.5 | +130 → +171 | -155 → -205 | KEY 3; TOTAL down 3 |
 | New York Jets @ Arizona Cardinals | Sun 12-20 04:05 PM | -1.5 → -5.5 → -5.5 | 41.5 → 43.5 → 43.5 | -120 → -246 | +100 → +203 | STEAM away 4; KEY 3; TOTAL up 2 |
