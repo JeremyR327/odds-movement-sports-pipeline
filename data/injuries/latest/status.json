@@ -1,15 +1,23 @@
 {
- "pulled_et": "2026-12-18 22:41",
- "date": "2026-12-18",
- "games": 1,
+ "pulled_et": "2026-12-19 07:04",
+ "date": "2026-12-19",
+ "games": 84,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
  "rows_read": 170,
  "slate_teams_not_found": [
-  "Southern"
+  "Pennsylvania",
+  "Massachusetts",
+  "UNLV",
+  "SE Louisiana",
+  "Ole Miss",
+  "Utah"
  ],
- "slate_teams_mismatch": [],
+ "slate_teams_mismatch": [
+  "South Carolina",
+  "SMU"
+ ],
  "unknown_headings": [
   "Jaguars",
   "Minutemen",
