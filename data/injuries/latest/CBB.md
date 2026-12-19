@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-19, pulled 2026-12-19 10:41 ET
+# College basketball injuries for 2026-12-19, pulled 2026-12-19 13:44 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,19 +6,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| Kansas @ Ohio State 12:00 PM | D. Parker Jr. (G) **Out**, Knee, Fri, Dec 4; M. Council Jr. (G) **Out**, Foot, Sun, Nov 8; G. Mordini (F) **Out**, Quadricep, Sun, Oct 18 | J. Pippen (G) **Questionable**, Illness, Mon, Dec 14 |
-| Seton Hall @ Georgetown 12:00 PM | D. Jones (G) **Questionable**, Undisclosed, Mon, Dec 14; M. Petrovic (G) **Questionable**, Ankle, Mon, Dec 14; D. Moore Jr. (G) **Questionable**, Undisclosed, Mon, Dec 14; T. Airhienbuwa (F) **Questionable**, Back, Sun, Dec 6; S. Wilcher (G) **Out**, Ankle/Foot, Thu, Dec 3 | V. Miller (G) **Out**, Hand, Thu, Nov 5 |
-| Chicago State @ South Dakota 12:00 PM | none listed | none listed |
-| Mercyhurst @ St. Bonaventure 12:00 PM | none listed | none listed |
-| Syracuse @ Providence 12:00 PM | A. Tobiason (G) **Questionable**, Undisclosed, Tue, Dec 15; G. Doty (G) **Out**, Knee, Tue, Dec 1 | C. Walters (F) **Out**, Knee, Mon, Nov 30 |
-| Murray State @ Indiana State 1:00 PM | none listed | none listed |
-| Monmouth @ Pennsylvania 1:00 PM | none listed | not found |
-| Rhode Island @ Northeastern 1:00 PM | none listed | none listed |
-| South Carolina @ Maryland 1:00 PM | count mismatch (page says 1, read 0) | B. Boswell (G) **Questionable**, Undisclosed, Mon, Dec 14; L. Sotell (G) **Out**, Undisclosed, Mon, Dec 7 |
-| Tennessee Tech @ The Citadel 1:00 PM | none listed | none listed |
-| Stonehill @ Massachusetts 1:00 PM | none listed | not found |
-| Ball State @ Miami (OH) 1:00 PM | none listed | none listed |
-| Eastern Michigan @ Louisville 1:30 PM | none listed | L. Wells (F) **Out**, Eligibility, Tue, Dec 15; S. Trimble (G) **Out**, Eligibility, Tue, Dec 8; I. Ellis (G) **Out**, Undisclosed, Wed, Nov 18; G. Dynes (C) **Out**, Shoulder, Tue, Oct 27 |
 | Wright State @ Temple 2:00 PM | none listed | S. Herron (F) **Questionable**, Illness, Tue, Dec 15; D. Drake (G) **Questionable**, Illness, Tue, Dec 15; B. Njie (F) **Questionable**, Lower Body, Tue, Dec 15 |
 | Maryland Eastern Shore @ Hampton 2:00 PM | none listed | none listed |
 | Tarleton State @ Florida Gulf Coast 2:00 PM | none listed | none listed |

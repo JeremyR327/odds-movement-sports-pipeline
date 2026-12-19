@@ -1,100 +1,81 @@
 pulled_et,espn_id,team,player,pos,status,injury,reported,note
-2026-12-19 10:41,2305,Kansas,D. Parker Jr.,G,Out,Knee,"Fri, Dec 4",Parker Jr. suffered a torn ACL and will miss the remainder of the 2026-27 season.
-2026-12-19 10:41,2305,Kansas,M. Council Jr.,G,Out,Foot,"Sun, Nov 8",Council Jr. suffered a broken foot and will not take the court for the Jayhawks. He is expected to return in early January.
-2026-12-19 10:41,2305,Kansas,G. Mordini,F,Out,Quadricep,"Sun, Oct 18",Mordini suffered a torn patellar tendon and will miss the 2026-27 season.
-2026-12-19 10:41,194,Ohio State,J. Pippen,G,Questionable,Illness,"Mon, Dec 14",Pippen is dealing with an illness and is uncertain to take the court for the Buckeyes.
-2026-12-19 10:41,2550,Seton Hall,D. Jones,G,Questionable,Undisclosed,"Mon, Dec 14",Jones is dealing with an undisclosed injury and is uncertain to take the court for the Pirates.
-2026-12-19 10:41,2550,Seton Hall,M. Petrovic,G,Questionable,Ankle,"Mon, Dec 14",Petrovic is dealing with an ankle injury and is uncertain to take the court for the Pirates.
-2026-12-19 10:41,2550,Seton Hall,D. Moore Jr.,G,Questionable,Undisclosed,"Mon, Dec 14",Moore Jr. is dealing with an undisclosed injury and is uncertain to take the court for the Pirates.
-2026-12-19 10:41,2550,Seton Hall,T. Airhienbuwa,F,Questionable,Back,"Sun, Dec 6",Airhienbuwa is dealing with a back injury and is uncertain to take the court for the Pirates.
-2026-12-19 10:41,2550,Seton Hall,S. Wilcher,G,Out,Ankle/Foot,"Thu, Dec 3",Wilcher is dealing with a foot injury and will not take the court for the Pirates. He does not have a timetable for a return yet.
-2026-12-19 10:41,46,Georgetown,V. Miller,G,Out,Hand,"Thu, Nov 5",Miller is dealing with a hand injury and will not take the court for the Hoyas. There is no timetable set for his return.
-2026-12-19 10:41,183,Syracuse,A. Tobiason,G,Questionable,Undisclosed,"Tue, Dec 15",Tobiason is dealing with an undisclosed injury and is uncertain to take the court for the Orange.
-2026-12-19 10:41,183,Syracuse,G. Doty,G,Out,Knee,"Tue, Dec 1",Doty is dealing with a right knee injury and will not take the court for the Orange. He does not have a timetable for his return.
-2026-12-19 10:41,2507,Providence,C. Walters,F,Out,Knee,"Mon, Nov 30",Walters is dealing with a knee injury and will not take the court for the Friars. He is slated to miss 6-8 weeks.
-2026-12-19 10:41,120,Maryland,B. Boswell,G,Questionable,Undisclosed,"Mon, Dec 14",Boswell is dealing with an undisclosed injury and is uncertain to take the court for the Terrapins.
-2026-12-19 10:41,120,Maryland,L. Sotell,G,Out,Undisclosed,"Mon, Dec 7",Sotell is dealing with an undisclosed injury and will not take the court for the Terrapins.
-2026-12-19 10:41,97,Louisville,L. Wells,F,Out,Eligibility,"Tue, Dec 15",Wells has been ruled ineligible and will not take the court for the Cardinals.
-2026-12-19 10:41,97,Louisville,S. Trimble,G,Out,Eligibility,"Tue, Dec 8",Trimble has been ruled ineligible and will not take the court for the Cardinals.
-2026-12-19 10:41,97,Louisville,I. Ellis,G,Out,Undisclosed,"Wed, Nov 18",Ellis is dealing with an ankle injury and will not take the court for the Cardinals.
-2026-12-19 10:41,97,Louisville,G. Dynes,C,Out,Shoulder,"Tue, Oct 27",Dynes underwent shoulder surgery and is expected to miss the remainder of the 2026-27 season.
-2026-12-19 10:41,218,Temple,S. Herron,F,Questionable,Illness,"Tue, Dec 15",Isaac Herron is dealing with an illness and is uncertain to take the court for the Owls.
-2026-12-19 10:41,218,Temple,D. Drake,G,Questionable,Illness,"Tue, Dec 15",Drake is dealing with an illness and is uncertain to take the court for the Owls.
-2026-12-19 10:41,218,Temple,B. Njie,F,Questionable,Lower Body,"Tue, Dec 15",Njie is dealing with an lower-body injury and is uncertain to take the court for the Owls.
-2026-12-19 10:41,2515,Radford,F. Erichsen,F,Questionable,Undisclosed,"Sat, Dec 12",Erichsen is dealing with an undisclosed injury and is uncertain to take the court for the Highlanders.
-2026-12-19 10:41,58,South Florida,J. Lewis,F,Out,Knee,"Mon, Oct 19",Lewis is recovering from a torn patella and will not take the court for the Bulls.
-2026-12-19 10:41,58,South Florida,A. Dancler,G,Out,Knee,"Sun, Aug 30",Dancler underwent knee surgery and will miss the entire 2026-27 season.
-2026-12-19 10:41,326,Texas State,K. Gumbs,G,Questionable,Undisclosed,"Sat, Dec 12",Gumbs is dealing with an undisclosed injury and is uncertain to take the court for the Bobcats.
-2026-12-19 10:41,213,Penn State,R. Blums,G,Out,Finger,"Wed, Nov 4",Blums suffered a broken finger and will not take the court for the Nittany Lions. He will miss a few weeks.
-2026-12-19 10:41,153,North Carolina,A. Samodurov,F,Questionable,Undisclosed,"Mon, Dec 14",Samodurov is dealing with an undisclosed injury and is uncertain to take the court for the Tar Heels.
-2026-12-19 10:41,153,North Carolina,N. Avdalas,G,Out,Undisclosed,"Mon, Nov 16",Avdalas is dealing with an undisclosed injury and will not take the court for the Tar Heels. He is expected to miss an extended period of ti
-2026-12-19 10:41,153,North Carolina,M. Smith,G,Out,Hip,"Sat, Oct 17",Smith is dealing with a hip injury and will not take the floor for the Tar Heels.
-2026-12-19 10:41,96,Kentucky,O. N’Diaye,F,Questionable,Ankle,"Tue, Dec 15",N'Diaye is dealing with an ankle injury and is uncertain to take the court for the Wildcats.
-2026-12-19 10:41,96,Kentucky,T. Noah,F,Out,Hamstring,"Wed, Oct 21",Noah is dealing with a hamstring injury and will not take the court for the Wildcats. He is considered week-to-week.
-2026-12-19 10:41,256,James Madison,C. Reilly,G,Questionable,Undisclosed,"Tue, Dec 15",Reilly is dealing with an undisclosed injury and is uncertain to take the court for the Dukes.
-2026-12-19 10:41,256,James Madison,K. Windham,G,Questionable,Undisclosed,"Tue, Dec 15",Windham is dealing with an undisclosed injury and is uncertain to take the court for the Dukes.
-2026-12-19 10:41,290,Georgia Southern,E. Smith,F,Questionable,Undisclosed,"Tue, Dec 15",Smith is dealing with an undisclosed injury and is uncertain to take the court for the Eagles.
-2026-12-19 10:41,290,Georgia Southern,D. Williams Jr.,G,Questionable,Undisclosed,"Tue, Dec 15",Williams Jr. is dealing with an undisclosed injury and is uncertain to take the court for the Eagles.
-2026-12-19 10:41,290,Georgia Southern,H. Clay,F,Questionable,Undisclosed,"Tue, Dec 15",Clay is dealing with an undisclosed injury and is uncertain to take the court for the Eagles.
-2026-12-19 10:41,290,Georgia Southern,A. Henderson,G,Questionable,Undisclosed,"Tue, Dec 15",Henderson is dealing with an undisclosed injury and is uncertain to take the court for the Eagles.
-2026-12-19 10:41,2086,Butler,J. Jackson,G,Questionable,Head,"Fri, Dec 11",Jackson is dealing with a head injury and is uncertain to take the court for the Bulldogs.
-2026-12-19 10:41,59,Georgia Tech,K. Craft,G,Questionable,Foot,"Fri, Dec 11",Craft is dealing with a foot injury and is uncertain to take the court for the Yellow Jackets.
-2026-12-19 10:41,59,Georgia Tech,J. Fields,F,Questionable,Head,"Fri, Dec 11",Fields is dealing with a head injury and is uncertain to take the court for the Yellow Jackets.
-2026-12-19 10:41,277,West Virginia,F. Bizjack,G,Questionable,Knee,"Sat, Dec 12",Bizjack is dealing with a knee injury and is uncertain to take the court for the Mountaineers.
-2026-12-19 10:41,277,West Virginia,A. Jenkins,G,Out,Shoulder,"Mon, Oct 19",Jenkins is dealing with a shoulder injury and will not take the court for the Mountaineers. He is expected to return around the start of Big
-2026-12-19 10:41,154,Wake Forest,A. Dorn,C,Questionable,Undisclosed,"Mon, Dec 14",Dorn is dealing with an undisclosed injury and is uncertain to take the court for the Demon Deacons.
-2026-12-19 10:41,275,Wisconsin,B. Carrington,G,Questionable,Leg,"Fri, Dec 11",Carrington is dealing with a leg injury and is uncertain to take the court for the Badgers.
-2026-12-19 10:41,275,Wisconsin,J. Ball,G,Out,Knee,"Sun, Nov 29",Ball is dealing with a knee injury and will miss the remainder of the 2026-27 season.
-2026-12-19 10:41,275,Wisconsin,J. Janicki,G,Out,Foot,"Thu, Nov 19",Janicki suffered a foot injury and will not take the court for the Badgers. He will miss the remainder of the 2026-27 season.
-2026-12-19 10:41,275,Wisconsin,L. Fenderson,G,Out,Undisclosed,"Fri, Oct 9",Fenderson is dealing with an undisclosed injury and will miss the entire 2026-27 season.
-2026-12-19 10:41,275,Wisconsin,J. Manchester,G,Out,Shoulder,"Mon, Oct 5",Manchester underwent shoulder surgery and will not take the court for the Badgers. He will miss the 2026-27 season.
-2026-12-19 10:41,276,Marshall,W. Moore,G,Questionable,Undisclosed,"Tue, Dec 15",Moore is dealing with an undisclosed injury and is uncertain to take the court for the Thundering Herd.
-2026-12-19 10:41,309,Louisiana,J. Harris,F,Questionable,Undisclosed,"Tue, Dec 15",Harris is dealing with an undisclosed injury and is uncertain to take the court for the Ragin' Cajuns.
-2026-12-19 10:41,309,Louisiana,M. Cooper,G,Questionable,Undisclosed,"Tue, Dec 15",Cooper is dealing with an undisclosed injury and is uncertain to take the court for the Ragin' Cajuns.
-2026-12-19 10:41,309,Louisiana,I. Wilks,G,Questionable,Undisclosed,"Tue, Dec 15",Wilks is dealing with an undisclosed injury and is uncertain to take the court for the Ragin' Cajuns.
-2026-12-19 10:41,309,Louisiana,C. Bernard,G,Questionable,Undisclosed,"Tue, Dec 15",Bernard is dealing with an undisclosed injury and is uncertain to take the court for the Ragin' Cajuns.
-2026-12-19 10:41,2348,Louisiana Tech,D. Bates,G,Questionable,Undisclosed,"Tue, Dec 15",Bates is dealing with an undisclosed injury and is uncertain to take the court for the Bulldogs.
-2026-12-19 10:41,2348,Louisiana Tech,B. Dixon,G,Questionable,Undisclosed,"Tue, Dec 15",Dixon is dealing with an undisclosed injury and is uncertain to take the court for the Bulldogs.
-2026-12-19 10:41,26,UCLA,J. Floyd,C,Questionable,Undisclosed,"Sat, Dec 12",Floyd is dealing with an undisclosed injury and is uncertain to take the court for the Bruins.
-2026-12-19 10:41,26,UCLA,E. Freeny,G,Out,Undisclosed,"Mon, Nov 30",Freeny is dealing with an undisclosed injury and will not take the court for the Bruins.
-2026-12-19 10:41,30,USC,J. Cox,G,Questionable,Undisclosed,"Sat, Dec 12",Cox is dealing with an undisclosed injury and is uncertain to take the court for the Trojans.
-2026-12-19 10:41,30,USC,E. Reibe,C,Out,Foot,"Mon, Oct 19",Reibe is dealing with a foot injury and will not take the court for the Trojans. He is expected to be out until the end of the calendar year
-2026-12-19 10:41,2116,UCF,I. Malone,F,Out,Knee,"Mon, Nov 30",Malone has suffered an ACL injury and will miss the remainder of the 2026-27 season.
-2026-12-19 10:41,278,Fresno State,N. Zulemie,G,Out,Knee,"Sun, Oct 4",Zulemie is dealing with a torn ACL and will not take the court for the Bulldogs. He will miss the 2026-27 season.
-2026-12-19 10:41,2653,Troy,D. Oday,G,Questionable,Undisclosed,"Tue, Dec 15",Oday is dealing with an undisclosed injury and is uncertain to take the court for the Trojans.
-2026-12-19 10:41,2653,Troy,W. Piggott Jr.,G,Questionable,Undisclosed,"Tue, Dec 15",Piggott Jr. is dealing with an undisclosed injury and is uncertain to take the court for the Trojans.
-2026-12-19 10:41,2653,Troy,A. Pacheco,C,Questionable,Undisclosed,"Tue, Dec 15",Pacheco is dealing with an undisclosed injury and is uncertain to take the court for the Trojans.
-2026-12-19 10:41,2250,Gonzaga,J. Bennett,G,Out,Knee,"Mon, Nov 23",Bennett is dealing with a right knee sprain and will not take the court for the Bulldogs. He is expected to miss a few weeks.
-2026-12-19 10:41,127,Michigan State,J. McCulloch,F,Out,Knee,"Wed, Dec 2",McCulloch is dealing with a MCL sprain and will not take the court for the Spartans. He will miss 2-3 weeks.
-2026-12-19 10:41,2628,TCU,L. Bamgboye,F,Out,Undisclosed,"Tue, Nov 10",Bamgboye is dealing with an undisclosed injury and will not take the court for the Horned Frogs. He will miss an indefinite amount of time.
-2026-12-19 10:41,295,Old Dominion,N. Eddy,G,Questionable,Undisclosed,"Tue, Dec 15",Eddy is dealing with an undisclosed injury and is uncertain to take the court for the Monarchs.
-2026-12-19 10:41,295,Old Dominion,Z. Weluche-Ume,F,Questionable,Undisclosed,"Mon, Nov 23",Weluche-Ume is dealing with an undisclosed injury and is uncertain to take the court for the Monarchs.
-2026-12-19 10:41,6,South Alabama,D. Hueitt,F,Questionable,Undisclosed,"Tue, Dec 15",Hueitt is dealing with an undisclosed injury and is uncertain to take the court for the Jaguars.
-2026-12-19 10:41,6,South Alabama,O. Kenney,F,Questionable,Undisclosed,"Tue, Dec 15",Kenney is dealing with an undisclosed injury and is uncertain to take the court for the Jaguars.
-2026-12-19 10:41,6,South Alabama,A. Goldstein,G,Out,Knee,"Wed, Nov 11",Goldstein is dealing with a knee injury and will not take the court for the Jaguars. He will miss the remainder of the 2026-27 season.
-2026-12-19 10:41,2168,Dayton,M. Thomas,F,Out,Ankle,"Thu, Nov 19",Thomas is dealing with an ankle injury and will not take the court for the Flyers.
-2026-12-19 10:41,2335,Liberty,D. Claussen,F,Out,Knee,"Fri, Nov 6",Claussen is dealing with a knee injury and will miss the entire 2026/27 season.
-2026-12-19 10:41,12,Arizona,R. Godfrey,F,Out,Eligibility,"Tue, Nov 17",Godfrey is dealing with eligibility issues and will not take the court for the Wildcats.
-2026-12-19 10:41,152,NC State,K. Evans,F,Questionable,Undisclosed,"Thu, Dec 10",Evans is dealing with an undisclosed injury and is uncertain to take the court for the Wolfpack.
-2026-12-19 10:41,265,Washington State,D. Robinson,F,Questionable,Undisclosed,"Tue, Dec 8","Robinson is dealing with an undisclosed injury and is uncertain to take the court for the Cougars,"
-2026-12-19 10:41,222,Villanova,M. Hodge,F,Out,Knee,"Mon, Oct 19",Hodge is dealing with a knee injury and will not take the court for the Wildcats. He does not have a timetable to return.
-2026-12-19 10:41,305,DePaul,K. McClure,G,Questionable,Undisclosed,"Fri, Dec 11",McClure is dealing with an undisclosed injury and is uncertain to take the court for the Blue Demons.
-2026-12-19 10:41,305,DePaul,M. Lockett IV,G,Questionable,Foot,"Sun, Oct 18",Lockett IV is dealing with a foot injury and is uncertain to take the court for the Blue Demons.
-2026-12-19 10:41,305,DePaul,A. Delalic,G,Out,Knee,"Thu, Aug 6",Delalić is recovering from a knee injury and will not take the court for the Blue Demons. He is expected to miss 3-6 months.
-2026-12-19 10:41,2599,St. John's,Z. Maronka,F,Out,Foot,"Tue, Dec 1",Maronka is dealing with a stress fracture in his left foot and will not take the court for the Red Storm. He will miss at least 4-6 weeks.
-2026-12-19 10:41,2599,St. John's,D. Freeman,F,Out,Achilles,"Tue, Jun 30",Freeman suffered a torn Achilles and will miss the 2026-27 season.
-2026-12-19 10:41,328,Utah State,C. Mulholland,F,Questionable,Undisclosed,"Fri, Dec 11",Mulholland is dealing with an undisclosed injury and is uncertain to take the court for the Aggies.
-2026-12-19 10:41,328,Utah State,S. Callaghan,G,Questionable,Undisclosed,"Fri, Dec 11",Callaghan is dealing with an undisclosed injury and is uncertain to take the court for the Aggies.
-2026-12-19 10:41,328,Utah State,C. Turnbull,F,Out,Foot,"Mon, Nov 2",Turnbull is dealing with a foot injury and will not take the court for the Aggies. He is expected to miss 2-3 weeks.
-2026-12-19 10:41,328,Utah State,J. Allen,G,Out,Redshirt,"Sun, Nov 1",James is redshirting and will miss the 2026-27 season.
-2026-12-19 10:41,228,Clemson,H. Huff,G,Questionable,Eligibility,"Fri, Dec 11",Huff is dealing with eligibility issues and is uncertain to take the court for the Tigers.
-2026-12-19 10:41,228,Clemson,H. Reynolds,G,Out,Lower Body,"Thu, Nov 26",Reynolds is dealing with a lower-body injury and will not take the court for the Tigers. He is out indefinitely.
-2026-12-19 10:41,228,Clemson,Z. Foster,G,Out,Knee,"Mon, Oct 12",Foster suffered a torn ACL and will not take the court for the Tigers. He will miss an extended period of time.
-2026-12-19 10:41,228,Clemson,C. Welling,F,Out,Knee,"Mon, Sep 14",Welling is dealing with a knee injury and will not take the court for the Tigers. He is expected to miss at least 5 additional weeks.
-2026-12-19 10:41,2132,Cincinnati,J. Hastings,F,Questionable,Shoulder,"Sun, Dec 13",Hastings is dealing with a shoulder injury and is uncertain to take the court for the Bearcats.
-2026-12-19 10:41,2132,Cincinnati,A. Fleming,G,Questionable,Knee,"Sun, Dec 13",Fleming is dealing with a knee injury and is uncertain to take the court for the Bearcats.
-2026-12-19 10:41,252,BYU,B. Bahr,G,Questionable,Illness,"Mon, Dec 14",Bahr is dealing with an illness and is uncertain to take the court for the Cougars.
-2026-12-19 10:41,252,BYU,C. Chandler,G,Out,Wrist,"Tue, Dec 8",Chandler is recovering from left wrist surgery and will not take the court for the Cougars. He will miss 4-6 weeks.
-2026-12-19 10:41,21,San Diego State,N. Anderson,G,Out,Knee,"Thu, Nov 5",Anderson is dealing with a knee injury and will miss the entire 2026-27 season.
-2026-12-19 10:41,264,Washington,M. Traore,F,Out,Undisclosed,"Mon, Nov 30",Traore is dealing with an undisclosed injury and will not take the court for the Huskies. He is expected to miss 4-6 weeks.
-2026-12-19 10:41,264,Washington,W. Yates III,G,Out,Calf,"Sat, Nov 28",Yates III is dealing with a calf injury and will not take the court for the Huskies. He is without a timetable to return.
+2026-12-19 13:44,218,Temple,S. Herron,F,Questionable,Illness,"Tue, Dec 15",Isaac Herron is dealing with an illness and is uncertain to take the court for the Owls.
+2026-12-19 13:44,218,Temple,D. Drake,G,Questionable,Illness,"Tue, Dec 15",Drake is dealing with an illness and is uncertain to take the court for the Owls.
+2026-12-19 13:44,218,Temple,B. Njie,F,Questionable,Lower Body,"Tue, Dec 15",Njie is dealing with an lower-body injury and is uncertain to take the court for the Owls.
+2026-12-19 13:44,2515,Radford,F. Erichsen,F,Questionable,Undisclosed,"Sat, Dec 12",Erichsen is dealing with an undisclosed injury and is uncertain to take the court for the Highlanders.
+2026-12-19 13:44,58,South Florida,J. Lewis,F,Out,Knee,"Mon, Oct 19",Lewis is recovering from a torn patella and will not take the court for the Bulls.
+2026-12-19 13:44,58,South Florida,A. Dancler,G,Out,Knee,"Sun, Aug 30",Dancler underwent knee surgery and will miss the entire 2026-27 season.
+2026-12-19 13:44,326,Texas State,K. Gumbs,G,Questionable,Undisclosed,"Sat, Dec 12",Gumbs is dealing with an undisclosed injury and is uncertain to take the court for the Bobcats.
+2026-12-19 13:44,213,Penn State,R. Blums,G,Out,Finger,"Wed, Nov 4",Blums suffered a broken finger and will not take the court for the Nittany Lions. He will miss a few weeks.
+2026-12-19 13:44,153,North Carolina,A. Samodurov,F,Questionable,Undisclosed,"Mon, Dec 14",Samodurov is dealing with an undisclosed injury and is uncertain to take the court for the Tar Heels.
+2026-12-19 13:44,153,North Carolina,N. Avdalas,G,Out,Undisclosed,"Mon, Nov 16",Avdalas is dealing with an undisclosed injury and will not take the court for the Tar Heels. He is expected to miss an extended period of ti
+2026-12-19 13:44,153,North Carolina,M. Smith,G,Out,Hip,"Sat, Oct 17",Smith is dealing with a hip injury and will not take the floor for the Tar Heels.
+2026-12-19 13:44,96,Kentucky,O. N’Diaye,F,Questionable,Ankle,"Tue, Dec 15",N'Diaye is dealing with an ankle injury and is uncertain to take the court for the Wildcats.
+2026-12-19 13:44,96,Kentucky,T. Noah,F,Out,Hamstring,"Wed, Oct 21",Noah is dealing with a hamstring injury and will not take the court for the Wildcats. He is considered week-to-week.
+2026-12-19 13:44,256,James Madison,C. Reilly,G,Questionable,Undisclosed,"Tue, Dec 15",Reilly is dealing with an undisclosed injury and is uncertain to take the court for the Dukes.
+2026-12-19 13:44,256,James Madison,K. Windham,G,Questionable,Undisclosed,"Tue, Dec 15",Windham is dealing with an undisclosed injury and is uncertain to take the court for the Dukes.
+2026-12-19 13:44,290,Georgia Southern,E. Smith,F,Questionable,Undisclosed,"Tue, Dec 15",Smith is dealing with an undisclosed injury and is uncertain to take the court for the Eagles.
+2026-12-19 13:44,290,Georgia Southern,D. Williams Jr.,G,Questionable,Undisclosed,"Tue, Dec 15",Williams Jr. is dealing with an undisclosed injury and is uncertain to take the court for the Eagles.
+2026-12-19 13:44,290,Georgia Southern,H. Clay,F,Questionable,Undisclosed,"Tue, Dec 15",Clay is dealing with an undisclosed injury and is uncertain to take the court for the Eagles.
+2026-12-19 13:44,290,Georgia Southern,A. Henderson,G,Questionable,Undisclosed,"Tue, Dec 15",Henderson is dealing with an undisclosed injury and is uncertain to take the court for the Eagles.
+2026-12-19 13:44,2086,Butler,J. Jackson,G,Questionable,Head,"Fri, Dec 11",Jackson is dealing with a head injury and is uncertain to take the court for the Bulldogs.
+2026-12-19 13:44,59,Georgia Tech,K. Craft,G,Questionable,Foot,"Fri, Dec 11",Craft is dealing with a foot injury and is uncertain to take the court for the Yellow Jackets.
+2026-12-19 13:44,59,Georgia Tech,J. Fields,F,Questionable,Head,"Fri, Dec 11",Fields is dealing with a head injury and is uncertain to take the court for the Yellow Jackets.
+2026-12-19 13:44,277,West Virginia,F. Bizjack,G,Questionable,Knee,"Sat, Dec 12",Bizjack is dealing with a knee injury and is uncertain to take the court for the Mountaineers.
+2026-12-19 13:44,277,West Virginia,A. Jenkins,G,Out,Shoulder,"Mon, Oct 19",Jenkins is dealing with a shoulder injury and will not take the court for the Mountaineers. He is expected to return around the start of Big
+2026-12-19 13:44,154,Wake Forest,A. Dorn,C,Questionable,Undisclosed,"Mon, Dec 14",Dorn is dealing with an undisclosed injury and is uncertain to take the court for the Demon Deacons.
+2026-12-19 13:44,275,Wisconsin,B. Carrington,G,Questionable,Leg,"Fri, Dec 11",Carrington is dealing with a leg injury and is uncertain to take the court for the Badgers.
+2026-12-19 13:44,275,Wisconsin,J. Ball,G,Out,Knee,"Sun, Nov 29",Ball is dealing with a knee injury and will miss the remainder of the 2026-27 season.
+2026-12-19 13:44,275,Wisconsin,J. Janicki,G,Out,Foot,"Thu, Nov 19",Janicki suffered a foot injury and will not take the court for the Badgers. He will miss the remainder of the 2026-27 season.
+2026-12-19 13:44,275,Wisconsin,L. Fenderson,G,Out,Undisclosed,"Fri, Oct 9",Fenderson is dealing with an undisclosed injury and will miss the entire 2026-27 season.
+2026-12-19 13:44,275,Wisconsin,J. Manchester,G,Out,Shoulder,"Mon, Oct 5",Manchester underwent shoulder surgery and will not take the court for the Badgers. He will miss the 2026-27 season.
+2026-12-19 13:44,276,Marshall,W. Moore,G,Questionable,Undisclosed,"Tue, Dec 15",Moore is dealing with an undisclosed injury and is uncertain to take the court for the Thundering Herd.
+2026-12-19 13:44,309,Louisiana,J. Harris,F,Questionable,Undisclosed,"Tue, Dec 15",Harris is dealing with an undisclosed injury and is uncertain to take the court for the Ragin' Cajuns.
+2026-12-19 13:44,309,Louisiana,M. Cooper,G,Questionable,Undisclosed,"Tue, Dec 15",Cooper is dealing with an undisclosed injury and is uncertain to take the court for the Ragin' Cajuns.
+2026-12-19 13:44,309,Louisiana,I. Wilks,G,Questionable,Undisclosed,"Tue, Dec 15",Wilks is dealing with an undisclosed injury and is uncertain to take the court for the Ragin' Cajuns.
+2026-12-19 13:44,309,Louisiana,C. Bernard,G,Questionable,Undisclosed,"Tue, Dec 15",Bernard is dealing with an undisclosed injury and is uncertain to take the court for the Ragin' Cajuns.
+2026-12-19 13:44,2348,Louisiana Tech,D. Bates,G,Questionable,Undisclosed,"Tue, Dec 15",Bates is dealing with an undisclosed injury and is uncertain to take the court for the Bulldogs.
+2026-12-19 13:44,2348,Louisiana Tech,B. Dixon,G,Questionable,Undisclosed,"Tue, Dec 15",Dixon is dealing with an undisclosed injury and is uncertain to take the court for the Bulldogs.
+2026-12-19 13:44,26,UCLA,J. Floyd,C,Questionable,Undisclosed,"Sat, Dec 12",Floyd is dealing with an undisclosed injury and is uncertain to take the court for the Bruins.
+2026-12-19 13:44,26,UCLA,E. Freeny,G,Out,Undisclosed,"Mon, Nov 30",Freeny is dealing with an undisclosed injury and will not take the court for the Bruins.
+2026-12-19 13:44,30,USC,J. Cox,G,Questionable,Undisclosed,"Sat, Dec 12",Cox is dealing with an undisclosed injury and is uncertain to take the court for the Trojans.
+2026-12-19 13:44,30,USC,E. Reibe,C,Out,Foot,"Mon, Oct 19",Reibe is dealing with a foot injury and will not take the court for the Trojans. He is expected to be out until the end of the calendar year
+2026-12-19 13:44,2116,UCF,I. Malone,F,Out,Knee,"Mon, Nov 30",Malone has suffered an ACL injury and will miss the remainder of the 2026-27 season.
+2026-12-19 13:44,278,Fresno State,N. Zulemie,G,Out,Knee,"Sun, Oct 4",Zulemie is dealing with a torn ACL and will not take the court for the Bulldogs. He will miss the 2026-27 season.
+2026-12-19 13:44,2653,Troy,D. Oday,G,Questionable,Undisclosed,"Tue, Dec 15",Oday is dealing with an undisclosed injury and is uncertain to take the court for the Trojans.
+2026-12-19 13:44,2653,Troy,W. Piggott Jr.,G,Questionable,Undisclosed,"Tue, Dec 15",Piggott Jr. is dealing with an undisclosed injury and is uncertain to take the court for the Trojans.
+2026-12-19 13:44,2653,Troy,A. Pacheco,C,Questionable,Undisclosed,"Tue, Dec 15",Pacheco is dealing with an undisclosed injury and is uncertain to take the court for the Trojans.
+2026-12-19 13:44,2250,Gonzaga,J. Bennett,G,Out,Knee,"Mon, Nov 23",Bennett is dealing with a right knee sprain and will not take the court for the Bulldogs. He is expected to miss a few weeks.
+2026-12-19 13:44,127,Michigan State,J. McCulloch,F,Out,Knee,"Wed, Dec 2",McCulloch is dealing with a MCL sprain and will not take the court for the Spartans. He will miss 2-3 weeks.
+2026-12-19 13:44,2628,TCU,L. Bamgboye,F,Out,Undisclosed,"Tue, Nov 10",Bamgboye is dealing with an undisclosed injury and will not take the court for the Horned Frogs. He will miss an indefinite amount of time.
+2026-12-19 13:44,295,Old Dominion,N. Eddy,G,Questionable,Undisclosed,"Tue, Dec 15",Eddy is dealing with an undisclosed injury and is uncertain to take the court for the Monarchs.
+2026-12-19 13:44,295,Old Dominion,Z. Weluche-Ume,F,Questionable,Undisclosed,"Mon, Nov 23",Weluche-Ume is dealing with an undisclosed injury and is uncertain to take the court for the Monarchs.
+2026-12-19 13:44,6,South Alabama,D. Hueitt,F,Questionable,Undisclosed,"Tue, Dec 15",Hueitt is dealing with an undisclosed injury and is uncertain to take the court for the Jaguars.
+2026-12-19 13:44,6,South Alabama,O. Kenney,F,Questionable,Undisclosed,"Tue, Dec 15",Kenney is dealing with an undisclosed injury and is uncertain to take the court for the Jaguars.
+2026-12-19 13:44,6,South Alabama,A. Goldstein,G,Out,Knee,"Wed, Nov 11",Goldstein is dealing with a knee injury and will not take the court for the Jaguars. He will miss the remainder of the 2026-27 season.
+2026-12-19 13:44,2168,Dayton,M. Thomas,F,Out,Ankle,"Thu, Nov 19",Thomas is dealing with an ankle injury and will not take the court for the Flyers.
+2026-12-19 13:44,2335,Liberty,D. Claussen,F,Out,Knee,"Fri, Nov 6",Claussen is dealing with a knee injury and will miss the entire 2026/27 season.
+2026-12-19 13:44,12,Arizona,R. Godfrey,F,Out,Eligibility,"Tue, Nov 17",Godfrey is dealing with eligibility issues and will not take the court for the Wildcats.
+2026-12-19 13:44,152,NC State,K. Evans,F,Questionable,Undisclosed,"Thu, Dec 10",Evans is dealing with an undisclosed injury and is uncertain to take the court for the Wolfpack.
+2026-12-19 13:44,265,Washington State,D. Robinson,F,Questionable,Undisclosed,"Tue, Dec 8","Robinson is dealing with an undisclosed injury and is uncertain to take the court for the Cougars,"
+2026-12-19 13:44,222,Villanova,M. Hodge,F,Out,Knee,"Mon, Oct 19",Hodge is dealing with a knee injury and will not take the court for the Wildcats. He does not have a timetable to return.
+2026-12-19 13:44,305,DePaul,K. McClure,G,Questionable,Undisclosed,"Fri, Dec 11",McClure is dealing with an undisclosed injury and is uncertain to take the court for the Blue Demons.
+2026-12-19 13:44,305,DePaul,M. Lockett IV,G,Questionable,Foot,"Sun, Oct 18",Lockett IV is dealing with a foot injury and is uncertain to take the court for the Blue Demons.
+2026-12-19 13:44,305,DePaul,A. Delalic,G,Out,Knee,"Thu, Aug 6",Delalić is recovering from a knee injury and will not take the court for the Blue Demons. He is expected to miss 3-6 months.
+2026-12-19 13:44,2599,St. John's,Z. Maronka,F,Out,Foot,"Tue, Dec 1",Maronka is dealing with a stress fracture in his left foot and will not take the court for the Red Storm. He will miss at least 4-6 weeks.
+2026-12-19 13:44,2599,St. John's,D. Freeman,F,Out,Achilles,"Tue, Jun 30",Freeman suffered a torn Achilles and will miss the 2026-27 season.
+2026-12-19 13:44,328,Utah State,C. Mulholland,F,Questionable,Undisclosed,"Fri, Dec 11",Mulholland is dealing with an undisclosed injury and is uncertain to take the court for the Aggies.
+2026-12-19 13:44,328,Utah State,S. Callaghan,G,Questionable,Undisclosed,"Fri, Dec 11",Callaghan is dealing with an undisclosed injury and is uncertain to take the court for the Aggies.
+2026-12-19 13:44,328,Utah State,C. Turnbull,F,Out,Foot,"Mon, Nov 2",Turnbull is dealing with a foot injury and will not take the court for the Aggies. He is expected to miss 2-3 weeks.
+2026-12-19 13:44,328,Utah State,J. Allen,G,Out,Redshirt,"Sun, Nov 1",James is redshirting and will miss the 2026-27 season.
+2026-12-19 13:44,228,Clemson,H. Huff,G,Questionable,Eligibility,"Fri, Dec 11",Huff is dealing with eligibility issues and is uncertain to take the court for the Tigers.
+2026-12-19 13:44,228,Clemson,H. Reynolds,G,Out,Lower Body,"Thu, Nov 26",Reynolds is dealing with a lower-body injury and will not take the court for the Tigers. He is out indefinitely.
+2026-12-19 13:44,228,Clemson,Z. Foster,G,Out,Knee,"Mon, Oct 12",Foster suffered a torn ACL and will not take the court for the Tigers. He will miss an extended period of time.
+2026-12-19 13:44,228,Clemson,C. Welling,F,Out,Knee,"Mon, Sep 14",Welling is dealing with a knee injury and will not take the court for the Tigers. He is expected to miss at least 5 additional weeks.
+2026-12-19 13:44,2132,Cincinnati,J. Hastings,F,Questionable,Shoulder,"Sun, Dec 13",Hastings is dealing with a shoulder injury and is uncertain to take the court for the Bearcats.
+2026-12-19 13:44,2132,Cincinnati,A. Fleming,G,Questionable,Knee,"Sun, Dec 13",Fleming is dealing with a knee injury and is uncertain to take the court for the Bearcats.
+2026-12-19 13:44,252,BYU,B. Bahr,G,Questionable,Illness,"Mon, Dec 14",Bahr is dealing with an illness and is uncertain to take the court for the Cougars.
+2026-12-19 13:44,252,BYU,C. Chandler,G,Out,Wrist,"Tue, Dec 8",Chandler is recovering from left wrist surgery and will not take the court for the Cougars. He will miss 4-6 weeks.
+2026-12-19 13:44,21,San Diego State,N. Anderson,G,Out,Knee,"Thu, Nov 5",Anderson is dealing with a knee injury and will miss the entire 2026-27 season.
+2026-12-19 13:44,264,Washington,M. Traore,F,Out,Undisclosed,"Mon, Nov 30",Traore is dealing with an undisclosed injury and will not take the court for the Huskies. He is expected to miss 4-6 weeks.
+2026-12-19 13:44,264,Washington,W. Yates III,G,Out,Calf,"Sat, Nov 28",Yates III is dealing with a calf injury and will not take the court for the Huskies. He is without a timetable to return.
