@@ -1,23 +1,32 @@
 pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
-2026-12-19T22:41-05:00,Sun 12/20 12:00 PM,Siena,Colgate,401920779,2561,-4.5,-3.5,165.5,160.5,ESPN open,-4.5,165.5,,,,,,,,100,100,,,TOTAL down 5,1
-2026-12-19T22:41-05:00,Sun 12/20 12:00 PM,New Haven,Boston College,401909560,2441,25.5,24.5,125.5,126.5,ESPN open,25.5,125.5,New Haven +24.5,0,0,100,100,,,,,,,THIN spread sample,0
-2026-12-19T22:41-05:00,Sun 12/20 1:00 PM,Delaware,Bryant,401920910,48,-1.5,-1.5,135.5,136.5,ESPN open,-1.5,135.5,,,,,,,,100,100,,,,0
-2026-12-19T22:41-05:00,Sun 12/20 1:00 PM,Houston,Florida State,401909703,248,-11.5,-12.5,150.5,149.5,ESPN open,-11.5,150.5,Houston -12.5,75,67,25,33,,,100,100,,,PUB Houston -12.5 67%,1
-2026-12-19T22:41-05:00,Sun 12/20 1:00 PM,Boston University,UMass Lowell,401923404,104,-1.5,-1.5,138.5,139.5,ESPN open,-1.5,138.5,Boston University -1.5,1,50,99,50,,,8,50,,,SHARP UMass Lowell +1.5 +49,2
-2026-12-19T22:41-05:00,Sun 12/20 1:00 PM,Northwestern,Oklahoma State,401919045,77,13.5,16.5,148.5,148.5,ESPN open,13.5,148.5,,,,,,,,0,0,,,,0
-2026-12-19T22:41-05:00,Sun 12/20 2:00 PM,Idaho State,North Dakota State,401922026,304,8.5,7.5,152.5,153.5,ESPN open,8.5,152.5,Idaho State +7.5,9,33,91,67,,,0,0,,,PUB North Dakota State -7.5 67%; SHARP North Dakota State -7.5 +24; RLM Idaho State +7.5 (+8.5→+7.5),6
-2026-12-19T22:41-05:00,Sun 12/20 2:00 PM,Vermont,Robert Morris,401920699,261,-1.5,-1.5,132.5,132.5,ESPN open,-1.5,132.5,Vermont -1.5,0,0,100,100,,,100,100,,,THIN spread sample,0
-2026-12-19T22:41-05:00,Sun 12/20 2:00 PM,Central Connecticut State,Fordham,401911207,2115,17.5,16.5,135.5,137.5,ESPN open,17.5,135.5,,,,,,,,0,0,,,,0
-2026-12-19T22:41-05:00,Sun 12/20 2:00 PM,Niagara,Duquesne,401924848,315,17.5,17.5,141.5,141.5,ESPN open,17.5,141.5,,,,,,,,0,0,,,,0
-2026-12-19T22:41-05:00,Sun 12/20 3:00 PM,UConn,Virginia,401920433,41,-2.5,-3.5,145.5,144.5,ESPN open,-2.5,145.5,UConn -3.5,0,0,100,100,,,42,9,,,THIN spread sample,0
-2026-12-19T22:41-05:00,Sun 12/20 4:00 PM,Northern Kentucky,Harvard,401920360,94,5.5,6.5,140.5,138.5,ESPN open,5.5,140.5,Northern Kentucky +6.5,9,33,91,67,,,84,75,,,PUB Harvard -6.5 67%; SHARP Harvard -6.5 +24,3
-2026-12-19T22:41-05:00,Sun 12/20 4:00 PM,Bethune-Cookman,North Texas,401925835,2065,11.5,11.5,141.5,142.5,ESPN open,11.5,141.5,,,,,,,,0,0,,,,0
-2026-12-19T22:41-05:00,Sun 12/20 4:30 PM,Portland State,Oregon,401925920,2502,14.5,14.5,155.5,156.5,ESPN open,14.5,155.5,,,,,,,,0,0,,,,0
-2026-12-19T22:41-05:00,Sun 12/20 5:00 PM,Utah Tech,Cal State Fullerton,401920163,3101,7.5,7.5,168.5,167.5,ESPN open,7.5,168.5,Utah Tech +8.5,18,50,82,50,,,0,0,,,SHARP Cal State Fullerton -8.5 +32,2
-2026-12-19T22:41-05:00,Sun 12/20 6:00 PM,Colorado State,Florida Atlantic,401923266,36,-4.5,-5.5,157.5,156.5,ESPN open,-4.5,157.5,,,,,,,,0,0,,,,0
-2026-12-19T22:41-05:00,Sun 12/20 6:00 PM,North Dakota,Montana State,401925884,155,9.5,11.5,150.5,151.5,ESPN open,9.5,150.5,North Dakota +11.5,100,100,0,0,,,0,0,,,STEAM home 2; THIN spread sample,1
-2026-12-19T22:41-05:00,Sun 12/20 7:00 PM,San Diego,Arizona State,401917582,301,12.5,13.5,141.5,140.5,ESPN open,12.5,141.5,San Diego +13.5,100,100,0,0,,,0,0,,,THIN spread sample,0
-2026-12-19T22:41-05:00,Sun 12/20 7:00 PM,Omaha,Kent State,401929397,2437,9.5,9.5,145.5,144.5,ESPN open,9.5,145.5,,,,,,,,0,0,,,,0
-2026-12-19T22:41-05:00,Sun 12/20 7:30 PM,Illinois,Missouri,401913533,356,-19.5,-20.5,168.5,168.5,ESPN open,-19.5,168.5,,,,,,100,100,0,50,-8.6,148.2,,0
-2026-12-19T22:41-05:00,Sun 12/20 8:30 PM,Nevada,Loyola Chicago,401911236,2440,-8.5,-7.5,142.5,141.5,ESPN open,-8.5,142.5,Nevada -7.5,0,0,100,100,,,100,100,,,THIN spread sample,0
-2026-12-19T22:41-05:00,Sun 12/20 9:00 PM,Howard,UTEP,401930158,47,7.5,7.5,141.5,141.5,ESPN open,7.5,141.5,Howard +7.5,0,0,100,100,,,0,0,,,THIN spread sample,0
+2026-12-20T07:04-05:00,Sun 12/20 12:00 PM,Siena,Colgate,401920779,2561,-4.5,-3.5,165.5,160.5,ESPN open,-4.5,165.5,Siena -3.5,99,75,1,25,77,57,100,90,,,PUB Siena -3.5 75%; SHARP Siena -3.5 +24; RLM Colgate +3.5 (-4.5→-3.5); SHARP Over +20; TOTAL down 5,9
+2026-12-20T07:04-05:00,Sun 12/20 12:00 PM,New Haven,Boston College,401909560,2441,25.5,24.5,125.5,127.5,ESPN open,25.5,125.5,New Haven +24.5,8,13,92,88,2,75,0,0,,,PUB Boston College -24.5 88%; RLM New Haven +24.5 (+25.5→+24.5); PUB Over 75%; SHARP Under +73,7
+2026-12-20T07:04-05:00,Sun 12/20 12:00 PM,Army,Rutgers,401912237,349,25.5,22.5,150.5,150.5,ESPN open,25.5,150.5,Army +22.5,30,13,70,88,100,100,,,,,PUB Rutgers -22.5 88%; SHARP Army +22.5 +17; RLM Army +22.5 (+25.5→+22.5); STEAM away 3,7
+2026-12-20T07:04-05:00,Sun 12/20 1:00 PM,Houston,Florida State,401909703,248,-11.5,-12.5,150.5,149.5,ESPN open,-11.5,150.5,Houston -12.5,93,87,7,13,100,100,92,96,,,PUB Houston -12.5 87%,1
+2026-12-20T07:04-05:00,Sun 12/20 1:00 PM,Northwestern,Oklahoma State,401919045,77,13.5,15.5,148.5,149.5,ESPN open,13.5,148.5,Northwestern +15.5,0,0,100,100,,,0,0,,,STEAM home 2; THIN spread sample,1
+2026-12-20T07:04-05:00,Sun 12/20 1:00 PM,Delaware,Bryant,401920910,48,-1.5,-1.5,135.5,136.5,ESPN open,-1.5,135.5,Delaware -1.5,99,40,1,60,,,12,86,,,SHARP Delaware -1.5 +59,2
+2026-12-20T07:04-05:00,Sun 12/20 1:00 PM,Boston University,UMass Lowell,401923404,104,-1.5,-1.5,138.5,139.5,ESPN open,-1.5,138.5,Boston University -1.5,3,33,97,67,45,67,58,43,,,PUB UMass Lowell +1.5 67%; SHARP UMass Lowell +1.5 +30; PUB Over 67%; SHARP Under +22,6
+2026-12-20T07:04-05:00,Sun 12/20 2:00 PM,Idaho State,North Dakota State,401922026,304,8.5,7.5,152.5,153.5,ESPN open,8.5,152.5,Idaho State +7.5,8,20,92,80,100,100,0,0,,,PUB North Dakota State -7.5 80%; RLM Idaho State +7.5 (+8.5→+7.5),4
+2026-12-20T07:04-05:00,Sun 12/20 2:00 PM,Central Connecticut State,Fordham,401911207,2115,17.5,17.5,135.5,134.5,ESPN open,17.5,135.5,Central Connecticut State +17.5,0,0,100,100,,,0,0,,,THIN spread sample,0
+2026-12-20T07:04-05:00,Sun 12/20 2:00 PM,Niagara,Duquesne,401924848,315,17.5,16.5,141.5,141.5,ESPN open,17.5,141.5,Niagara +16.5,8,29,92,71,100,100,0,0,,,PUB Duquesne -16.5 71%; SHARP Duquesne -16.5 +21; RLM Niagara +16.5 (+17.5→+16.5),6
+2026-12-20T07:04-05:00,Sun 12/20 2:00 PM,Vermont,Robert Morris,401920699,261,-1.5,-1.5,132.5,133.5,ESPN open,-1.5,132.5,Vermont -1.5,1,20,99,80,,,100,83,,,PUB Robert Morris +1.5 80%; SHARP Robert Morris +1.5 +19,3
+2026-12-20T07:04-05:00,Sun 12/20 2:00 PM,Alcorn,Minnesota,401916311,2016,37.5,36.5,152.5,150.5,ESPN open,37.5,152.5,Alcorn +36.5,5,20,95,80,100,100,,,,,PUB Minnesota -36.5 80%; SHARP Minnesota -36.5 +15; RLM Alcorn +36.5 (+37.5→+36.5),6
+2026-12-20T07:04-05:00,Sun 12/20 2:00 PM,Gardner-Webb,Georgia,401906789,2241,31.5,30.5,152.5,151.5,ESPN open,31.5,152.5,Gardner-Webb +30.5,0,14,100,86,,,,,,,THIN spread sample,0
+2026-12-20T07:04-05:00,Sun 12/20 2:00 PM,Lehigh,FIU,401926760,2329,11.5,10.5,156.5,156.5,ESPN open,11.5,156.5,Lehigh +10.5,13,33,87,67,100,100,,,,,PUB FIU -10.5 67%; SHARP FIU -10.5 +20; RLM Lehigh +10.5 (+11.5→+10.5),6
+2026-12-20T07:04-05:00,Sun 12/20 3:00 PM,UConn,Virginia,401920433,41,-2.5,-3.5,145.5,144.5,ESPN open,-2.5,145.5,UConn -3.5,54,25,46,75,60,50,57,24,,,PUB Virginia +3.5 75%; SHARP UConn -3.5 +29; RLM UConn -3.5 (-2.5→-3.5),6
+2026-12-20T07:04-05:00,Sun 12/20 3:00 PM,Jackson State,Saint Louis,401911259,2296,30.5,30.5,160.5,158.5,ESPN open,30.5,160.5,Jackson State +30.5,9,25,91,75,100,100,0,0,,,PUB Saint Louis -30.5 75%; SHARP Saint Louis -30.5 +16,3
+2026-12-20T07:04-05:00,Sun 12/20 3:00 PM,Southern University,California,401918062,2582,24.5,23.5,157.5,157.5,ESPN open,24.5,157.5,Southern University +23.5,4,20,96,80,,,0,0,,,PUB California -23.5 80%; SHARP California -23.5 +16; RLM Southern University +23.5 (+24.5→+23.5),6
+2026-12-20T07:04-05:00,Sun 12/20 4:00 PM,Bethune-Cookman,North Texas,401925835,2065,11.5,10.5,141.5,142.5,ESPN open,11.5,141.5,Bethune-Cookman +10.5,100,100,0,0,100,100,0,0,,,THIN spread sample,0
+2026-12-20T07:04-05:00,Sun 12/20 4:00 PM,Northern Kentucky,Harvard,401920360,94,5.5,6.5,140.5,138.5,ESPN open,5.5,140.5,Northern Kentucky +6.5,9,40,91,60,,,46,54,,,SHARP Harvard -6.5 +31,2
+2026-12-20T07:04-05:00,Sun 12/20 4:00 PM,Marist,Tennessee,401906858,2368,29.5,29.5,131.5,131.5,ESPN open,29.5,131.5,Marist +29.5,1,17,99,83,0,0,,,,,PUB Tennessee -29.5 83%; SHARP Tennessee -29.5 +16,3
+2026-12-20T07:04-05:00,Sun 12/20 4:00 PM,Fairleigh Dickinson,Nebraska,401919766,161,33.5,33.5,150.5,149.5,ESPN open,33.5,150.5,Fairleigh Dickinson +33.5,8,25,92,75,100,100,,,,,PUB Nebraska -33.5 75%; SHARP Nebraska -33.5 +17,3
+2026-12-20T07:04-05:00,Sun 12/20 4:30 PM,Portland State,Oregon,401925920,2502,14.5,14.5,155.5,155.5,ESPN open,14.5,155.5,Portland State +14.5,0,25,100,75,100,100,0,0,,,THIN spread sample,0
+2026-12-20T07:04-05:00,Sun 12/20 5:00 PM,Utah Tech,Cal State Fullerton,401920163,3101,7.5,9.5,168.5,167.5,ESPN open,7.5,168.5,Utah Tech +9.5,31,71,69,29,,,1,13,,,PUB Utah Tech +9.5 71%; SHARP Cal State Fullerton -9.5 +40; RLM Cal State Fullerton -9.5 (+7.5→+9.5); STEAM home 2,7
+2026-12-20T07:04-05:00,Sun 12/20 6:00 PM,North Dakota,Montana State,401925884,155,9.5,10.5,150.5,149.5,ESPN open,9.5,150.5,North Dakota +10.5,100,100,0,0,100,100,0,0,,,THIN spread sample,0
+2026-12-20T07:04-05:00,Sun 12/20 6:00 PM,Colorado State,Florida Atlantic,401923266,36,-4.5,-5.5,157.5,156.5,ESPN open,-4.5,157.5,Colorado State -5.5,0,0,100,100,,,0,0,,,THIN spread sample,0
+2026-12-20T07:04-05:00,Sun 12/20 7:00 PM,San Diego,Arizona State,401917582,301,12.5,13.5,141.5,140.5,ESPN open,12.5,141.5,San Diego +13.5,96,50,4,50,100,100,0,0,,,SHARP San Diego +13.5 +46,2
+2026-12-20T07:04-05:00,Sun 12/20 7:00 PM,Omaha,Kent State,401929397,2437,9.5,9.5,145.5,144.5,ESPN open,9.5,145.5,Omaha +9.5,100,100,0,0,100,100,0,0,,,THIN spread sample,0
+2026-12-20T07:04-05:00,Sun 12/20 7:30 PM,Illinois,Missouri,401913533,356,-19.5,-20.5,168.5,170.5,ESPN open,-19.5,168.5,Illinois -20.5,61,63,39,38,85,50,25,94,-8.6,148.2,SHARP Over +35,2
+2026-12-20T07:04-05:00,Sun 12/20 8:30 PM,Nevada,Loyola Chicago,401911236,2440,-8.5,-7.5,142.5,141.5,ESPN open,-8.5,142.5,Nevada -7.5,0,0,100,100,100,100,100,100,,,THIN spread sample,0
+2026-12-20T07:04-05:00,Sun 12/20 9:00 PM,Howard,UTEP,401930158,47,7.5,7.5,141.5,140.5,ESPN open,7.5,141.5,Howard +7.5,0,50,100,50,,,0,0,,,THIN spread sample,0
+2026-12-20T07:04-05:00,Sun 12/20 10:00 PM,UC Irvine,Hawaii,401929008,300,-1.5,-1.5,140.5,141.5,ESPN open,-1.5,140.5,UC Irvine -1.5,100,50,0,50,,,0,0,,,THIN spread sample,0

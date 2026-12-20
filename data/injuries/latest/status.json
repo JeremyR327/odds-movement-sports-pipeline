@@ -1,17 +1,17 @@
 {
- "pulled_et": "2026-12-19 17:44",
- "date": "2026-12-19",
- "games": 18,
+ "pulled_et": "2026-12-20 07:04",
+ "date": "2026-12-20",
+ "games": 33,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
  "rows_read": 170,
  "slate_teams_not_found": [
-  "SE Louisiana",
-  "Ole Miss",
-  "Utah"
+  "Southern"
  ],
- "slate_teams_mismatch": [],
+ "slate_teams_mismatch": [
+  "Florida State"
+ ],
  "unknown_headings": [
   "Jaguars",
   "Minutemen",

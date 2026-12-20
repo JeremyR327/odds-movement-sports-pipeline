@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-19, pulled 2026-12-19 17:44 ET
+# College basketball injuries for 2026-12-20, pulled 2026-12-20 07:04 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,21 +6,36 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| North Florida @ UT Arlington 6:00 PM | none listed | none listed |
-| SE Louisiana @ East Texas A&M 6:00 PM | not found | none listed |
-| San Francisco @ George Washington 6:00 PM | none listed | none listed |
-| Dayton @ Liberty 6:00 PM | M. Thomas (F) **Out**, Ankle, Thu, Nov 19 | D. Claussen (F) **Out**, Knee, Fri, Nov 6 |
-| Arkansas @ Arizona 6:30 PM | none listed | R. Godfrey (F) **Out**, Eligibility, Tue, Nov 17 |
-| Xavier @ Marquette 6:30 PM | none listed | none listed |
-| NC State @ Ole Miss 7:00 PM | K. Evans (F) **Questionable**, Undisclosed, Thu, Dec 10 | not found |
-| Sam Houston @ Utah 7:00 PM | none listed | not found |
-| Washington State @ Seattle U 7:30 PM | D. Robinson (F) **Questionable**, Undisclosed, Tue, Dec 8 | none listed |
-| Villanova @ Creighton 8:00 PM | M. Hodge (F) **Out**, Knee, Mon, Oct 19 | none listed |
-| Central Arkansas @ Oral Roberts 8:00 PM | none listed | none listed |
-| Wyoming @ Portland 8:00 PM | none listed | none listed |
-| DePaul @ St. John's 8:30 PM | K. McClure (G) **Questionable**, Undisclosed, Fri, Dec 11; M. Lockett IV (G) **Questionable**, Foot, Sun, Oct 18; A. Delalic (G) **Out**, Knee, Thu, Aug 6 | Z. Maronka (F) **Out**, Foot, Tue, Dec 1; D. Freeman (F) **Out**, Achilles, Tue, Jun 30 |
-| Utah State @ Tulsa 8:30 PM | C. Mulholland (F) **Questionable**, Undisclosed, Fri, Dec 11; S. Callaghan (G) **Questionable**, Undisclosed, Fri, Dec 11; C. Turnbull (F) **Out**, Foot, Mon, Nov 2; J. Allen (G) **Out**, Redshirt, Sun, Nov 1 | none listed |
-| Clemson @ Cincinnati 9:00 PM | H. Huff (G) **Questionable**, Eligibility, Fri, Dec 11; H. Reynolds (G) **Out**, Lower Body, Thu, Nov 26; Z. Foster (G) **Out**, Knee, Mon, Oct 12; C. Welling (F) **Out**, Knee, Mon, Sep 14 | J. Hastings (F) **Questionable**, Shoulder, Sun, Dec 13; A. Fleming (G) **Questionable**, Knee, Sun, Dec 13 |
-| Cal State Bakersfield @ Loyola Marymount 9:00 PM | none listed | none listed |
-| BYU @ San Diego State 10:00 PM | B. Bahr (G) **Questionable**, Illness, Mon, Dec 14; C. Chandler (G) **Out**, Wrist, Tue, Dec 8 | N. Anderson (G) **Out**, Knee, Thu, Nov 5 |
-| Baylor @ Washington 10:00 PM | none listed | M. Traore (F) **Out**, Undisclosed, Mon, Nov 30; W. Yates III (G) **Out**, Calf, Sat, Nov 28 |
+| Siena @ Colgate 12:00 PM | Y. Steger (G) **Out**, Knee, Fri, Oct 23 | A. Alekseyenko (F) **Questionable**, Undisclosed, Mon, Dec 7 |
+| Army @ Rutgers 12:00 PM | none listed | L. Mark (G) **Questionable**, Illness, Tue, Dec 15 |
+| New Haven @ Boston College 12:00 PM | none listed | none listed |
+| Houston @ Florida State 1:00 PM | none listed | M. Barnes (G) **Questionable**, Ankle, Tue, Dec 15; A. Robinson II (G) **Out**, Shoulder, Tue, Dec 8; S. Abaev (F) **Out**, Ankle, Tue, Dec 8; C. Paul (F) **Out**, Foot, Thu, Dec 3 [count mismatch (page says 5, read 4)] |
+| Boston University @ UMass Lowell 1:00 PM | none listed | none listed |
+| Manhattan @ New Hampshire 1:00 PM | none listed | none listed |
+| Delaware @ Bryant 1:00 PM | none listed | none listed |
+| Northwestern @ Oklahoma State 1:00 PM | J. Hodge (G) **Out**, Undisclosed, Mon, Nov 30; R. Soulis (F) **Out**, Foot, Sun, Nov 15; L. McEldon (F) **Out**, Personal, Sun, Nov 1 | none listed |
+| Lehigh @ Florida International 2:00 PM | none listed | none listed |
+| Niagara @ Duquesne 2:00 PM | none listed | none listed |
+| Idaho State @ North Dakota State 2:00 PM | none listed | none listed |
+| Vermont @ Robert Morris 2:00 PM | none listed | none listed |
+| Sacred Heart @ Dartmouth 2:00 PM | none listed | none listed |
+| Alcorn State @ Minnesota 2:00 PM | none listed | none listed |
+| Central Connecticut @ Fordham 2:00 PM | none listed | none listed |
+| Gardner-Webb @ Georgia 2:00 PM | none listed | A. Osasuyi (F) **Questionable**, Foot, Sat, Dec 12 |
+| UConn @ Virginia 3:00 PM | N. Hines (C) **Questionable**, Ankle, Mon, Dec 14; S. Ball (G) **Questionable**, Leg, Thu, Dec 3; N. Khamenia (F) **Out**, Foot, Sun, Nov 8 | C. Harmon (G) **Questionable**, Lower Body, Sat, Dec 12; O. Odom (G) **Questionable**, Undisclosed, Sat, Dec 12; C. Mallory (G) **Out**, Undisclosed, Sat, Dec 12; D. Roberts (G) **Questionable**, Back, Mon, Oct 19 |
+| Southern @ California 3:00 PM | not found | none listed |
+| Jackson State @ Saint Louis 3:00 PM | none listed | none listed |
+| Fairleigh Dickinson @ Nebraska 4:00 PM | none listed | J. Lanier (G) **Out**, Knee, Fri, Nov 27 |
+| Marist @ Tennessee 4:00 PM | none listed | C. Fermin (F) **Questionable**, Knee, Mon, Nov 30 |
+| Bethune-Cookman @ North Texas 4:00 PM | none listed | M. Holmes (F) **Questionable**, Undisclosed, Fri, Oct 30 |
+| Northern Kentucky @ Harvard 4:00 PM | none listed | none listed |
+| Portland State @ Oregon 4:30 PM | none listed | J. Johnson (G) **Questionable**, Upper Body, Thu, Dec 3; T. Bol Bowen (F) **Out**, Appendix, Mon, Nov 30 |
+| Utah Tech @ Cal State Fullerton 5:00 PM | none listed | none listed |
+| North Dakota @ Montana State 6:00 PM | none listed | none listed |
+| Colorado State @ Florida Atlantic 6:00 PM | J. Ghoreishi (F) **Out**, Undisclosed, Fri, Dec 4 | none listed |
+| Omaha @ Kent State 7:00 PM | none listed | none listed |
+| San Diego @ Arizona State 7:00 PM | none listed | M. Vaughns (F) **Questionable**, Lower Body, Sun, Dec 13 |
+| Illinois @ Missouri 7:30 PM | A. Stojakovic (G) **Questionable**, Undisclosed, Fri, Dec 11; J. Davis (F) **Out**, Shoulder, Mon, Nov 2 | J. Carey (F) **Out**, Suspension, Sun, Nov 1; A. Boateng (G) **Out**, Leg, Thu, Oct 22 |
+| Nevada @ Loyola Chicago 8:30 PM | none listed | D. Hand Jr. (G) **Out**, Knee, Wed, Nov 18 |
+| Howard @ UTEP 9:00 PM | none listed | none listed |
+| UC Irvine @ Hawai'i 10:00 PM | none listed | none listed |
