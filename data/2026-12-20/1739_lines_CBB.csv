@@ -1,0 +1,73 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-20T17:39-05:00,401925884,Sun 12-20 06:00 PM,North Dakota Fighting Hawks,Montana State Bobcats,UND,MTST,DraftKings,9.5,10.5,-105.0,150.5,149.5,503.0,460.0,-680.0,-610.0,,155,147,9.5,ok
+2026-12-20T17:39-05:00,401923266,Sun 12-20 06:00 PM,Colorado State Rams,Florida Atlantic Owls,CSU,FAU,DraftKings,-4.5,-4.5,-117.0,157.5,156.5,-214.0,-219.0,175.0,179.0,neutral,36,2226,-4.5,ok
+2026-12-20T17:39-05:00,401929397,Sun 12-20 07:00 PM,Omaha Mavericks,Kent State Golden Flashes,OMA,KENT,DraftKings,9.5,9.5,-105.0,145.5,144.5,326.0,412.0,-414.0,-536.0,neutral,2437,2309,9.5,ok
+2026-12-20T17:39-05:00,401917582,Sun 12-20 07:00 PM,San Diego Toreros,Arizona State Sun Devils,USD,ASU,DraftKings,12.5,13.5,-108.0,141.5,140.5,568.0,690.0,-780.0,-980.0,,301,9,12.5,ok
+2026-12-20T17:39-05:00,401913533,Sun 12-20 07:30 PM,Illinois Fighting Illini,Missouri Tigers,ILL,MIZ,DraftKings,-19.5,-19.5,-111.0,168.5,170.5,-3000.0,-2900.0,1580.0,1540.0,neutral,356,142,-19.5,ok
+2026-12-20T17:39-05:00,401911236,Sun 12-20 08:30 PM,Nevada Wolf Pack,Loyola Chicago Ramblers,NEV,LUC,DraftKings,-8.5,-6.5,-112.0,142.5,141.5,-309.0,-309.0,248.0,248.0,neutral,2440,2350,-8.5,ok
+2026-12-20T17:39-05:00,401930158,Sun 12-20 09:00 PM,Howard Bison,UTEP Miners,HOW,UTEP,DraftKings,7.5,6.5,-108.0,141.5,140.5,277.0,238.0,-347.0,-295.0,,47,2638,7.5,ok
+2026-12-20T17:39-05:00,401929008,Sun 12-20 10:00 PM,UC Irvine Anteaters,Hawai'i Rainbow Warriors,UCI,HAW,DraftKings,-1.5,1.5,-105.0,140.5,140.5,-116.0,104.0,-104.0,-126.0,,300,62,-1.5,ok
+2026-12-20T17:39-05:00,401911060,Mon 12-21 11:00 AM,UMass Boston Beacons,Massachusetts Minutemen,MBOS,MASS,,,,,,,,,,,,2660,113,,no_spread
+2026-12-20T17:39-05:00,401926185,Mon 12-21 12:00 PM,Carolina University Bruins,UNC Greensboro Spartans,CU,UNCG,,,,,,,,,,,,108942,2430,,no_spread
+2026-12-20T17:39-05:00,401925715,Mon 12-21 12:00 PM,Toccoa Falls Eagles,Winthrop Eagles,TOCC,WIN,,,,,,,,,,,,2648,2737,,no_spread
+2026-12-20T17:39-05:00,401924996,Mon 12-21 12:00 PM,LSU New Orleans Privateers,Incarnate Word Cardinals,NOLA,UIW,,,,,,,,,,,,2443,2916,,no_spread
+2026-12-20T17:39-05:00,401921726,Mon 12-21 01:00 PM,South Carolina Upstate Spartans,Miami Hurricanes,UPST,MIA,,,,,,,,,,,,2908,2390,,no_spread
+2026-12-20T17:39-05:00,401929439,Mon 12-21 01:00 PM,William Carey Crusaders,Troy Trojans,WILC,TROY,,,,,,,,,,,,2730,2653,,no_spread
+2026-12-20T17:39-05:00,401929363,Mon 12-21 01:00 PM,Arlington Baptist Patriots,UT Arlington Mavericks,ABU,UTA,,,,,,,,,,,,3166,250,,no_spread
+2026-12-20T17:39-05:00,401920970,Mon 12-21 01:00 PM,Kentucky Christian Knights,Morehead State Eagles,KCU,MORE,,,,,,,,,,,,3077,2413,,no_spread
+2026-12-20T17:39-05:00,401920814,Mon 12-21 02:00 PM,North Florida Ospreys,Texas A&M Aggies,UNF,TA&M,,,,,,,,,,,,2454,245,,no_spread
+2026-12-20T17:39-05:00,401932195,Mon 12-21 02:00 PM,Trinity College of Jacksonville Eagles,Florida International Panthers,TCJ,FIU,,,,,,,,,,,,3174,2229,,no_spread
+2026-12-20T17:39-05:00,401928392,Mon 12-21 02:00 PM,App State Mountaineers,Grambling Tigers,APP,GRAM,,,,,,,,,,,,2026,2755,,no_spread
+2026-12-20T17:39-05:00,401923310,Mon 12-21 02:00 PM,Merrimack Warriors,Maine Black Bears,MRMK,ME,,,,,,,,,,,,2771,311,,no_spread
+2026-12-20T17:39-05:00,401921112,Mon 12-21 02:00 PM,IU Columbus Crimson Pride,Bellarmine Knights,IUC,BELL,,,,,,,,,,,,130262,91,,no_spread
+2026-12-20T17:39-05:00,401919791,Mon 12-21 02:00 PM,Le Moyne Dolphins,Notre Dame Fighting Irish,LEM,ND,,,,,,,,,,,,2330,87,,no_spread
+2026-12-20T17:39-05:00,401928628,Mon 12-21 03:00 PM,UIC Flames,Missouri State Bears,UIC,MOST,DraftKings,-9.5,-8.5,-108.0,133.5,133.5,,,,,,82,2623,-9.5,no_ml
+2026-12-20T17:39-05:00,401921016,Mon 12-21 03:00 PM,SIU Edwardsville Cougars,Kansas City Roos,SIUE,KC,DraftKings,2.5,2.5,-111.0,138.5,138.5,,,,,,2565,140,2.5,no_ml
+2026-12-20T17:39-05:00,401919027,Mon 12-21 03:00 PM,UNC Asheville Bulldogs,UAB Blazers,UNCA,UAB,,,,,,,,,,,,2427,5,,no_spread
+2026-12-20T17:39-05:00,401911343,Mon 12-21 03:00 PM,Eastern Kentucky Colonels,Air Force Falcons,EKU,AF,DraftKings,5.5,7.5,-107.0,167.5,166.5,,,,,,2198,2005,5.5,no_ml
+2026-12-20T17:39-05:00,401909757,Mon 12-21 03:00 PM,Ozarks (MO) Bobcats,Baylor Bears,COFO,BAY,,,,,,,,,,,,134253,239,,no_spread
+2026-12-20T17:39-05:00,401925735,Mon 12-21 04:00 PM,Detroit Mercy Titans,Michigan Wolverines,DETM,MICH,DraftKings,37.5,36.5,-106.0,162.5,161.5,,,,,,2174,130,37.5,no_ml
+2026-12-20T17:39-05:00,401917677,Mon 12-21 04:00 PM,Tulsa Golden Hurricane,San Francisco Dons,TLSA,SF,DraftKings,-3.5,-3.5,-109.0,136.5,136.5,,,,,neutral,202,2539,-3.5,no_ml
+2026-12-20T17:39-05:00,401921829,Mon 12-21 05:00 PM,Milwaukee Panthers,Vanderbilt Commodores,MILW,VAN,DraftKings,32.5,32.5,-107.0,155.5,155.5,,,,,,270,238,32.5,no_ml
+2026-12-20T17:39-05:00,401929051,Mon 12-21 05:00 PM,East West Phantoms,Western Illinois Leathernecks,EAWE,WIU,,,,,,,,,,,,3107,2710,,no_spread
+2026-12-20T17:39-05:00,401917583,Mon 12-21 05:30 PM,Santa Clara Broncos,Boise State Broncos,SCU,BOIS,DraftKings,4.5,4.5,-105.0,165.5,166.5,,,,,neutral,2541,68,4.5,no_ml
+2026-12-20T17:39-05:00,401920408,Mon 12-21 06:00 PM,VMI Keydets,Virginia Tech Hokies,VMI,VT,DraftKings,24.5,25.5,-110.0,146.5,146.5,,,,,,2678,259,24.5,no_ml
+2026-12-20T17:39-05:00,401920347,Mon 12-21 06:00 PM,California Baptist Lancers,Purdue Boilermakers,CBU,PUR,DraftKings,23.5,24.5,-104.0,135.5,135.5,,,,,,2856,2509,23.5,no_ml
+2026-12-20T17:39-05:00,401909781,Mon 12-21 06:00 PM,Northern Arizona Lumberjacks,Iowa State Cyclones,NAU,ISU,DraftKings,28.5,29.5,-116.0,137.5,137.5,,,,,,2464,66,28.5,no_ml
+2026-12-20T17:39-05:00,401911216,Mon 12-21 06:30 PM,Utah State Aggies,George Washington Revolutionaries,USU,GW,DraftKings,-8.5,-8.5,-115.0,157.5,157.5,,,,,neutral,328,45,-8.5,no_ml
+2026-12-20T17:39-05:00,401920950,Mon 12-21 06:30 PM,Grace Christian Tigers,Eastern Michigan Eagles,GCRU,EMU,,,,,,,,,,,,126822,2199,,no_spread
+2026-12-20T17:39-05:00,401909692,Mon 12-21 07:00 PM,Texas Tech Red Raiders,Duke Blue Devils,TTU,DUKE,DraftKings,1.5,3.5,-104.0,140.5,140.5,111.0,143.0,-134.0,-174.0,neutral,2641,150,1.5,ok
+2026-12-20T17:39-05:00,401906777,Mon 12-21 07:00 PM,Florida A&M Rattlers,Florida Gators,FAMU,FLA,,,,,,,,,,,,50,57,,no_spread
+2026-12-20T17:39-05:00,401921771,Mon 12-21 07:00 PM,South Carolina State Bulldogs,West Virginia Mountaineers,SCST,WVU,,,,,,,,,,,,2569,277,,no_spread
+2026-12-20T17:39-05:00,401932058,Mon 12-21 07:00 PM,TBD,TBD,TBD,TBD,,,,,,,,,,,neutral,-2,-1,,no_spread
+2026-12-20T17:39-05:00,401926791,Mon 12-21 07:00 PM,Reinhardt Eagles,Kennesaw State Owls,RHDT,KENN,,,,,,,,,,,,2890,338,,no_spread
+2026-12-20T17:39-05:00,401924943,Mon 12-21 07:00 PM,Bucknell Bison,Hofstra Pride,BUCK,HOF,,,,,,,,,,,,2083,2275,,no_spread
+2026-12-20T17:39-05:00,401924863,Mon 12-21 07:00 PM,Quinnipiac Bobcats,Pepperdine Waves,QUIN,PEPP,DraftKings,15.5,14.5,-109.0,143.5,144.5,,,,,,2514,2492,15.5,no_ml
+2026-12-20T17:39-05:00,401924725,Mon 12-21 07:00 PM,Cornell Big Red,Monmouth Hawks,COR,MONM,DraftKings,-1.5,-1.5,-109.0,156.5,156.5,,,,,,172,2405,-1.5,no_ml
+2026-12-20T17:39-05:00,401922518,Mon 12-21 07:00 PM,Bradley Braves,Northern Iowa Panthers,BRAD,UNI,DraftKings,5.5,4.5,-113.0,136.5,135.5,,,,,,71,2460,5.5,no_ml
+2026-12-20T17:39-05:00,401922257,Mon 12-21 07:00 PM,West Florida Argonauts,North Alabama Lions,UWF,UNA,,,,,,,,,,,,2697,2453,,no_spread
+2026-12-20T17:39-05:00,401922244,Mon 12-21 07:00 PM,Tarleton State Texans,Stetson Hatters,TAR,STET,,,,,,,,,,,,2627,56,,no_spread
+2026-12-20T17:39-05:00,401920420,Mon 12-21 07:00 PM,Loyola Maryland Greyhounds,High Point Panthers,L-MD,HPU,,,,,,,,,,,,2352,2272,,no_spread
+2026-12-20T17:39-05:00,401919038,Mon 12-21 07:00 PM,Jacksonville State Gamecocks,Wichita State Shockers,JXST,WICH,DraftKings,15.5,16.5,-107.0,143.5,144.5,,,,,,55,2724,15.5,no_ml
+2026-12-20T17:39-05:00,401917974,Mon 12-21 07:00 PM,Abilene Christian Wildcats,Florida Gulf Coast Eagles,ACU,FGCU,,,,,,,,,,,,2000,526,,no_spread
+2026-12-20T17:39-05:00,401917910,Mon 12-21 07:00 PM,Queens University Royals,West Georgia Wolves,QUC,WGA,,,,,,,,,,,,2511,2698,,no_spread
+2026-12-20T17:39-05:00,401911247,Mon 12-21 07:00 PM,Lafayette Leopards,Richmond Spiders,LAF,RICH,,,,,,,,,,,,322,257,,no_spread
+2026-12-20T17:39-05:00,401909715,Mon 12-21 07:00 PM,Cleveland State Vikings,Pittsburgh Panthers,CLE,PITT,DraftKings,25.5,25.5,-107.0,149.5,149.5,,,,,,325,221,25.5,no_ml
+2026-12-20T17:39-05:00,401906767,Mon 12-21 07:00 PM,Alabama Crimson Tide,Iowa Hawkeyes,ALA,IOWA,DraftKings,-2.5,-2.5,-109.0,154.5,155.5,-160.0,-138.0,132.0,115.0,neutral,333,2294,-2.5,ok
+2026-12-20T17:39-05:00,401925018,Mon 12-21 07:30 PM,Lamar Cardinals,UT Rio Grande Valley Vaqueros,LAM,RGV,,,,,,,,,,,,2320,292,,no_spread
+2026-12-20T17:39-05:00,401920987,Mon 12-21 07:30 PM,McNeese Cowboys,East Texas A&M Lions,MCN,ETAM,,,,,,,,,,,,2377,2837,,no_spread
+2026-12-20T17:39-05:00,401920823,Mon 12-21 07:30 PM,SE Louisiana Lions,Northwestern State Demons,SELA,NWST,,,,,,,,,,,,2545,2466,,no_spread
+2026-12-20T17:39-05:00,401906874,Mon 12-21 08:00 PM,Prairie View A&M Panthers,Texas Longhorns,PV,TEX,,,,,,,,,,,,2504,251,,no_spread
+2026-12-20T17:39-05:00,401929291,Mon 12-21 08:00 PM,Wright State-Lake Lakers,Southern Indiana Screaming Eagles,WSUL,USI,,,,,,,,,,,,134850,88,,no_spread
+2026-12-20T17:39-05:00,401929194,Mon 12-21 08:00 PM,New Mexico Lobos,Oregon State Beavers,UNM,ORST,DraftKings,-1.5,-1.5,100.0,167.5,167.5,,,,,neutral,167,204,-1.5,no_ml
+2026-12-20T17:39-05:00,401928810,Mon 12-21 08:00 PM,Green Bay Phoenix,South Dakota State Jackrabbits,GB,SDST,DraftKings,8.5,6.5,-107.0,143.5,143.5,,,,,,2739,2571,8.5,no_ml
+2026-12-20T17:39-05:00,401925093,Mon 12-21 08:00 PM,Stephen F. Austin Lumberjacks,Texas A&M-Corpus Christi Islanders,SFA,AMCC,,,,,,,,,,,,2617,357,,no_spread
+2026-12-20T17:39-05:00,401920438,Mon 12-21 08:00 PM,Justice Lions,Utah Valley Wolverines,JUS,UVU,,,,,,,,,,,,130183,3084,,no_spread
+2026-12-20T17:39-05:00,401917958,Mon 12-21 08:00 PM,Lipscomb Bisons,Austin Peay Governors,LIP,APSU,,,,,,,,,,,,288,2046,,no_spread
+2026-12-20T17:39-05:00,401913103,Mon 12-21 08:00 PM,The Citadel Bulldogs,North Carolina Tar Heels,CIT,UNC,DraftKings,27.5,27.5,-107.0,152.5,152.5,,,,,,2643,153,27.5,no_ml
+2026-12-20T17:39-05:00,401909805,Mon 12-21 08:00 PM,Lindenwood Lions,Kansas State Wildcats,LIN,KSU,DraftKings,18.5,18.5,-105.0,155.5,154.5,,,,,,2815,2306,18.5,no_ml
+2026-12-20T17:39-05:00,401942284,Mon 12-21 08:30 PM,Nelson American Indian Warriors,New Mexico State Aggies,NAIC,NMSU,,,,,,,,,,,,131646,166,,no_spread
+2026-12-20T17:39-05:00,401909748,Mon 12-21 09:00 PM,Northern Illinois Huskies,Arizona Wildcats,NIU,ARIZ,DraftKings,28.5,28.5,-116.0,150.5,150.5,,,,,,2459,12,28.5,no_ml
+2026-12-20T17:39-05:00,401932059,Mon 12-21 09:00 PM,TBD,TBD,TBD,TBD,,,,,,,,,,,neutral,-2,-1,,no_spread
+2026-12-20T17:39-05:00,401922517,Mon 12-21 09:00 PM,Belmont Bruins,Illinois State Redbirds,BEL,ILST,DraftKings,7.5,7.5,-111.0,138.5,139.5,,,,,,2057,2287,7.5,no_ml
+2026-12-20T17:39-05:00,401922036,Mon 12-21 09:00 PM,Providence (MT) Argonauts,Montana Grizzlies,PRMT,MONT,,,,,,,,,,,,531,149,,no_spread
