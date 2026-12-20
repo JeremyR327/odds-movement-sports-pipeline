@@ -1,19 +1,19 @@
 {
- "pulled_et": "2026-12-20 07:04",
+ "pulled_et": "2026-12-20 10:41",
  "date": "2026-12-20",
  "games_on_slate": 33,
- "articles": 106,
+ "articles": 114,
  "games_with_articles": 33,
  "sites": {
   "Pick Dawgz": {
    "state": "ok",
-   "items": 78,
-   "matched": 17
+   "items": 83,
+   "matched": 22
   },
   "Sports Gambling Podcast": {
    "state": "ok",
-   "items": 21,
-   "matched": 1
+   "items": 22,
+   "matched": 4
   },
   "DK Network": {
    "state": "ok",
