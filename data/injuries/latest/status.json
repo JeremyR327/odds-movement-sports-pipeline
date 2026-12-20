@@ -1,14 +1,12 @@
 {
- "pulled_et": "2026-12-20 13:44",
+ "pulled_et": "2026-12-20 17:44",
  "date": "2026-12-20",
- "games": 25,
+ "games": 8,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
  "rows_read": 170,
- "slate_teams_not_found": [
-  "Southern"
- ],
+ "slate_teams_not_found": [],
  "slate_teams_mismatch": [],
  "unknown_headings": [
   "Jaguars",
