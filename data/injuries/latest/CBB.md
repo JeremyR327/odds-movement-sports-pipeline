@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-20, pulled 2026-12-20 10:41 ET
+# College basketball injuries for 2026-12-20, pulled 2026-12-20 13:44 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,14 +6,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| Siena @ Colgate 12:00 PM | Y. Steger (G) **Out**, Knee, Fri, Oct 23 | A. Alekseyenko (F) **Questionable**, Undisclosed, Mon, Dec 7 |
-| Army @ Rutgers 12:00 PM | none listed | L. Mark (G) **Questionable**, Illness, Tue, Dec 15 |
-| New Haven @ Boston College 12:00 PM | none listed | none listed |
-| Houston @ Florida State 1:00 PM | none listed | M. Barnes (G) **Questionable**, Ankle, Tue, Dec 15; A. Robinson II (G) **Out**, Shoulder, Tue, Dec 8; S. Abaev (F) **Out**, Ankle, Tue, Dec 8; C. Paul (F) **Out**, Foot, Thu, Dec 3 [count mismatch (page says 5, read 4)] |
-| Boston University @ UMass Lowell 1:00 PM | none listed | none listed |
-| Manhattan @ New Hampshire 1:00 PM | none listed | none listed |
-| Delaware @ Bryant 1:00 PM | none listed | none listed |
-| Northwestern @ Oklahoma State 1:00 PM | J. Hodge (G) **Out**, Undisclosed, Mon, Nov 30; R. Soulis (F) **Out**, Foot, Sun, Nov 15; L. McEldon (F) **Out**, Personal, Sun, Nov 1 | none listed |
 | Lehigh @ Florida International 2:00 PM | none listed | none listed |
 | Niagara @ Duquesne 2:00 PM | none listed | none listed |
 | Idaho State @ North Dakota State 2:00 PM | none listed | none listed |

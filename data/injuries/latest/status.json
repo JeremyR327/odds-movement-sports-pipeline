@@ -1,7 +1,7 @@
 {
- "pulled_et": "2026-12-20 10:41",
+ "pulled_et": "2026-12-20 13:44",
  "date": "2026-12-20",
- "games": 33,
+ "games": 25,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
@@ -9,9 +9,7 @@
  "slate_teams_not_found": [
   "Southern"
  ],
- "slate_teams_mismatch": [
-  "Florida State"
- ],
+ "slate_teams_mismatch": [],
  "unknown_headings": [
   "Jaguars",
   "Minutemen",
