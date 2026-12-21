@@ -1,52 +1,47 @@
-# CBB lines — DraftKings via ESPN, pull 15:29 ET (first pull today 07:04 ET)
+# CBB lines — DraftKings via ESPN, pull 17:39 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Detroit Mercy Titans @ Michigan Wolverines | Mon 12-21 04:00 PM | +37.5 → +36.5 → +36.5 | 162.5 → 163.5 → 162.5 | - → - | - → - | TODAY tot -1 |
-| Tulsa Golden Hurricane @ San Francisco Dons (neutral) | Mon 12-21 04:00 PM | -3.5 → -3.5 → -3.5 | 136.5 → 137.5 → 138.5 | - → - | +140 → +140 | TOTAL up 2; TODAY tot +1 |
-| Milwaukee Panthers @ Vanderbilt Commodores | Mon 12-21 05:00 PM | +32.5 → +32.5 → +31.5 | 155.5 → 155.5 → 153.5 | - → - | - → - | TOTAL down 2; TODAY spr -1; TODAY tot -2 |
-| East West Phantoms @ Western Illinois Leathernecks | Mon 12-21 05:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Santa Clara Broncos @ Boise State Broncos (neutral) | Mon 12-21 05:30 PM | +4.5 → +3.5 → +4.5 | 165.5 → 167.5 → 168.5 | +151 → +161 | -183 → -196 | TOTAL up 3; TODAY spr +1; TODAY tot +1 |
-| VMI Keydets @ Virginia Tech Hokies | Mon 12-21 06:00 PM | +24.5 → +26.5 → +27.5 | 146.5 → 148.5 → 148.5 | +3500 → +2600 | -10000 → -7200 | STEAM home 3; TOTAL up 2; TODAY spr +1 |
-| California Baptist Lancers @ Purdue Boilermakers | Mon 12-21 06:00 PM | +23.5 → +23.5 → +22.5 | 135.5 → 138.5 → 137.5 | +2700 → +2500 | -7700 → -7100 | TOTAL up 2; TODAY spr -1; TODAY tot -1 |
-| Northern Arizona Lumberjacks @ Iowa State Cyclones | Mon 12-21 06:00 PM | +28.5 → +28.5 → +28.5 | 137.5 → 137.5 → 137.5 | - → - | - → - | - |
-| Utah State Aggies @ George Washington Revolutionaries (neutral) | Mon 12-21 06:30 PM | -8.5 → -9.5 → -9.5 | 157.5 → 156.5 → 153.5 | -395 → -458 | +312 → +357 | TOTAL down 4; TODAY tot -3 |
+| VMI Keydets @ Virginia Tech Hokies | Mon 12-21 06:00 PM | +24.5 → +26.5 → +27.5 | 146.5 → 148.5 → 148.5 | +3500 → +2900 | -10000 → -9100 | STEAM home 3; TOTAL up 2; TODAY spr +1 |
+| California Baptist Lancers @ Purdue Boilermakers | Mon 12-21 06:00 PM | +23.5 → +23.5 → +22.5 | 135.5 → 138.5 → 137.5 | +2700 → +2700 | -7700 → -9000 | TOTAL up 2; TODAY spr -1; TODAY tot -1 |
+| Northern Arizona Lumberjacks @ Iowa State Cyclones | Mon 12-21 06:00 PM | +28.5 → +28.5 → +27.5 | 137.5 → 137.5 → 137.5 | - → - | - → - | TODAY spr -1 |
+| Utah State Aggies @ George Washington Revolutionaries (neutral) | Mon 12-21 06:30 PM | -8.5 → -9.5 → -9.5 | 157.5 → 156.5 → 154.5 | -395 → -483 | +312 → +375 | TOTAL down 3; TODAY tot -2 |
 | Grace Christian Tigers @ Eastern Michigan Eagles | Mon 12-21 06:30 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Texas Tech Red Raiders @ Duke Blue Devils (neutral) | Mon 12-21 07:00 PM | +1.5 → +3.5 → +3.5 | 140.5 → 140.5 → 140.5 | +111 → +146 | -134 → -177 | STEAM home 2 |
-| Florida A&M Rattlers @ Florida Gators | Mon 12-21 07:00 PM | +47.5 → +48.5 → +47.5 | 147.5 → 147.5 → 147.5 | - → - | - → - | TODAY spr -1 |
+| Texas Tech Red Raiders @ Duke Blue Devils (neutral) | Mon 12-21 07:00 PM | +1.5 → +3.5 → +3.5 | 140.5 → 140.5 → 140.5 | +111 → +140 | -134 → -170 | STEAM home 2 |
+| Florida A&M Rattlers @ Florida Gators | Mon 12-21 07:00 PM | +47.5 → +48.5 → +48.5 | 147.5 → 147.5 → 147.5 | - → - | - → - | - |
 | South Carolina State Bulldogs @ West Virginia Mountaineers | Mon 12-21 07:00 PM | +35.5 → +36.5 → +34.5 | 138.5 → 136.5 → 137.5 | - → - | - → - | TODAY spr -2; TODAY tot +1 |
-| Omaha Mavericks @ Howard Bison (neutral) | Mon 12-21 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Omaha Mavericks @ Howard Bison (neutral) | Mon 12-21 07:00 PM | +3.5 → - → +3.5 | 142.5 → - → 142.5 | +143 → +143 | -174 → -174 | - |
 | Reinhardt Eagles @ Kennesaw State Owls | Mon 12-21 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Bucknell Bison @ Hofstra Pride | Mon 12-21 07:00 PM | +7.5 → +6.5 → +6.5 | 132.5 → 131.5 → 130.5 | +214 → +230 | -264 → -284 | TOTAL down 2; TODAY tot -1 |
-| Quinnipiac Bobcats @ Pepperdine Waves | Mon 12-21 07:00 PM | +15.5 → +14.5 → +14.5 | 143.5 → 145.5 → 146.5 | +960 → +890 | -1460 → -1340 | TOTAL up 3; TODAY tot +1 |
+| Bucknell Bison @ Hofstra Pride | Mon 12-21 07:00 PM | +7.5 → +6.5 → +6.5 | 132.5 → 131.5 → 130.5 | +214 → +238 | -264 → -295 | TOTAL down 2; TODAY tot -1 |
+| Quinnipiac Bobcats @ Pepperdine Waves | Mon 12-21 07:00 PM | +15.5 → +14.5 → +14.5 | 143.5 → 145.5 → 147.5 | +960 → +850 | -1460 → -1260 | TOTAL up 4; TODAY tot +2 |
 | Cornell Big Red @ Monmouth Hawks | Mon 12-21 07:00 PM | -1.5 → -1.5 → +1.5 | 156.5 → 156.5 → 156.5 | -115 → -105 | -105 → -115 | STEAM home 3; FLIP; TODAY spr +3 |
-| Bradley Braves @ Northern Iowa Panthers | Mon 12-21 07:00 PM | +5.5 → +4.5 → +4.5 | 136.5 → 137.5 → 138.5 | +160 → +157 | -195 → -191 | TOTAL up 2; TODAY tot +1 |
+| Bradley Braves @ Northern Iowa Panthers | Mon 12-21 07:00 PM | +5.5 → +4.5 → +3.5 | 136.5 → 137.5 → 138.5 | +160 → +155 | -195 → -188 | STEAM away 2; TOTAL up 2; TODAY spr -1; TODAY tot +1 |
 | West Florida Argonauts @ North Alabama Lions | Mon 12-21 07:00 PM | +4.5 → +4.5 → +3.5 | 146.5 → 146.5 → 144.5 | +157 → +132 | -191 → -159 | TOTAL down 2; TODAY spr -1; TODAY tot -2 |
-| Tarleton State Texans @ Stetson Hatters | Mon 12-21 07:00 PM | -1.5 → -1.5 → -1.5 | 146.5 → 147.5 → 147.5 | -119 → -117 | -101 → -103 | - |
-| Loyola Maryland Greyhounds @ High Point Panthers | Mon 12-21 07:00 PM | +31.5 → +31.5 → +30.5 | 144.5 → 147.5 → 148.5 | - → - | - → - | TOTAL up 4; TODAY spr -1; TODAY tot +1 |
-| Jacksonville State Gamecocks @ Wichita State Shockers | Mon 12-21 07:00 PM | +15.5 → +16.5 → +15.5 | 143.5 → 143.5 → 144.5 | +1360 → +930 | -2400 → -1420 | TODAY spr -1; TODAY tot +1 |
+| Tarleton State Texans @ Stetson Hatters | Mon 12-21 07:00 PM | -1.5 → -1.5 → +1.5 | 146.5 → 147.5 → 147.5 | -119 → -101 | -101 → -120 | STEAM home 3; FLIP; TODAY spr +3 |
+| Loyola Maryland Greyhounds @ High Point Panthers | Mon 12-21 07:00 PM | +31.5 → +31.5 → +29.5 | 144.5 → 147.5 → 148.5 | - → - | - → - | STEAM away 2; TOTAL up 4; TODAY spr -2; TODAY tot +1 |
+| Jacksonville State Gamecocks @ Wichita State Shockers | Mon 12-21 07:00 PM | +15.5 → +16.5 → +15.5 | 143.5 → 143.5 → 144.5 | +1360 → +980 | -2400 → -1520 | TODAY spr -1; TODAY tot +1 |
 | Abilene Christian Wildcats @ Florida Gulf Coast Eagles | Mon 12-21 07:00 PM | +5.5 → +4.5 → +4.5 | 149.5 → 150.5 → 149.5 | +186 → +164 | -227 → -199 | TODAY tot -1 |
 | Queens University Royals @ West Georgia Wolves | Mon 12-21 07:00 PM | -8.5 → -6.5 → -6.5 | 165.5 → 164.5 → 163.5 | -286 → -268 | +231 → +217 | STEAM home 2; TOTAL down 2; TODAY tot -1 |
 | Lafayette Leopards @ Richmond Spiders | Mon 12-21 07:00 PM | +13.5 → +13.5 → +13.5 | 146.5 → 147.5 → 146.5 | +670 → +690 | -940 → -980 | TODAY tot -1 |
-| Cleveland State Vikings @ Pittsburgh Panthers | Mon 12-21 07:00 PM | +25.5 → +25.5 → +25.5 | 149.5 → 148.5 → 148.5 | +3200 → +2600 | -10000 → -7300 | - |
+| Cleveland State Vikings @ Pittsburgh Panthers | Mon 12-21 07:00 PM | +25.5 → +25.5 → +25.5 | 149.5 → 148.5 → 149.5 | +3200 → +2600 | -10000 → -7300 | TODAY tot +1 |
 | Alabama Crimson Tide @ Iowa Hawkeyes (neutral) | Mon 12-21 07:00 PM | -2.5 → -1.5 → -1.5 | 154.5 → 155.5 → 154.5 | -160 → -134 | +132 → +111 | TODAY tot -1 |
-| Lamar Cardinals @ UT Rio Grande Valley Vaqueros | Mon 12-21 07:30 PM | +2.5 → +2.5 → +1.5 | 157.5 → 154.5 → 154.5 | +116 → +110 | -141 → -133 | TOTAL down 3; TODAY spr -1 |
-| McNeese Cowboys @ East Texas A&M Lions | Mon 12-21 07:30 PM | -10.5 → -10.5 → -10.5 | 145.5 → 148.5 → 149.5 | -562 → -550 | +429 → +421 | TOTAL up 4; TODAY tot +1 |
+| Lamar Cardinals @ UT Rio Grande Valley Vaqueros | Mon 12-21 07:30 PM | +2.5 → +2.5 → +1.5 | 157.5 → 154.5 → 154.5 | +116 → +106 | -141 → -127 | TOTAL down 3; TODAY spr -1 |
+| McNeese Cowboys @ East Texas A&M Lions | Mon 12-21 07:30 PM | -10.5 → -10.5 → -11.5 | 145.5 → 148.5 → 149.5 | -562 → -593 | +429 → +450 | TOTAL up 4; TODAY spr -1; TODAY tot +1 |
 | SE Louisiana Lions @ Northwestern State Demons | Mon 12-21 07:30 PM | +2.5 → +2.5 → +3.5 | 135.5 → 133.5 → 133.5 | +114 → +130 | -138 → -158 | TOTAL down 2; TODAY spr +1 |
-| Prairie View A&M Panthers @ Texas Longhorns | Mon 12-21 08:00 PM | +39.5 → +38.5 → +38.5 | 149.5 → 149.5 → 149.5 | - → - | - → - | - |
+| Prairie View A&M Panthers @ Texas Longhorns | Mon 12-21 08:00 PM | +39.5 → +38.5 → +39.5 | 149.5 → 149.5 → 149.5 | - → - | - → - | TODAY spr +1 |
 | Wright State-Lake Lakers @ Southern Indiana Screaming Eagles | Mon 12-21 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | New Mexico Lobos @ Oregon State Beavers (neutral) | Mon 12-21 08:00 PM | -1.5 → -1.5 → -1.5 | 167.5 → 166.5 → 165.5 | -120 → -127 | +100 → +105 | TOTAL down 2; TODAY tot -1 |
 | Green Bay Phoenix @ South Dakota State Jackrabbits | Mon 12-21 08:00 PM | +8.5 → +5.5 → +4.5 | 143.5 → 145.5 → 144.5 | +232 → +185 | -287 → -227 | STEAM away 4; TODAY spr -1; TODAY tot -1 |
-| Stephen F. Austin Lumberjacks @ Texas A&M-Corpus Christi Islanders | Mon 12-21 08:00 PM | -1.5 → -1.5 → +1.5 | 146.5 → 143.5 → 142.5 | -116 → - | -104 → - | STEAM home 3; FLIP; TOTAL down 4; TODAY spr +3; TODAY tot -1 |
+| Stephen F. Austin Lumberjacks @ Texas A&M-Corpus Christi Islanders | Mon 12-21 08:00 PM | -1.5 → -1.5 → +1.5 | 146.5 → 143.5 → 142.5 | -116 → -110 | -104 → -110 | STEAM home 3; FLIP; TOTAL down 4; TODAY spr +3; TODAY tot -1 |
 | Justice Lions @ Utah Valley Wolverines | Mon 12-21 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Lipscomb Bisons @ Austin Peay Governors | Mon 12-21 08:00 PM | +5.5 → +5.5 → +5.5 | 160.5 → 161.5 → 160.5 | +181 → +188 | -221 → -230 | TODAY tot -1 |
+| Lipscomb Bisons @ Austin Peay Governors | Mon 12-21 08:00 PM | +5.5 → +5.5 → +4.5 | 160.5 → 161.5 → 160.5 | +181 → +170 | -221 → -208 | TODAY spr -1; TODAY tot -1 |
 | The Citadel Bulldogs @ North Carolina Tar Heels | Mon 12-21 08:00 PM | +27.5 → +27.5 → +26.5 | 152.5 → 150.5 → 151.5 | +3500 → +2500 | -10000 → -6800 | TODAY spr -1; TODAY tot +1 |
 | Lindenwood Lions @ Kansas State Wildcats | Mon 12-21 08:00 PM | +18.5 → +17.5 → +18.5 | 155.5 → 152.5 → 152.5 | +1380 → +1300 | -2400 → -2200 | TOTAL down 3; TODAY spr +1 |
 | Nelson American Indian Warriors @ New Mexico State Aggies | Mon 12-21 08:30 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Northern Illinois Huskies @ Arizona Wildcats | Mon 12-21 09:00 PM | +28.5 → +26.5 → +25.5 | 150.5 → 151.5 → 152.5 | +3500 → +2600 | -10000 → -7300 | STEAM away 3; TOTAL up 2; TODAY spr -1; TODAY tot +1 |
-| Kent State Golden Flashes @ UTEP Miners | Mon 12-21 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Kent State Golden Flashes @ UTEP Miners | Mon 12-21 09:00 PM | +3.5 → - → +3.5 | 140.5 → - → 140.5 | +141 → +136 | -171 → -165 | - |
 | Belmont Bruins @ Illinois State Redbirds | Mon 12-21 09:00 PM | +7.5 → +7.5 → +7.5 | 138.5 → 139.5 → 140.5 | +242 → +281 | -301 → -352 | TOTAL up 2; TODAY tot +1 |
 | Providence (MT) Argonauts @ Montana Grizzlies | Mon 12-21 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Saint Mary of the Woods Pomeroys @ Southeast Missouri State Redhawks | Tue 12-22 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
