@@ -1,21 +1,4 @@
 pulled_et,away,home,matchup_url,page_teams,away_proj,home_proj,vegas_away,vegas_home,proj_home_margin,proj_total,status,vegas_home_margin,vegas_total
-2026-12-20T15:29-05:00,Kansas,Ohio St,https://www.teamrankings.com/ncaa-basketball/matchup/jayhawks-buckeyes-2026-12-19,KU / OSU,82.1,77.3,83.0,77.5,-4.8,159.4,ok,-5.5,160.5
-2026-12-20T15:29-05:00,Providence,Syracuse,https://www.teamrankings.com/ncaa-basketball/matchup/friars-orange-2026-12-19,PROV / SYR,72.6,68.8,73.5,69.0,-3.8,141.4,ok,-4.5,142.5
-2026-12-20T15:29-05:00,Seton Hall,Georgetown,https://www.teamrankings.com/ncaa-basketball/matchup/pirates-hoyas-2026-12-19,HALL / GTWN,69.3,72.2,70.0,72.5,2.9,141.5,ok,2.5,142.5
-2026-12-20T15:29-05:00,South Carolina,Maryland,https://www.teamrankings.com/ncaa-basketball/matchup/gamecocks-terrapins-2026-12-19,SCAR / MD,67.8,72.5,68.5,73.0,4.7,140.3,ok,4.5,141.5
-2026-12-20T15:29-05:00,North Carolina,Kentucky,https://www.teamrankings.com/ncaa-basketball/matchup/tar-heels-wildcats-2026-12-19,UNC / UK,74.4,75.6,75.0,76.5,1.2,150.0,ok,1.5,151.5
-2026-12-20T15:29-05:00,VCU,Mississippi St,https://www.teamrankings.com/ncaa-basketball/matchup/rams-bulldogs-2026-12-19,VCU / MSST,73.6,72.7,74.5,73.0,-0.9,146.3,ok,-1.5,147.5
-2026-12-20T15:29-05:00,West Virginia,Wake Forest,https://www.teamrankings.com/ncaa-basketball/matchup/mountaineers-demon-deacons-2026-12-19,WVU / WAKE,73.4,67.2,74.5,68.0,-6.2,140.6,ok,-6.5,142.5
-2026-12-20T15:29-05:00,Wisconsin,Auburn,https://www.teamrankings.com/ncaa-basketball/matchup/badgers-tigers-2026-12-19,WIS / AUB,68.3,74.1,69.0,75.5,5.8,142.4,ok,6.5,144.5
-2026-12-20T15:29-05:00,Virginia Tech,UCF,https://www.teamrankings.com/ncaa-basketball/matchup/hokies-knights-2026-12-19,VT / UCF,76.6,73.9,77.5,75.0,-2.7,150.5,ok,-2.5,152.5
-2026-12-20T15:29-05:00,Gonzaga,Michigan St,https://www.teamrankings.com/ncaa-basketball/matchup/bulldogs-spartans-2026-12-19,GONZ / MSU,73.8,75.0,76.0,74.5,1.2,148.8,ok,-1.5,150.5
-2026-12-20T15:29-05:00,Colorado,Purdue,https://www.teamrankings.com/ncaa-basketball/matchup/buffaloes-boilermakers-2026-12-19,COLO / PUR,64.3,71.4,66.5,73.0,7.1,135.7,ok,6.5,139.5
-2026-12-20T15:29-05:00,Arkansas,Arizona,https://www.teamrankings.com/ncaa-basketball/matchup/razorbacks-wildcats-2026-12-19,ARK / ARIZ,75.4,82.1,76.0,82.5,6.7,157.5,ok,6.5,158.5
-2026-12-20T15:29-05:00,Xavier,Marquette,https://www.teamrankings.com/ncaa-basketball/matchup/musketeers-golden-eagles-2026-12-19,XAV / MARQ,70.0,76.7,70.5,77.0,6.7,146.7,ok,6.5,147.5
-2026-12-20T15:29-05:00,NC State,Mississippi,https://www.teamrankings.com/ncaa-basketball/matchup/wolfpack-rebels-2026-12-19,NCST / MISS,67.9,74.2,69.0,74.5,6.3,142.1,ok,5.5,143.5
-2026-12-20T15:29-05:00,Villanova,Creighton,https://www.teamrankings.com/ncaa-basketball/matchup/wildcats-bluejays-2026-12-19,VILL / CREI,72.1,77.6,71.5,77.0,5.5,149.7,ok,5.5,148.5
-2026-12-20T15:29-05:00,DePaul,St John's,https://www.teamrankings.com/ncaa-basketball/matchup/blue-demons-red-storm-2026-12-19,DEP / SJU,67.3,79.1,67.5,79.0,11.8,146.4,ok,11.5,146.5
-2026-12-20T15:29-05:00,Clemson,Cincinnati,https://www.teamrankings.com/ncaa-basketball/matchup/tigers-bearcats-2026-12-19,CLEM / CIN,65.7,73.8,66.5,74.0,8.1,139.5,ok,7.5,140.5
-2026-12-20T15:29-05:00,Utah St,Tulsa,https://www.teamrankings.com/ncaa-basketball/matchup/aggies-golden-hurricane-2026-12-19,USU / TLSA,82.2,71.0,82.5,71.0,-11.2,153.2,ok,-11.5,153.5
-2026-12-20T15:29-05:00,Baylor,Washington,https://www.teamrankings.com/ncaa-basketball/matchup/bears-huskies-2026-12-19,BAY / WASH,77.3,70.1,78.0,70.5,-7.2,147.4,ok,-7.5,148.5
-2026-12-20T15:29-05:00,BYU,San Diego St,https://www.teamrankings.com/ncaa-basketball/matchup/cougars-aztecs-2026-12-19,BYU / SDSU,82.1,75.9,82.0,75.5,-6.2,158.0,ok,-6.5,157.5
+2026-12-21T15:29-05:00,Houston,Florida St,https://www.teamrankings.com/ncaa-basketball/matchup/cougars-seminoles-2026-12-20,HOU / FSU,79.8,67.5,80.0,67.5,-12.3,147.3,ok,-12.5,147.5
+2026-12-21T15:29-05:00,Virginia,UConn,https://www.teamrankings.com/ncaa-basketball/matchup/cavaliers-huskies-2026-12-20,UVA / CONN,68.2,72.8,69.0,72.5,4.6,141.0,ok,3.5,141.5
+2026-12-21T15:29-05:00,Illinois,Missouri,https://www.teamrankings.com/ncaa-basketball/matchup/fighting-illini-tigers-2026-12-20,ILL / MIZZ,93.8,74.9,94.2,74.8,-18.9,168.7,ok,-19.4,169.0
