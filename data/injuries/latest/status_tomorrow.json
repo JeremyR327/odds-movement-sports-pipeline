@@ -1,16 +1,20 @@
 {
- "pulled_et": "2026-12-19 22:41",
- "date": "2026-12-20",
- "games": 33,
+ "pulled_et": "2026-12-20 22:41",
+ "date": "2026-12-21",
+ "games": 50,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
  "rows_read": 170,
  "slate_teams_not_found": [
-  "Southern"
+  "South Carolina Upstate",
+  "Miami",
+  "SE Louisiana"
  ],
  "slate_teams_mismatch": [
-  "Florida State"
+  "UAB",
+  "Michigan",
+  "Green Bay"
  ],
  "unknown_headings": [
   "Jaguars",

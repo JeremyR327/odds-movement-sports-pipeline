@@ -1,7 +1,7 @@
-# CBB model brief — 2026-12-20 (pulled 19:44 ET)
+# CBB model brief — 2026-12-20 (pulled 22:41 ET)
 
 All numbers are the HOME team's margin (+ = home favored). Edge = fair minus current line; Model flags (Tier 2-3 only): EDGE = edge 3.0-5 pts, CHECK = 5+ (verify names/rosters first). Fair = market weight x opener + the rest x model consensus. MKT = market read from the DraftKings line path + DK splits (RLM, or sharp money with a same-way move); TOTAL = market read on the total (RLM, or sharp money with a same-way move of 1+); FADE = home favorite of 7+ (tracked, not a model call).
-Sources: espn ok 37 games · espn_lines 3/3 priced games have ESPN's DraftKings opener · torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams · tr ok 365 teams (2026-12-20 1529) · bpi ok 365 teams · DK splits ok 20 games, pulled 19:44
+Sources: espn ok 37 games · espn_lines 0/0 priced games have ESPN's DraftKings opener · torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams · tr ok 365 teams (2026-12-20 1529) · bpi ok 365 teams · DK splits ok 34 games, pulled 22:41
 
 ## Bets (pilot: $5 each, max 5 a day)
 
@@ -9,9 +9,7 @@ Sharp-money plays only, best first. Bet the better of FanDuel and Novig if it's 
 
 | Game (ET) | Bet (DK number now) | Best other book | Skip at | Why |
 |---|---|---|---|---|
-| Howard @ UTEP 9:00 PM | **Howard +6.5** | FanDuel +6.5 | Howard +5.5 or worse | line moved toward Howard even though most bettors are on the other side |
-| UC Irvine @ Hawai'i 10:00 PM | **Hawai'i -1.5** | FanDuel -1.5 | Hawai'i -2.5 or worse | line moved toward Hawai'i even though most bettors are on the other side |
-| Nevada @ Loyola Chicago 8:30 PM | **Loyola Chicago +6.5** | FanDuel +6.5 | Loyola Chicago +5.5 or worse | line moved toward Loyola Chicago even though most bettors are on the other side |
+| no qualifying plays this pull | | | | |
 
 ## Tier 1 market board (both teams top-100: read the market, not the models)
 
@@ -27,15 +25,11 @@ Books: ok 49 games, pulled 19:44 · Context: ok 979 box scores in view (0 fetche
 
 | Game (ET) | Tier | Open→now (DK) | PIN / FD / NOV | DK h/b | Flags |
 |---|---|---|---|---|---|
-| Nevada @ Loyola Chicago 8:30 PM | 2 | -8.5→-6.5 | -6.5 / -6.5 / -6.5 | 73/73 | ROT Nevada: Peyton White 7 min (avg 24) 12-18 |
-| Howard @ UTEP 9:00 PM | 2 | +7.5→+6.5 | +6.5 / +6.5 / +6.5 | 14/19 | ROT Howard: Alex Cotton DNP (avg 24) 12-17 |
+| no context flags this pull | | | | | |
 
 ## All games (flags first)
 
 | Game (ET) | Site | Tier | Line src | Open→now | Total open→now | Torvik | TR | BPI | Cons | Fair | Edge | To model | DK h/b | Flag | MKT | TOTAL | FADE |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| UC Irvine @ Hawai'i 10:00 PM | H | 2 | ESPN/DraftKings open+now | -1.5→+1.5 | 140.5→140.5 | -1.8 | -1.5 | -1.7 | -1.7 | -1.6 | -3.1 | no | 89/65 | EDGE UC Irvine 3.1 · line moved away | RLM Hawai'i (-1.5→+1.5) | FAST | — |
-| Nevada @ Loyola Chicago 8:30 PM | N | 2 | ESPN/DraftKings open+now | -8.5→-6.5 | 142.5→141.5 | -2.7 | -6.9 | -6.7 | -6.0 | -7.2 | -0.7 | yes | 73/73 | — | RLM Loyola Chicago (-8.5→-6.5) | TOTAL-MKT RLM Under (142.5→141.5, 24% of bets) + SHARP Under +49 | — |
-| Howard @ UTEP 9:00 PM | H | 2 | ESPN/DraftKings open+now | +7.5→+6.5 | 141.5→141.5 | +6.2 | +4.4 | +4.9 | +5.0 | +6.2 | -0.3 | yes | 14/19 | — | RLM Howard (+7.5→+6.5) | — | — |
 
 0 games had no line yet; they are in slate.csv only.

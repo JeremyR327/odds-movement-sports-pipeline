@@ -1,5 +1,45 @@
 {
- "pulled_et": "2026-12-20 17:44",
+ "pulled_et": "2026-12-20 22:41",
  "date": "2026-12-21",
- "error": "no slate for this date"
+ "games_on_slate": 50,
+ "articles": 67,
+ "games_with_articles": 33,
+ "sites": {
+  "Pick Dawgz": {
+   "state": "ok",
+   "items": 61,
+   "matched": 10
+  },
+  "Sports Gambling Podcast": {
+   "state": "ok",
+   "items": 20,
+   "matched": 0
+  },
+  "DK Network": {
+   "state": "ok",
+   "items": 80,
+   "matched": 0
+  },
+  "Predictem": {
+   "state": "ok",
+   "items": 15,
+   "matched": 0
+  },
+  "Bang the Book": {
+   "state": "error: HTTPError HTTP Error 415: Unsupported Media Type",
+   "items": 0,
+   "matched": 0
+  },
+  "YouWager": {
+   "state": "ok",
+   "items": 131,
+   "matched": 57
+  },
+  "RotoWire": {
+   "state": "ok",
+   "items": 5,
+   "matched": 0
+  }
+ },
+ "injuries": "ok"
 }

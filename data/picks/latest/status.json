@@ -1,45 +1,5 @@
 {
- "pulled_et": "2026-12-20 17:44",
+ "pulled_et": "2026-12-20 22:41",
  "date": "2026-12-20",
- "games_on_slate": 8,
- "articles": 119,
- "games_with_articles": 33,
- "sites": {
-  "Pick Dawgz": {
-   "state": "ok",
-   "items": 64,
-   "matched": 7
-  },
-  "Sports Gambling Podcast": {
-   "state": "ok",
-   "items": 18,
-   "matched": 2
-  },
-  "DK Network": {
-   "state": "ok",
-   "items": 80,
-   "matched": 0
-  },
-  "Predictem": {
-   "state": "ok",
-   "items": 25,
-   "matched": 7
-  },
-  "Bang the Book": {
-   "state": "ok",
-   "items": 40,
-   "matched": 6
-  },
-  "YouWager": {
-   "state": "ok",
-   "items": 200,
-   "matched": 12
-  },
-  "RotoWire": {
-   "state": "ok",
-   "items": 5,
-   "matched": 1
-  }
- },
- "injuries": "ok"
+ "error": "no slate for this date"
 }
