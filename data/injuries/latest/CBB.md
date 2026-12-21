@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-21, pulled 2026-12-21 13:44 ET
+# College basketball injuries for 2026-12-21, pulled 2026-12-21 17:44 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,18 +6,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| North Florida @ Texas A&M 2:00 PM | none listed | Z. Clemence (F) **Questionable**, Undisclosed, Wed, Dec 16; P. Haggerty (G) **Out**, Undisclosed, Wed, Dec 16 |
-| App State @ Grambling 2:00 PM | none listed | none listed |
-| Merrimack @ Maine 2:00 PM | T. Brogna (F) **Questionable**, Undisclosed, Sat, Dec 5 | none listed |
-| Le Moyne @ Notre Dame 2:00 PM | none listed | T. Ahneman (C) **Out**, Wrist, Tue, Nov 10 |
-| UIC @ Missouri State 3:00 PM | none listed | none listed |
-| SIU Edwardsville @ Kansas City 3:00 PM | none listed | none listed |
-| UNC Asheville @ UAB 3:00 PM | none listed | count mismatch (page says 1, read 0) |
-| Eastern Kentucky @ Air Force 3:00 PM | none listed | none listed |
-| Detroit Mercy @ Michigan 4:00 PM | none listed | O. Goodman (F) **Questionable**, Ankle, Thu, Dec 10; M. Thiam (C) **Questionable**, Ankle, Mon, Dec 7 [count mismatch (page says 4, read 2)] |
-| Tulsa @ San Francisco 4:00 PM | none listed | none listed |
-| Milwaukee @ Vanderbilt 5:00 PM | none listed | G. Nesmith (G) **Out**, Ankle, Sun, Nov 1 |
-| Santa Clara @ Boise State 5:30 PM | none listed | none listed |
 | VMI @ Virginia Tech 6:00 PM | none listed | none listed |
 | California Baptist @ Purdue 6:00 PM | none listed | none listed |
 | Northern Arizona @ Iowa State 6:00 PM | none listed | C. Wiggins (G) **Out**, Achilles, Sun, Oct 18; K. Toure (G) **Out**, Shoulder, Thu, Aug 20 |
@@ -54,4 +42,3 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 | Kent State @ UTEP 9:00 PM | none listed | none listed |
 | Belmont @ Illinois State 9:00 PM | none listed | none listed |
 | Providence (MT) @ Montana 9:00 PM | not Division I / not matched | none listed |
-| Virginia Lynchburg @ East Carolina 4:00 PM | not Division I / not matched | none listed |

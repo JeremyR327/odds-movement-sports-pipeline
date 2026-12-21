@@ -1,7 +1,7 @@
 {
- "pulled_et": "2026-12-21 13:44",
+ "pulled_et": "2026-12-21 17:44",
  "date": "2026-12-21",
- "games": 49,
+ "games": 36,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
@@ -10,8 +10,6 @@
   "SE Louisiana"
  ],
  "slate_teams_mismatch": [
-  "UAB",
-  "Michigan",
   "Green Bay"
  ],
  "unknown_headings": [
