@@ -1,14 +1,12 @@
 {
- "pulled_et": "2026-12-21 10:41",
+ "pulled_et": "2026-12-21 13:44",
  "date": "2026-12-21",
- "games": 52,
+ "games": 49,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
  "rows_read": 170,
  "slate_teams_not_found": [
-  "South Carolina Upstate",
-  "Miami",
   "SE Louisiana"
  ],
  "slate_teams_mismatch": [

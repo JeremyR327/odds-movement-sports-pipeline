@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-21, pulled 2026-12-21 10:41 ET
+# College basketball injuries for 2026-12-21, pulled 2026-12-21 13:44 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,9 +6,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| LSU New Orleans @ Incarnate Word 12:00 PM | none listed | none listed |
-| South Carolina Upstate @ Miami 1:00 PM | not found | not found |
-| Kentucky Christian @ Morehead State 1:00 PM | not Division I / not matched | none listed |
 | North Florida @ Texas A&M 2:00 PM | none listed | Z. Clemence (F) **Questionable**, Undisclosed, Wed, Dec 16; P. Haggerty (G) **Out**, Undisclosed, Wed, Dec 16 |
 | App State @ Grambling 2:00 PM | none listed | none listed |
 | Merrimack @ Maine 2:00 PM | T. Brogna (F) **Questionable**, Undisclosed, Sat, Dec 5 | none listed |
