@@ -1,0 +1,14 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-21T15:29-05:00,401910159,Mon 12-21 07:00 PM,Philadelphia 76ers,Charlotte Hornets,PHI,CHA,DraftKings,-1.5,-1.5,-113.0,209.5,213.5,-119.0,-124.0,100.0,104.0,,20,30,-1.5,ok
+2026-12-21T15:29-05:00,401910160,Mon 12-21 07:00 PM,New York Knicks,Cleveland Cavaliers,NY,CLE,DraftKings,2.5,1.5,-110.0,219.5,218.5,120.0,102.0,-143.0,-121.0,,18,5,2.5,ok
+2026-12-21T15:29-05:00,401910161,Mon 12-21 07:00 PM,Sacramento Kings,Orlando Magic,SAC,ORL,DraftKings,10.5,11.5,-104.0,219.5,217.5,408.0,406.0,-540.0,-537.0,,23,19,10.5,ok
+2026-12-21T15:29-05:00,401910162,Mon 12-21 07:30 PM,Portland Trail Blazers,Brooklyn Nets,POR,BKN,DraftKings,-5.5,-9.5,-106.0,223.5,219.5,-207.0,-346.0,173.0,277.0,,22,17,-5.5,ok
+2026-12-21T15:29-05:00,401910163,Mon 12-21 07:30 PM,Chicago Bulls,Miami Heat,CHI,MIA,DraftKings,9.5,7.5,-106.0,235.5,235.5,272.0,228.0,-339.0,-279.0,,4,14,9.5,ok
+2026-12-21T15:29-05:00,401910164,Mon 12-21 08:00 PM,Phoenix Suns,Minnesota Timberwolves,PHX,MIN,DraftKings,8.5,8.5,-106.0,223.5,221.5,254.0,272.0,-315.0,-338.0,,21,16,8.5,ok
+2026-12-21T15:29-05:00,401910165,Mon 12-21 08:00 PM,Memphis Grizzlies,New Orleans Pelicans,MEM,NO,DraftKings,-3.5,-4.5,-112.0,229.5,226.5,-150.0,-185.0,126.0,155.0,,29,3,-3.5,ok
+2026-12-21T15:29-05:00,401910166,Mon 12-21 08:00 PM,Milwaukee Bucks,San Antonio Spurs,MIL,SA,DraftKings,15.5,10.5,-105.0,226.5,224.5,557.0,360.0,-800.0,-467.0,,15,24,15.5,ok
+2026-12-21T15:29-05:00,401910167,Mon 12-21 10:00 PM,Indiana Pacers,Los Angeles Lakers,IND,LAL,DraftKings,10.5,10.5,-116.0,228.5,230.5,317.0,319.0,-402.0,-406.0,,11,13,10.5,ok
+2026-12-21T15:29-05:00,401910168,Mon 12-21 10:30 PM,Denver Nuggets,LA Clippers,DEN,LAC,DraftKings,-8.5,-10.5,-105.0,228.5,234.5,-353.0,-407.0,282.0,320.0,,7,12,-8.5,ok
+2026-12-21T15:29-05:00,401910169,Tue 12-22 07:00 PM,Toronto Raptors,Washington Wizards,TOR,WSH,,,,,,,,,,,,28,27,,no_spread
+2026-12-21T15:29-05:00,401910170,Tue 12-22 08:00 PM,Detroit Pistons,Oklahoma City Thunder,DET,OKC,,,,,,,,,,,,8,25,,no_spread
+2026-12-21T15:29-05:00,401910171,Tue 12-22 10:30 PM,Dallas Mavericks,Golden State Warriors,DAL,GS,,,,,,,,,,,,6,9,,no_spread
