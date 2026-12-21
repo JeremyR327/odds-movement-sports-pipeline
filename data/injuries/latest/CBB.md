@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-21, pulled 2026-12-21 07:04 ET
+# College basketball injuries for 2026-12-21, pulled 2026-12-21 10:41 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -28,7 +28,7 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 | Texas Tech @ Duke 7:00 PM | D. Williams (F) **Questionable**, Illness, Mon, Dec 14; B. Bagayoko (F) **Questionable**, Ankle, Mon, Dec 14; D. Atwell (G) **Questionable**, Knee, Sat, Dec 12; J. Toppin (F) **Out**, Knee, Mon, Oct 19 | M. Meyer (C) **Out**, Hip, Wed, Dec 16; P. Ngongba II (C) **Questionable**, Ankle, Mon, Dec 14 |
 | Florida A&M @ Florida 7:00 PM | none listed | B. Fland (G) **Out**, Shoulder, Wed, Nov 18 |
 | South Carolina State @ West Virginia 7:00 PM | none listed | F. Bizjack (G) **Questionable**, Knee, Sat, Dec 12; A. Jenkins (G) **Out**, Shoulder, Mon, Oct 19 |
-| Howard @ Omaha 7:00 PM | none listed | none listed |
+| Omaha @ Howard 7:00 PM | none listed | none listed |
 | Bucknell @ Hofstra 7:00 PM | none listed | none listed |
 | Quinnipiac @ Pepperdine 7:00 PM | none listed | none listed |
 | Cornell @ Monmouth 7:00 PM | none listed | none listed |
