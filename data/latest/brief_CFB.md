@@ -1,4 +1,4 @@
-# CFB lines — DraftKings via ESPN, pull 19:44 ET (first pull today 07:04 ET)
+# CFB lines — DraftKings via ESPN, pull 22:41 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
@@ -13,7 +13,7 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | UTSA Roadrunners @ Air Force Falcons (neutral) | Wed 12-23 05:30 PM | +7.5 → +9.5 → +10 | 53.5 → 54.5 → 54.5 | +225 → +280 | -278 → -355 | STEAM home 2.5 |
 | Stanford Cardinal @ Oregon State Beavers (neutral) | Wed 12-23 07:30 PM | +1.5 → +1.5 → +1.5 | 65.5 → 64.5 → 64.5 | +100 → +105 | -120 → -125 | - |
 | Liberty Flames @ New Mexico Lobos (neutral) | Wed 12-23 09:00 PM | -2.5 → -3 → -3 | 41.5 → 43.5 → 44.5 | -135 → -162 | +114 → +136 | KEY 3; TOTAL up 3; TODAY tot +1 |
-| Wyoming Cowboys @ Tulane Green Wave (neutral) | Thu 12-24 02:30 PM | -2.5 → -1.5 → -2.5 | 45.5 → 45.5 → 45.5 | -148 → -130 | +124 → +110 | TODAY spr -1 |
+| Wyoming Cowboys @ Tulane Green Wave (neutral) | Thu 12-24 02:30 PM | -2.5 → -1.5 → -1.5 | 45.5 → 45.5 → 45.5 | -148 → -125 | +124 → +105 | - |
 | San Diego State Aztecs @ UNLV Rebels (neutral) | Thu 12-24 07:00 PM | +1.5 → +2.5 → +2.5 | 51.5 → 51.5 → 51.5 | +114 → +110 | -135 → -130 | - |
 | Virginia Cavaliers @ Northwestern Wildcats (neutral) | Sat 12-26 12:00 PM | +1.5 → +2.5 → +2.5 | 42.5 → 43.5 → 43.5 | -110 → +120 | -110 → -142 | - |
 | James Madison Dukes @ Pittsburgh Panthers (neutral) | Sat 12-26 02:00 PM | -2.5 → -5.5 → -5.5 | 53.5 → 51.5 → 51.5 | -135 → -205 | +114 → +170 | STEAM away 3; KEY 3; TOTAL down 2 |

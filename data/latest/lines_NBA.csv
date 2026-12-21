@@ -128,3 +128,13 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2026-12-20T19:44-05:00,401910166,Mon 12-21 08:00 PM,Milwaukee Bucks,San Antonio Spurs,MIL,SA,,,,,,,,,,,,15,24,,no_spread
 2026-12-20T19:44-05:00,401910167,Mon 12-21 10:00 PM,Indiana Pacers,Los Angeles Lakers,IND,LAL,,,,,,,,,,,,11,13,,no_spread
 2026-12-20T19:44-05:00,401910168,Mon 12-21 10:30 PM,Denver Nuggets,LA Clippers,DEN,LAC,,,,,,,,,,,,7,12,,no_spread
+2026-12-20T22:41-05:00,401910159,Mon 12-21 07:00 PM,Philadelphia 76ers,Charlotte Hornets,PHI,CHA,DraftKings,-1.5,-1.5,100.0,209.5,211.5,-119.0,-109.0,100.0,-109.0,,20,30,-1.5,ok
+2026-12-20T22:41-05:00,401910160,Mon 12-21 07:00 PM,New York Knicks,Cleveland Cavaliers,NY,CLE,DraftKings,2.5,2.5,-115.0,219.5,219.5,120.0,109.0,-143.0,-128.0,,18,5,2.5,ok
+2026-12-20T22:41-05:00,401910161,Mon 12-21 07:00 PM,Sacramento Kings,Orlando Magic,SAC,ORL,,,,,,,,,,,,23,19,,no_spread
+2026-12-20T22:41-05:00,401910162,Mon 12-21 07:30 PM,Portland Trail Blazers,Brooklyn Nets,POR,BKN,,,,,,,,,,,,22,17,,no_spread
+2026-12-20T22:41-05:00,401910163,Mon 12-21 07:30 PM,Chicago Bulls,Miami Heat,CHI,MIA,DraftKings,9.5,8.5,-108.0,235.5,235.5,272.0,258.0,-339.0,-320.0,,4,14,9.5,ok
+2026-12-20T22:41-05:00,401910164,Mon 12-21 08:00 PM,Phoenix Suns,Minnesota Timberwolves,PHX,MIN,DraftKings,8.5,8.5,-111.0,223.5,223.5,254.0,254.0,-315.0,-315.0,,21,16,8.5,ok
+2026-12-20T22:41-05:00,401910165,Mon 12-21 08:00 PM,Memphis Grizzlies,New Orleans Pelicans,MEM,NO,,,,,,,,,,,,29,3,,no_spread
+2026-12-20T22:41-05:00,401910166,Mon 12-21 08:00 PM,Milwaukee Bucks,San Antonio Spurs,MIL,SA,,,,,,,,,,,,15,24,,no_spread
+2026-12-20T22:41-05:00,401910167,Mon 12-21 10:00 PM,Indiana Pacers,Los Angeles Lakers,IND,LAL,DraftKings,10.5,10.5,-113.0,228.5,228.5,317.0,312.0,-402.0,-396.0,,11,13,10.5,ok
+2026-12-20T22:41-05:00,401910168,Mon 12-21 10:30 PM,Denver Nuggets,LA Clippers,DEN,LAC,,,,,,,,,,,,7,12,,no_spread
