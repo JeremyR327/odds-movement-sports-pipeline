@@ -1,11 +1,11 @@
-# NBA lines — DraftKings via ESPN, pull 07:04 ET (first pull today 07:04 ET)
+# NBA lines — DraftKings via ESPN, pull 09:09 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
 | Toronto Raptors @ Washington Wizards | Tue 12-22 07:00 PM | -1.5 → +1.5 → +1.5 | 218.5 → 221.5 → 221.5 | -114 → -105 | -104 → -112 | STEAM home 3; FLIP; TOTAL up 3 |
-| Detroit Pistons @ Oklahoma City Thunder | Tue 12-22 08:00 PM | -2.5 → +2.5 → +2.5 | 217.5 → 218.5 → 218.5 | -140 → +111 | +118 → -131 | STEAM home 5; FLIP |
+| Detroit Pistons @ Oklahoma City Thunder | Tue 12-22 08:00 PM | -2.5 → +2.5 → +1.5 | 217.5 → 218.5 → 218.5 | -140 → +103 | +118 → -122 | STEAM home 4; FLIP; TODAY spr -1 |
 | Dallas Mavericks @ Golden State Warriors | Tue 12-22 10:30 PM | +3.5 → +3.5 → +3.5 | 225.5 → 227.5 → 227.5 | +123 → +130 | -146 → -155 | TOTAL up 2 |
 | Detroit Pistons @ Atlanta Hawks | Wed 12-23 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Charlotte Hornets @ Orlando Magic | Wed 12-23 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
