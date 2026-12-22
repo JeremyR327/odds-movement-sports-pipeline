@@ -1,9 +1,9 @@
 {
-  "pulled_et": "2026-12-22T07:04-05:00",
+  "pulled_et": "2026-12-22T10:41-05:00",
   "source": "The Odds API",
   "books": "pinnacle,draftkings,fanduel,novig,betonlineag,lowvig,kalshi",
-  "credits_remaining": 186,
-  "credits_used": "314",
+  "credits_remaining": 184,
+  "credits_used": "316",
   "CBB_cost": "2",
-  "CBB": "ok 75 games; lag flags 16; books with lines: pin 48, dk 75, fd 74, nov 75, bol 75, lv 75, kal 74"
+  "CBB": "ok 75 games; lag flags 3; books with lines: pin 75, dk 75, fd 75, nov 75, bol 75, lv 75, kal 74"
 }
