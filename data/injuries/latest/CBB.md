@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-22, pulled 2026-12-22 13:44 ET
+# College basketball injuries for 2026-12-22, pulled 2026-12-22 17:44 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,22 +6,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| UT Martin @ Davidson 2:00 PM | not found | none listed |
-| Texas Southern @ Rice 2:00 PM | none listed | none listed |
-| Colgate @ Clemson 2:00 PM | A. Alekseyenko (F) **Questionable**, Undisclosed, Mon, Dec 7 | H. Huff (G) **Questionable**, Eligibility, Fri, Dec 11; H. Reynolds (G) **Out**, Lower Body, Thu, Nov 26; Z. Foster (G) **Out**, Knee, Mon, Oct 12; C. Welling (F) **Out**, Knee, Mon, Sep 14 |
-| Coppin State @ James Madison 3:00 PM | none listed | C. Reilly (G) **Questionable**, Undisclosed, Tue, Dec 15; K. Windham (G) **Questionable**, Undisclosed, Tue, Dec 15 |
-| Jackson State @ Louisiana Tech 3:00 PM | none listed | D. Bates (G) **Questionable**, Undisclosed, Tue, Dec 15; B. Dixon (G) **Questionable**, Undisclosed, Tue, Dec 15 |
-| North Dakota @ Colorado 3:00 PM | none listed | none listed |
-| UC Riverside @ UCLA 4:00 PM | none listed | J. Floyd (C) **Questionable**, Undisclosed, Sat, Dec 12; E. Freeny (G) **Out**, Undisclosed, Mon, Nov 30 |
-| Southern Miss @ Ole Miss 4:00 PM | none listed | not found |
-| Maryland Eastern Shore @ Liberty 4:00 PM | none listed | D. Claussen (F) **Out**, Knee, Fri, Nov 6 |
-| North Carolina Central @ South Carolina 4:00 PM | none listed | count mismatch (page says 1, read 0) |
-| Cal State Bakersfield @ San Diego 4:00 PM | none listed | none listed |
-| Mississippi Valley State @ Ohio State 4:00 PM | none listed | J. Pippen (G) **Questionable**, Illness, Mon, Dec 14 |
-| Stony Brook @ Brown 4:00 PM | none listed | none listed |
-| Presbyterian @ Wake Forest 4:00 PM | none listed | A. Dorn (C) **Questionable**, Undisclosed, Mon, Dec 14 |
-| Binghamton @ Syracuse 4:00 PM | none listed | A. Tobiason (G) **Questionable**, Undisclosed, Tue, Dec 15; G. Doty (G) **Out**, Knee, Tue, Dec 1 |
-| Portland @ Long Beach State 5:00 PM | none listed | none listed |
 | Louisiana @ LSU 6:00 PM | J. Harris (F) **Questionable**, Undisclosed, Tue, Dec 15; M. Cooper (G) **Questionable**, Undisclosed, Tue, Dec 15; I. Wilks (G) **Questionable**, Undisclosed, Tue, Dec 15; C. Bernard (G) **Questionable**, Undisclosed, Tue, Dec 15 | none listed |
 | Oakland @ Michigan State 6:00 PM | none listed | J. McCulloch (F) **Out**, Knee, Wed, Dec 2 |
 | Indiana State @ Kansas 6:00 PM | none listed | D. Parker Jr. (G) **Out**, Knee, Fri, Dec 4; M. Council Jr. (G) **Out**, Foot, Sun, Nov 8; G. Mordini (F) **Out**, Quadricep, Sun, Oct 18 |
