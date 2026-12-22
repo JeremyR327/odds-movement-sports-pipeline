@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-22, pulled 2026-12-22 10:41 ET
+# College basketball injuries for 2026-12-22, pulled 2026-12-22 13:44 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,13 +6,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| Western Kentucky @ Tulane 12:00 PM | none listed | none listed |
-| Coastal Carolina @ William & Mary 12:00 PM | none listed | none listed |
-| Charleston Southern @ IU Indianapolis 12:00 PM | none listed | not found |
-| Sacred Heart @ Kentucky 1:00 PM | none listed | O. N’Diaye (F) **Questionable**, Ankle, Tue, Dec 15; T. Noah (F) **Out**, Hamstring, Wed, Oct 21 |
-| Fairfield @ New Hampshire 1:00 PM | none listed | none listed |
-| Towson @ UCF 1:00 PM | none listed | I. Malone (F) **Out**, Knee, Mon, Nov 30 |
-| Alabama A&M @ NC State 1:00 PM | none listed | K. Evans (F) **Questionable**, Undisclosed, Thu, Dec 10 |
 | UT Martin @ Davidson 2:00 PM | not found | none listed |
 | Texas Southern @ Rice 2:00 PM | none listed | none listed |
 | Colgate @ Clemson 2:00 PM | A. Alekseyenko (F) **Questionable**, Undisclosed, Mon, Dec 7 | H. Huff (G) **Questionable**, Eligibility, Fri, Dec 11; H. Reynolds (G) **Out**, Lower Body, Thu, Nov 26; Z. Foster (G) **Out**, Knee, Mon, Oct 12; C. Welling (F) **Out**, Knee, Mon, Sep 14 |
