@@ -1,133 +1,107 @@
-# CBB lines — DraftKings via ESPN, pull 17:39 ET (first pull today 07:04 ET)
+# CBB lines — DraftKings via ESPN, pull 19:44 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| VMI Keydets @ Virginia Tech Hokies | Mon 12-21 06:00 PM | +24.5 → +26.5 → +27.5 | 146.5 → 148.5 → 148.5 | +3500 → +2900 | -10000 → -9100 | STEAM home 3; TOTAL up 2; TODAY spr +1 |
-| California Baptist Lancers @ Purdue Boilermakers | Mon 12-21 06:00 PM | +23.5 → +23.5 → +22.5 | 135.5 → 138.5 → 137.5 | +2700 → +2700 | -7700 → -9000 | TOTAL up 2; TODAY spr -1; TODAY tot -1 |
-| Northern Arizona Lumberjacks @ Iowa State Cyclones | Mon 12-21 06:00 PM | +28.5 → +28.5 → +27.5 | 137.5 → 137.5 → 137.5 | - → - | - → - | TODAY spr -1 |
-| Utah State Aggies @ George Washington Revolutionaries (neutral) | Mon 12-21 06:30 PM | -8.5 → -9.5 → -9.5 | 157.5 → 156.5 → 154.5 | -395 → -483 | +312 → +375 | TOTAL down 3; TODAY tot -2 |
-| Grace Christian Tigers @ Eastern Michigan Eagles | Mon 12-21 06:30 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Texas Tech Red Raiders @ Duke Blue Devils (neutral) | Mon 12-21 07:00 PM | +1.5 → +3.5 → +3.5 | 140.5 → 140.5 → 140.5 | +111 → +140 | -134 → -170 | STEAM home 2 |
-| Florida A&M Rattlers @ Florida Gators | Mon 12-21 07:00 PM | +47.5 → +48.5 → +48.5 | 147.5 → 147.5 → 147.5 | - → - | - → - | - |
-| South Carolina State Bulldogs @ West Virginia Mountaineers | Mon 12-21 07:00 PM | +35.5 → +36.5 → +34.5 | 138.5 → 136.5 → 137.5 | - → - | - → - | TODAY spr -2; TODAY tot +1 |
-| Omaha Mavericks @ Howard Bison (neutral) | Mon 12-21 07:00 PM | +3.5 → - → +3.5 | 142.5 → - → 142.5 | +143 → +143 | -174 → -174 | - |
-| Reinhardt Eagles @ Kennesaw State Owls | Mon 12-21 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Bucknell Bison @ Hofstra Pride | Mon 12-21 07:00 PM | +7.5 → +6.5 → +6.5 | 132.5 → 131.5 → 130.5 | +214 → +238 | -264 → -295 | TOTAL down 2; TODAY tot -1 |
-| Quinnipiac Bobcats @ Pepperdine Waves | Mon 12-21 07:00 PM | +15.5 → +14.5 → +14.5 | 143.5 → 145.5 → 147.5 | +960 → +850 | -1460 → -1260 | TOTAL up 4; TODAY tot +2 |
-| Cornell Big Red @ Monmouth Hawks | Mon 12-21 07:00 PM | -1.5 → -1.5 → +1.5 | 156.5 → 156.5 → 156.5 | -115 → -105 | -105 → -115 | STEAM home 3; FLIP; TODAY spr +3 |
-| Bradley Braves @ Northern Iowa Panthers | Mon 12-21 07:00 PM | +5.5 → +4.5 → +3.5 | 136.5 → 137.5 → 138.5 | +160 → +155 | -195 → -188 | STEAM away 2; TOTAL up 2; TODAY spr -1; TODAY tot +1 |
-| West Florida Argonauts @ North Alabama Lions | Mon 12-21 07:00 PM | +4.5 → +4.5 → +3.5 | 146.5 → 146.5 → 144.5 | +157 → +132 | -191 → -159 | TOTAL down 2; TODAY spr -1; TODAY tot -2 |
-| Tarleton State Texans @ Stetson Hatters | Mon 12-21 07:00 PM | -1.5 → -1.5 → +1.5 | 146.5 → 147.5 → 147.5 | -119 → -101 | -101 → -120 | STEAM home 3; FLIP; TODAY spr +3 |
-| Loyola Maryland Greyhounds @ High Point Panthers | Mon 12-21 07:00 PM | +31.5 → +31.5 → +29.5 | 144.5 → 147.5 → 148.5 | - → - | - → - | STEAM away 2; TOTAL up 4; TODAY spr -2; TODAY tot +1 |
-| Jacksonville State Gamecocks @ Wichita State Shockers | Mon 12-21 07:00 PM | +15.5 → +16.5 → +15.5 | 143.5 → 143.5 → 144.5 | +1360 → +980 | -2400 → -1520 | TODAY spr -1; TODAY tot +1 |
-| Abilene Christian Wildcats @ Florida Gulf Coast Eagles | Mon 12-21 07:00 PM | +5.5 → +4.5 → +4.5 | 149.5 → 150.5 → 149.5 | +186 → +164 | -227 → -199 | TODAY tot -1 |
-| Queens University Royals @ West Georgia Wolves | Mon 12-21 07:00 PM | -8.5 → -6.5 → -6.5 | 165.5 → 164.5 → 163.5 | -286 → -268 | +231 → +217 | STEAM home 2; TOTAL down 2; TODAY tot -1 |
-| Lafayette Leopards @ Richmond Spiders | Mon 12-21 07:00 PM | +13.5 → +13.5 → +13.5 | 146.5 → 147.5 → 146.5 | +670 → +690 | -940 → -980 | TODAY tot -1 |
-| Cleveland State Vikings @ Pittsburgh Panthers | Mon 12-21 07:00 PM | +25.5 → +25.5 → +25.5 | 149.5 → 148.5 → 149.5 | +3200 → +2600 | -10000 → -7300 | TODAY tot +1 |
-| Alabama Crimson Tide @ Iowa Hawkeyes (neutral) | Mon 12-21 07:00 PM | -2.5 → -1.5 → -1.5 | 154.5 → 155.5 → 154.5 | -160 → -134 | +132 → +111 | TODAY tot -1 |
-| Lamar Cardinals @ UT Rio Grande Valley Vaqueros | Mon 12-21 07:30 PM | +2.5 → +2.5 → +1.5 | 157.5 → 154.5 → 154.5 | +116 → +106 | -141 → -127 | TOTAL down 3; TODAY spr -1 |
-| McNeese Cowboys @ East Texas A&M Lions | Mon 12-21 07:30 PM | -10.5 → -10.5 → -11.5 | 145.5 → 148.5 → 149.5 | -562 → -593 | +429 → +450 | TOTAL up 4; TODAY spr -1; TODAY tot +1 |
-| SE Louisiana Lions @ Northwestern State Demons | Mon 12-21 07:30 PM | +2.5 → +2.5 → +3.5 | 135.5 → 133.5 → 133.5 | +114 → +130 | -138 → -158 | TOTAL down 2; TODAY spr +1 |
 | Prairie View A&M Panthers @ Texas Longhorns | Mon 12-21 08:00 PM | +39.5 → +38.5 → +39.5 | 149.5 → 149.5 → 149.5 | - → - | - → - | TODAY spr +1 |
 | Wright State-Lake Lakers @ Southern Indiana Screaming Eagles | Mon 12-21 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| New Mexico Lobos @ Oregon State Beavers (neutral) | Mon 12-21 08:00 PM | -1.5 → -1.5 → -1.5 | 167.5 → 166.5 → 165.5 | -120 → -127 | +100 → +105 | TOTAL down 2; TODAY tot -1 |
-| Green Bay Phoenix @ South Dakota State Jackrabbits | Mon 12-21 08:00 PM | +8.5 → +5.5 → +4.5 | 143.5 → 145.5 → 144.5 | +232 → +185 | -287 → -227 | STEAM away 4; TODAY spr -1; TODAY tot -1 |
-| Stephen F. Austin Lumberjacks @ Texas A&M-Corpus Christi Islanders | Mon 12-21 08:00 PM | -1.5 → -1.5 → +1.5 | 146.5 → 143.5 → 142.5 | -116 → -110 | -104 → -110 | STEAM home 3; FLIP; TOTAL down 4; TODAY spr +3; TODAY tot -1 |
+| New Mexico Lobos @ Oregon State Beavers (neutral) | Mon 12-21 08:00 PM | -1.5 → -1.5 → -2.5 | 167.5 → 166.5 → 165.5 | -120 → -143 | +100 → +118 | TOTAL down 2; TODAY spr -1; TODAY tot -1 |
+| Green Bay Phoenix @ South Dakota State Jackrabbits | Mon 12-21 08:00 PM | +8.5 → +5.5 → +5.5 | 143.5 → 145.5 → 145.5 | +232 → +194 | -287 → -238 | STEAM away 3; TOTAL up 2 |
+| Stephen F. Austin Lumberjacks @ Texas A&M-Corpus Christi Islanders | Mon 12-21 08:00 PM | -1.5 → -1.5 → +1.5 | 146.5 → 143.5 → 144.5 | -116 → -110 | -104 → -110 | STEAM home 3; FLIP; TOTAL down 2; TODAY spr +3; TODAY tot +1 |
 | Justice Lions @ Utah Valley Wolverines | Mon 12-21 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Lipscomb Bisons @ Austin Peay Governors | Mon 12-21 08:00 PM | +5.5 → +5.5 → +4.5 | 160.5 → 161.5 → 160.5 | +181 → +170 | -221 → -208 | TODAY spr -1; TODAY tot -1 |
-| The Citadel Bulldogs @ North Carolina Tar Heels | Mon 12-21 08:00 PM | +27.5 → +27.5 → +26.5 | 152.5 → 150.5 → 151.5 | +3500 → +2500 | -10000 → -6800 | TODAY spr -1; TODAY tot +1 |
+| Lipscomb Bisons @ Austin Peay Governors | Mon 12-21 08:00 PM | +5.5 → +5.5 → +4.5 | 160.5 → 161.5 → 163.5 | +181 → +170 | -221 → -208 | TOTAL up 3; TODAY spr -1; TODAY tot +2 |
+| The Citadel Bulldogs @ North Carolina Tar Heels | Mon 12-21 08:00 PM | +27.5 → +27.5 → +25.5 | 152.5 → 150.5 → 151.5 | +3500 → +2500 | -10000 → -6800 | STEAM away 2; TODAY spr -2; TODAY tot +1 |
 | Lindenwood Lions @ Kansas State Wildcats | Mon 12-21 08:00 PM | +18.5 → +17.5 → +18.5 | 155.5 → 152.5 → 152.5 | +1380 → +1300 | -2400 → -2200 | TOTAL down 3; TODAY spr +1 |
 | Nelson American Indian Warriors @ New Mexico State Aggies | Mon 12-21 08:30 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Northern Illinois Huskies @ Arizona Wildcats | Mon 12-21 09:00 PM | +28.5 → +26.5 → +25.5 | 150.5 → 151.5 → 152.5 | +3500 → +2600 | -10000 → -7300 | STEAM away 3; TOTAL up 2; TODAY spr -1; TODAY tot +1 |
+| Northern Illinois Huskies @ Arizona Wildcats | Mon 12-21 09:00 PM | +28.5 → +26.5 → +25.5 | 150.5 → 151.5 → 151.5 | +3500 → +2600 | -10000 → -7300 | STEAM away 3; TODAY spr -1 |
 | Kent State Golden Flashes @ UTEP Miners | Mon 12-21 09:00 PM | +3.5 → - → +3.5 | 140.5 → - → 140.5 | +141 → +136 | -171 → -165 | - |
 | Belmont Bruins @ Illinois State Redbirds | Mon 12-21 09:00 PM | +7.5 → +7.5 → +7.5 | 138.5 → 139.5 → 140.5 | +242 → +281 | -301 → -352 | TOTAL up 2; TODAY tot +1 |
 | Providence (MT) Argonauts @ Montana Grizzlies | Mon 12-21 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Saint Mary of the Woods Pomeroys @ Southeast Missouri State Redhawks | Tue 12-22 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Western Kentucky Hilltoppers @ Tulane Green Wave (neutral) | Tue 12-22 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Coastal Carolina Chanticleers @ William & Mary Tribe | Tue 12-22 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Western Kentucky Hilltoppers @ Tulane Green Wave (neutral) | Tue 12-22 12:00 PM | -9.5 → - → -9.5 | 151.5 → - → 151.5 | - → - | - → - | - |
+| Coastal Carolina Chanticleers @ William & Mary Tribe | Tue 12-22 12:00 PM | +7.5 → - → +7.5 | 158.5 → - → 158.5 | - → - | - → - | - |
 | Charleston Southern Buccaneers @ IU Indianapolis Jaguars | Tue 12-22 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Huston Tillotson Rams @ UTSA Roadrunners | Tue 12-22 01:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Kean Cougars @ Saint Peter's Peacocks | Tue 12-22 01:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Apprentice School Builders @ Old Dominion Monarchs | Tue 12-22 01:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Coastal Georgia Mariner @ Georgia State Panthers | Tue 12-22 01:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Fairfield Stags @ New Hampshire Wildcats | Tue 12-22 01:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Sacred Heart Pioneers @ Kentucky Wildcats | Tue 12-22 01:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Towson Tigers @ UCF Knights | Tue 12-22 01:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Sacred Heart Pioneers @ Kentucky Wildcats | Tue 12-22 01:00 PM | +29.5 → - → +29.5 | 155.5 → - → 155.5 | - → - | - → - | - |
+| Towson Tigers @ UCF Knights | Tue 12-22 01:00 PM | +9.5 → - → +9.5 | 143.5 → - → 143.5 | +361 → +361 | -464 → -464 | - |
 | Alabama A&M Bulldogs @ NC State Wolfpack | Tue 12-22 01:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Southwest Mustangs @ North Texas Mean Green | Tue 12-22 02:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| UT Martin Skyhawks @ Davidson Wildcats | Tue 12-22 02:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| UT Martin Skyhawks @ Davidson Wildcats | Tue 12-22 02:00 PM | +8.5 → - → +8.5 | 137.5 → - → 137.5 | - → - | - → - | - |
 | Texas Southern Tigers @ Rice Owls | Tue 12-22 02:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Colgate Raiders @ Clemson Tigers | Tue 12-22 02:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Colgate Raiders @ Clemson Tigers | Tue 12-22 02:00 PM | +13.5 → - → +13.5 | 134.5 → - → 134.5 | - → - | - → - | - |
 | Cornerstone CORNERSTNE @ Bowling Green Falcons | Tue 12-22 02:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | East West Phantoms @ Eastern Illinois Panthers | Tue 12-22 03:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Northwest University Eagles @ Montana State Bobcats | Tue 12-22 03:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Coppin State Eagles @ James Madison Dukes | Tue 12-22 03:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Jackson State Tigers @ Louisiana Tech Bulldogs | Tue 12-22 03:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Grace (CA) Talons @ Cal State Fullerton Titans | Tue 12-22 03:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| North Dakota Fighting Hawks @ Colorado Buffaloes | Tue 12-22 03:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| UC Riverside Highlanders @ UCLA Bruins | Tue 12-22 04:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Southern Miss Golden Eagles @ Ole Miss Rebels (neutral) | Tue 12-22 04:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| North Dakota Fighting Hawks @ Colorado Buffaloes | Tue 12-22 03:00 PM | +19.5 → - → +19.5 | 150.5 → - → 149.5 | - → - | - → - | - |
+| UC Riverside Highlanders @ UCLA Bruins | Tue 12-22 04:00 PM | +29.5 → - → +29.5 | 155.5 → - → 155.5 | +5100 → - | - → - | - |
+| Southern Miss Golden Eagles @ Ole Miss Rebels (neutral) | Tue 12-22 04:00 PM | +28.5 → - → +28.5 | 149.5 → - → 149.5 | - → - | - → - | - |
 | Maryland Eastern Shore Hawks @ Liberty Flames | Tue 12-22 04:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | North Carolina Central Eagles @ South Carolina Gamecocks | Tue 12-22 04:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Cal State Bakersfield Roadrunners @ San Diego Toreros | Tue 12-22 04:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Cal State Bakersfield Roadrunners @ San Diego Toreros | Tue 12-22 04:00 PM | +9.5 → - → +9.5 | 146.5 → - → 147.5 | - → - | -410 → -410 | - |
 | Mississippi Valley State Delta Devils @ Ohio State Buckeyes | Tue 12-22 04:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Stony Brook Seawolves @ Brown Bears | Tue 12-22 04:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Stony Brook Seawolves @ Brown Bears | Tue 12-22 04:00 PM | -5.5 → - → -5.5 | 138.5 → - → 138.5 | -230 → -230 | +188 → +188 | - |
 | Presbyterian Blue Hose @ Wake Forest Demon Deacons | Tue 12-22 04:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Binghamton Bearcats @ Syracuse Orange | Tue 12-22 04:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Portland Pilots @ Long Beach State Beach | Tue 12-22 05:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Oakland Golden Grizzlies @ Michigan State Spartans | Tue 12-22 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Louisiana Ragin' Cajuns @ LSU Tigers | Tue 12-22 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Indiana State Sycamores @ Kansas Jayhawks | Tue 12-22 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Portland Pilots @ Long Beach State Beach | Tue 12-22 05:00 PM | +1.5 → - → +1.5 | 148.5 → - → 148.5 | +106 → +106 | -128 → -128 | - |
+| Oakland Golden Grizzlies @ Michigan State Spartans | Tue 12-22 06:00 PM | +27.5 → - → +27.5 | 148.5 → - → 148.5 | - → - | - → - | - |
+| Louisiana Ragin' Cajuns @ LSU Tigers | Tue 12-22 06:00 PM | +28.5 → - → +28.5 | 139.5 → - → 139.5 | - → - | - → - | - |
+| Indiana State Sycamores @ Kansas Jayhawks | Tue 12-22 06:00 PM | +30.5 → - → +30.5 | 154.5 → - → 154.5 | - → - | - → - | - |
 | Norfolk State Spartans @ Drexel Dragons | Tue 12-22 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| North Carolina A&T Aggies @ Charlotte 49ers | Tue 12-22 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| North Carolina A&T Aggies @ Charlotte 49ers | Tue 12-22 06:00 PM | +16.5 → - → +16.5 | 142.5 → - → 142.5 | - → - | - → - | - |
 | Long Island University Sharks @ San Diego State Aztecs | Tue 12-22 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Northeastern Huskies @ California Golden Bears | Tue 12-22 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Wyoming Cowboys @ Loyola Marymount Lions | Tue 12-22 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Northeastern Huskies @ California Golden Bears | Tue 12-22 06:00 PM | +15.5 → - → +16.5 | 154.5 → - → 154.5 | +980 → +980 | -1520 → -1520 | - |
+| Wyoming Cowboys @ Loyola Marymount Lions | Tue 12-22 06:00 PM | -6.5 → - → -6.5 | 140.5 → - → 140.5 | -284 → -284 | +230 → +230 | - |
 | American University Eagles @ Pennsylvania Quakers | Tue 12-22 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Western Carolina Catamounts @ Wofford Terriers | Tue 12-22 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Buffalo Bulls @ Rhode Island Rams | Tue 12-22 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Western Carolina Catamounts @ Wofford Terriers | Tue 12-22 06:00 PM | +1.5 → - → -1.5 | 149.5 → - → 149.5 | -108 → -112 | -112 → -108 | STEAM away 3; FLIP |
+| Buffalo Bulls @ Rhode Island Rams | Tue 12-22 06:00 PM | +7.5 → - → +7.5 | 143.5 → - → 144.5 | +230 → +230 | -285 → -285 | - |
 | Bethune-Cookman Wildcats @ Florida State Seminoles | Tue 12-22 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Providence Friars @ Villanova Wildcats | Tue 12-22 06:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Providence Friars @ Villanova Wildcats | Tue 12-22 06:30 PM | +2.5 → - → +2.5 | 143.5 → - → 145.5 | +111 → +117 | -134 → -141 | TOTAL up 2 |
 | Fairleigh Dickinson Knights @ Indiana Hoosiers | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| UC Santa Barbara Gauchos @ Fresno State Bulldogs | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Temple Owls @ Princeton Tigers | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Southern Illinois Salukis @ Drake Bulldogs | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Marist Red Foxes @ Cincinnati Bearcats | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| UC Santa Barbara Gauchos @ Fresno State Bulldogs | Tue 12-22 07:00 PM | -6.5 → - → -7.5 | 143.5 → - → 143.5 | - → - | - → - | - |
+| Temple Owls @ Princeton Tigers | Tue 12-22 07:00 PM | +1.5 → - → +1.5 | 145.5 → - → 145.5 | -108 → -108 | -112 → -112 | - |
+| Southern Illinois Salukis @ Drake Bulldogs | Tue 12-22 07:00 PM | +4.5 → - → +3.5 | 144.5 → - → 146.5 | - → - | - → - | TOTAL up 2 |
+| Marist Red Foxes @ Cincinnati Bearcats | Tue 12-22 07:00 PM | +29.5 → - → +29.5 | 133.5 → - → 133.5 | - → - | - → - | - |
 | Elon Phoenix @ Radford Highlanders | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Longwood Lancers @ Georgia Tech Yellow Jackets | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Morgan State Bears @ VCU Rams | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Bryant Bulldogs @ George Mason Patriots | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| South Florida Bulls @ Charleston Cougars | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Saint Joseph's Hawks @ Penn State Nittany Lions (neutral) | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Samford Bulldogs @ Chattanooga Mocs | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Furman Paladins @ East Tennessee State Buccaneers | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Wright State Raiders @ Miami (OH) RedHawks | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Central Michigan Chippewas @ Arkansas Razorbacks | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| South Florida Bulls @ Charleston Cougars | Tue 12-22 07:00 PM | -1.5 → - → -2.5 | 172.5 → - → 172.5 | -133 → -133 | +111 → +111 | - |
+| Saint Joseph's Hawks @ Penn State Nittany Lions (neutral) | Tue 12-22 07:00 PM | -1.5 → - → -1.5 | 149.5 → - → 149.5 | -112 → -112 | -108 → -108 | - |
+| Samford Bulldogs @ Chattanooga Mocs | Tue 12-22 07:00 PM | +4.5 → - → +4.5 | 148.5 → - → 149.5 | - → - | - → - | - |
+| Furman Paladins @ East Tennessee State Buccaneers | Tue 12-22 07:00 PM | +1.5 → - → +1.5 | 145.5 → - → 146.5 | - → - | - → - | - |
+| Wright State Raiders @ Miami (OH) RedHawks | Tue 12-22 07:00 PM | +4.5 → - → +4.5 | 157.5 → - → 157.5 | - → - | - → - | - |
+| Central Michigan Chippewas @ Arkansas Razorbacks | Tue 12-22 07:00 PM | +29.5 → - → +29.5 | 155.5 → - → 154.5 | - → - | - → - | - |
 | Stonehill Skyhawks @ Boston College Eagles | Tue 12-22 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Mercer Bears @ Tennessee Tech Golden Eagles | Tue 12-22 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
-| UC San Diego Tritons @ San José State Spartans | Tue 12-22 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Mercer Bears @ Tennessee Tech Golden Eagles | Tue 12-22 07:30 PM | +11.5 → - → +10.5 | 179.5 → - → 179.5 | - → - | - → - | - |
+| UC San Diego Tritons @ San José State Spartans | Tue 12-22 07:30 PM | +8.5 → - → +7.5 | 151.5 → - → 150.5 | - → - | - → - | - |
 | Central Baptist Mustangs @ Oral Roberts Golden Eagles | Tue 12-22 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Purdue Fort Wayne Mastodons @ Wisconsin Badgers | Tue 12-22 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| St. Thomas Tommies @ Stanford Cardinal | Tue 12-22 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Purdue Fort Wayne Mastodons @ Wisconsin Badgers | Tue 12-22 08:00 PM | +26.5 → - → +26.5 | 141.5 → - → 141.5 | - → - | - → - | - |
+| St. Thomas Tommies @ Stanford Cardinal | Tue 12-22 08:00 PM | +11.5 → - → +10.5 | 143.5 → - → 143.5 | - → - | - → - | - |
 | Chicago State Cougars @ Missouri Tigers | Tue 12-22 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Houston Christian Huskies @ TCU Horned Frogs | Tue 12-22 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Little Rock Trojans @ Memphis Tigers | Tue 12-22 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Little Rock Trojans @ Memphis Tigers | Tue 12-22 08:00 PM | +16.5 → - → +15.5 | 160.5 → - → 161.5 | - → - | - → - | - |
 | UMBC Retrievers @ Grand Canyon Lopes | Tue 12-22 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Canisius Golden Griffins @ DePaul Blue Demons | Tue 12-22 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Canisius Golden Griffins @ DePaul Blue Demons | Tue 12-22 08:00 PM | +34.5 → - → +34.5 | 137.5 → - → 138.5 | - → - | - → - | - |
 | Crowley's Ridge Pioneers @ Arkansas State Red Wolves | Tue 12-22 08:30 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Lehigh Mountain Hawks @ Auburn Tigers | Tue 12-22 08:30 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Creighton Bluejays @ Xavier Musketeers | Tue 12-22 08:30 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Oklahoma Sooners @ SMU Mustangs | Tue 12-22 08:30 PM | - → - → - | - → - → - | - → - | - → - | - |
-| La Salle Explorers @ BYU Cougars | Tue 12-22 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Evansville Purple Aces @ Valparaiso Beacons | Tue 12-22 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Southern Utah Thunderbirds @ Utah Utes | Tue 12-22 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Harvard Crimson @ Saint Mary's Gaels | Tue 12-22 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Western Michigan Broncos @ USC Trojans | Tue 12-22 10:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Washington State Cougars @ Eastern Washington Eagles (neutral) | Tue 12-22 10:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| North Dakota State Bison @ Cal State Northridge Matadors | Tue 12-22 10:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Cal Poly Mustangs @ UNLV Rebels | Tue 12-22 10:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Pacific Tigers @ Sacramento State Hornets | Tue 12-22 10:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| UC Davis Aggies @ Seattle U Redhawks | Tue 12-22 10:00 PM | - → - → - | - → - → - | - → - | - → - | - |
+| Creighton Bluejays @ Xavier Musketeers | Tue 12-22 08:30 PM | +3.5 → - → +3.5 | 159.5 → - → 159.5 | +157 → +156 | -191 → -190 | - |
+| Oklahoma Sooners @ SMU Mustangs | Tue 12-22 08:30 PM | +2.5 → - → +2.5 | 147.5 → - → 148.5 | +129 → +129 | -156 → -156 | - |
+| La Salle Explorers @ BYU Cougars | Tue 12-22 09:00 PM | +27.5 → - → +27.5 | 160.5 → - → 160.5 | - → - | - → - | - |
+| Evansville Purple Aces @ Valparaiso Beacons | Tue 12-22 09:00 PM | +10.5 → - → +9.5 | 148.5 → - → 148.5 | - → - | - → - | - |
+| Southern Utah Thunderbirds @ Utah Utes | Tue 12-22 09:00 PM | +16.5 → - → +16.5 | 147.5 → - → 148.5 | +880 → - | -1340 → - | - |
+| Harvard Crimson @ Saint Mary's Gaels | Tue 12-22 09:00 PM | +19.5 → - → +20.5 | 144.5 → - → 144.5 | - → - | - → - | - |
+| Western Michigan Broncos @ USC Trojans | Tue 12-22 10:00 PM | +22.5 → - → +22.5 | 148.5 → - → 148.5 | +2100 → - | -4800 → - | - |
+| Washington State Cougars @ Eastern Washington Eagles (neutral) | Tue 12-22 10:00 PM | -5.5 → - → -5.5 | 152.5 → - → 152.5 | - → - | - → - | - |
+| North Dakota State Bison @ Cal State Northridge Matadors | Tue 12-22 10:00 PM | +7.5 → - → +7.5 | 167.5 → - → 166.5 | - → - | - → - | - |
+| Cal Poly Mustangs @ UNLV Rebels | Tue 12-22 10:00 PM | +10.5 → - → +10.5 | 163.5 → - → 164.5 | - → - | - → - | - |
+| Pacific Tigers @ Sacramento State Hornets | Tue 12-22 10:00 PM | -1.5 → - → -1.5 | 143.5 → - → 144.5 | -136 → -127 | +113 → +105 | - |
+| UC Davis Aggies @ Seattle U Redhawks | Tue 12-22 10:00 PM | +15.5 → - → +15.5 | 140.5 → - → 142.5 | - → - | - → - | TOTAL up 2 |
 | Alabama State Hornets @ Hawai'i Rainbow Warriors | Tue 12-22 11:59 PM | - → - → - | - → - → - | - → - | - → - | - |
