@@ -1,17 +1,17 @@
 pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
-2026-12-22T15:29-05:00,Thu 12/24 8:15 PM,HOU Texans,PHI Eagles,,,,,,,,,,HOU Texans -7,39,44,61,56,68,69,43,73,,,PUB Over 69%,1
-2026-12-22T15:29-05:00,Fri 12/25 1:00 PM,GB Packers,CHI Bears,,,,,,,,,,GB Packers +3.5,38,32,62,68,67,77,36,25,,,PUB CHI Bears -3.5 68%; PUB Over 77%,2
-2026-12-22T15:29-05:00,Fri 12/25 4:30 PM,BUF Bills,DEN Broncos,,,,,,,,,,BUF Bills -3,65,73,35,27,99,65,66,76,,,PUB BUF Bills -3 73%; PUB Over 65%; SHARP Over +34,4
-2026-12-22T15:29-05:00,Fri 12/25 8:15 PM,LA Rams,SEA Seahawks,,,,,,,,,,LA Rams +3.5,70,60,30,40,58,71,41,30,5.7,46.9,PUB Over 71%,1
-2026-12-22T15:29-05:00,Sat 12/26 4:30 PM,CIN Bengals,IND Colts,,,,,,,,,,CIN Bengals -7,74,86,26,14,98,63,97,97,,,PUB CIN Bengals -7 86%; SHARP Over +35,3
-2026-12-22T15:29-05:00,Sat 12/26 8:00 PM,WAS Commanders,MIN Vikings,,,,,,,,,,WAS Commanders +7,5,23,95,77,1,40,5,6,,,PUB MIN Vikings -7 77%; SHARP MIN Vikings -7 +18; SHARP Under +39,5
-2026-12-22T15:29-05:00,Sun 12/27 1:00 PM,NE Patriots,NY Jets,,,,,,,,,,NE Patriots +2.5,98,91,2,9,63,64,97,98,,,PUB NE Patriots +2.5 91%,1
-2026-12-22T15:29-05:00,Sun 12/27 1:00 PM,CAR Panthers,PIT Steelers,,,,,,,,,,CAR Panthers -3,91,79,9,21,100,100,97,85,,,PUB CAR Panthers -3 79%,1
-2026-12-22T15:29-05:00,Sun 12/27 1:00 PM,CLE Browns,BAL Ravens,,,,,,,,,,CLE Browns +3,96,91,4,9,100,100,90,73,,,PUB CLE Browns +3 91%,1
-2026-12-22T15:29-05:00,Sun 12/27 1:00 PM,ARI Cardinals,NO Saints,,,,,,,,,,ARI Cardinals +6.5,58,52,42,48,52,40,38,24,,,,0
-2026-12-22T15:29-05:00,Sun 12/27 1:00 PM,LA Chargers,MIA Dolphins,,,,,,,,,,LA Chargers -4.5,95,54,5,46,43,50,44,84,,,SHARP LA Chargers -4.5 +41,2
-2026-12-22T15:29-05:00,Sun 12/27 1:00 PM,TB Buccaneers,ATL Falcons,,,,,,,,,,TB Buccaneers -3,95,33,5,67,76,67,64,65,,,PUB ATL Falcons +3 67%; SHARP TB Buccaneers -3 +62; PUB Over 67%,4
-2026-12-22T15:29-05:00,Sun 12/27 4:05 PM,TEN Titans,LV Raiders,,,,,,,,,,TEN Titans +2.5,51,56,49,44,100,89,46,33,,,,0
-2026-12-22T15:29-05:00,Sun 12/27 4:25 PM,SF 49ers,KC Chiefs,,,,,,,,,,SF 49ers -3,73,80,27,20,100,100,56,83,,,PUB SF 49ers -3 80%,1
-2026-12-22T15:29-05:00,Sun 12/27 8:20 PM,JAX Jaguars,DAL Cowboys,,,,,,,,,,JAX Jaguars -3.5,78,62,22,38,87,70,96,78,,,SHARP JAX Jaguars -3.5 +16; PUB Over 70%; SHARP Over +17,5
-2026-12-22T15:29-05:00,Mon 12/28 8:15 PM,NY Giants,DET Lions,,,,,,,,,,NY Giants +5.5,2,18,98,82,100,67,35,11,,,PUB DET Lions -5.5 82%; SHARP DET Lions -5.5 +16,3
+2026-12-22T17:39-05:00,Thu 12/24 8:15 PM,HOU Texans,PHI Eagles,,,,,,,,,,HOU Texans -7,38,42,62,58,68,68,41,72,,,PUB Over 68%,1
+2026-12-22T17:39-05:00,Fri 12/25 1:00 PM,GB Packers,CHI Bears,,,,,,,,,,GB Packers +3.5,40,33,60,67,83,80,36,24,,,PUB CHI Bears -3.5 67%; PUB Over 80%,2
+2026-12-22T17:39-05:00,Fri 12/25 4:30 PM,BUF Bills,DEN Broncos,,,,,,,,,,BUF Bills -3,65,73,35,27,90,61,65,76,,,PUB BUF Bills -3 73%; SHARP Over +29,3
+2026-12-22T17:39-05:00,Fri 12/25 8:15 PM,LA Rams,SEA Seahawks,,,,,,,,,,LA Rams +3.5,64,60,36,40,60,75,34,29,,,PUB Over 75%; SHARP Under +15,3
+2026-12-22T17:39-05:00,Sat 12/26 4:30 PM,CIN Bengals,IND Colts,,,,,,,,,,CIN Bengals -7,74,87,26,13,92,56,98,97,,,PUB CIN Bengals -7 87%; SHARP Over +36,3
+2026-12-22T17:39-05:00,Sat 12/26 8:00 PM,WAS Commanders,MIN Vikings,,,,,,,,,,WAS Commanders +7,8,28,92,72,1,40,6,6,,,PUB MIN Vikings -7 72%; SHARP MIN Vikings -7 +20; SHARP Under +39,5
+2026-12-22T17:39-05:00,Sun 12/27 1:00 PM,NE Patriots,NY Jets,,,,,,,,,,NE Patriots +1.5,98,92,2,8,63,64,97,98,3.9,43.5,PUB NE Patriots +1.5 92%,1
+2026-12-22T17:39-05:00,Sun 12/27 1:00 PM,CAR Panthers,PIT Steelers,,,,,,,,,,CAR Panthers -3,92,81,8,19,100,100,97,86,,,PUB CAR Panthers -3 81%,1
+2026-12-22T17:39-05:00,Sun 12/27 1:00 PM,CLE Browns,BAL Ravens,,,,,,,,,,CLE Browns +3,96,90,4,10,100,100,91,72,,,PUB CLE Browns +3 90%,1
+2026-12-22T17:39-05:00,Sun 12/27 1:00 PM,ARI Cardinals,NO Saints,,,,,,,,,,ARI Cardinals +6.5,59,56,41,44,52,40,38,24,,,,0
+2026-12-22T17:39-05:00,Sun 12/27 1:00 PM,LA Chargers,MIA Dolphins,,,,,,,,,,LA Chargers -4.5,96,56,4,44,2,33,44,84,,,SHARP LA Chargers -4.5 +40; PUB Under 67%; SHARP Under +31,5
+2026-12-22T17:39-05:00,Sun 12/27 1:00 PM,TB Buccaneers,ATL Falcons,,,,,,,,,,TB Buccaneers -3,95,33,5,67,76,67,65,67,,,PUB ATL Falcons +3 67%; SHARP TB Buccaneers -3 +62; PUB Over 67%,4
+2026-12-22T17:39-05:00,Sun 12/27 4:05 PM,TEN Titans,LV Raiders,,,,,,,,,,TEN Titans +2.5,51,53,49,47,100,89,45,31,,,,0
+2026-12-22T17:39-05:00,Sun 12/27 4:25 PM,SF 49ers,KC Chiefs,,,,,,,,,,SF 49ers -3,75,83,25,17,100,100,53,83,,,PUB SF 49ers -3 83%,1
+2026-12-22T17:39-05:00,Sun 12/27 8:20 PM,JAX Jaguars,DAL Cowboys,,,,,,,,,,JAX Jaguars -3.5,78,62,22,38,87,73,95,80,,,SHARP JAX Jaguars -3.5 +16; PUB Over 73%,3
+2026-12-22T17:39-05:00,Mon 12/28 8:15 PM,NY Giants,DET Lions,,,,,,,,,,NY Giants +5.5,2,16,98,84,100,67,34,10,,,PUB DET Lions -5.5 84%,1
