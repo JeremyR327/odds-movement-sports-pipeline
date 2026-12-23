@@ -1,19 +1,19 @@
-# CFB lines — DraftKings via ESPN, pull 07:04 ET (first pull today 07:04 ET)
+# CFB lines — DraftKings via ESPN, pull 09:09 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
 | Louisiana Ragin' Cajuns @ Jacksonville State Gamecocks (neutral) | Wed 12-23 02:00 PM | +1.5 → -3.5 → -3.5 | 51.5 → 48.5 → 48.5 | -105 → -166 | -115 → +140 | STEAM away 5; FLIP; TOTAL down 3 |
-| UTSA Roadrunners @ Air Force Falcons (neutral) | Wed 12-23 05:30 PM | +7.5 → +10 → +10 | 53.5 → 54.5 → 54.5 | +225 → +295 | -278 → -375 | STEAM home 2.5 |
+| UTSA Roadrunners @ Air Force Falcons (neutral) | Wed 12-23 05:30 PM | +7.5 → +10 → +10 | 53.5 → 54.5 → 54.5 | +225 → +285 | -278 → -360 | STEAM home 2.5 |
 | Stanford Cardinal @ Oregon State Beavers (neutral) | Wed 12-23 07:30 PM | +1.5 → +1.5 → +1.5 | 65.5 → 64.5 → 64.5 | +100 → -102 | -120 → -118 | - |
-| Liberty Flames @ New Mexico Lobos (neutral) | Wed 12-23 09:00 PM | -2.5 → -3.5 → -3.5 | 41.5 → 43.5 → 43.5 | -135 → -170 | +114 → +142 | KEY 3; TOTAL up 2 |
+| Liberty Flames @ New Mexico Lobos (neutral) | Wed 12-23 09:00 PM | -2.5 → -3.5 → -3.5 | 41.5 → 43.5 → 45.5 | -135 → -170 | +114 → +142 | KEY 3; TOTAL up 4; TODAY tot +2 |
 | Wyoming Cowboys @ Tulane Green Wave (neutral) | Thu 12-24 02:30 PM | -2.5 → -1.5 → -1.5 | 45.5 → 46.5 → 46.5 | -148 → -122 | +124 → +102 | - |
 | San Diego State Aztecs @ UNLV Rebels (neutral) | Thu 12-24 07:00 PM | +1.5 → +2.5 → +2.5 | 51.5 → 50.5 → 50.5 | +114 → +124 | -135 → -148 | - |
 | Virginia Cavaliers @ Northwestern Wildcats (neutral) | Sat 12-26 12:00 PM | +1.5 → +2.5 → +2.5 | 42.5 → 42.5 → 42.5 | -110 → +114 | -110 → -135 | - |
 | James Madison Dukes @ Pittsburgh Panthers (neutral) | Sat 12-26 02:00 PM | -2.5 → -4.5 → -4.5 | 53.5 → 51.5 → 51.5 | -135 → -198 | +114 → +164 | STEAM away 2; KEY 3; TOTAL down 2 |
 | Illinois Fighting Illini @ North Carolina Tar Heels (neutral) | Sat 12-26 03:30 PM | +4 → +6.5 → +6.5 | 48.5 → 47.5 → 47.5 | +154 → +195 | -185 → -238 | STEAM home 2.5 |
-| Marshall Thundering Herd @ Central Michigan Chippewas (neutral) | Sat 12-26 05:30 PM | -2.5 → -3.5 → -3.5 | 49.5 → 46.5 → 46.5 | -125 → -175 | +105 → +145 | KEY 3; TOTAL down 3 |
+| Marshall Thundering Herd @ Central Michigan Chippewas (neutral) | Sat 12-26 05:30 PM | -2.5 → -3.5 → -3.5 | 49.5 → 46.5 → 45.5 | -125 → -175 | +105 → +145 | KEY 3; TOTAL down 4; TODAY tot -1 |
 | Minnesota Golden Gophers @ UCF Knights (neutral) | Sat 12-26 07:30 PM | +3.5 → +3 → +3 | 41.5 → 41.5 → 41.5 | +136 → +136 | -162 → -162 | KEY 3 |
 | Army Black Knights @ Virginia Tech Hokies (neutral) | Mon 12-28 02:00 PM | +3.5 → +1.5 → +1.5 | 50.5 → 49.5 → 49.5 | +130 → +110 | -155 → -130 | STEAM away 2; KEY 3 |
 | Duke Blue Devils @ Arizona Wildcats (neutral) | Mon 12-28 05:00 PM | +5.5 → +5.5 → +5.5 | 51.5 → 51.5 → 51.5 | +170 → +170 | -205 → -205 | - |
