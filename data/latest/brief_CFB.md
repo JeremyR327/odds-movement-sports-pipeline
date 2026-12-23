@@ -1,10 +1,10 @@
-# CFB lines — DraftKings via ESPN, pull 17:39 ET (first pull today 07:04 ET)
+# CFB lines — DraftKings via ESPN, pull 19:44 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Arizona State Sun Devils @ Washington Huskies (neutral) | Tue 12-22 08:30 PM | +4.5 → +9.5 → +9.5 | 49.5 → 49.5 → 47.5 | +160 → +280 | -192 → -355 | STEAM home 5; KEY 7; TOTAL down 2; TODAY tot -2 |
+| Arizona State Sun Devils @ Washington Huskies (neutral) | Tue 12-22 08:30 PM | +4.5 → +9.5 → +9.5 | 49.5 → 49.5 → 47.5 | +160 → +285 | -192 → -360 | STEAM home 5; KEY 7; TOTAL down 2; TODAY tot -2 |
 | Louisiana Ragin' Cajuns @ Jacksonville State Gamecocks (neutral) | Wed 12-23 02:00 PM | +1.5 → -3 → -3 | 51.5 → 49.5 → 49.5 | -105 → -162 | -115 → +136 | STEAM away 4.5; FLIP; TOTAL down 2 |
 | UTSA Roadrunners @ Air Force Falcons (neutral) | Wed 12-23 05:30 PM | +7.5 → +10 → +10 | 53.5 → 54.5 → 54.5 | +225 → +280 | -278 → -355 | STEAM home 2.5 |
 | Stanford Cardinal @ Oregon State Beavers (neutral) | Wed 12-23 07:30 PM | +1.5 → +1.5 → +1.5 | 65.5 → 64.5 → 64.5 | +100 → -102 | -120 → -118 | - |
