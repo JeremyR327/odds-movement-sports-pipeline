@@ -1,11 +1,10 @@
-# CFB lines — DraftKings via ESPN, pull 12:39 ET (first pull today 07:04 ET)
+# CFB lines — DraftKings via ESPN, pull 15:29 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Louisiana Ragin' Cajuns @ Jacksonville State Gamecocks (neutral) | Wed 12-23 02:00 PM | +1.5 → -3.5 → -6 | 51.5 → 48.5 → 48.5 | -105 → -218 | -115 → +180 | STEAM away 7.5; FLIP; TOTAL down 3; TODAY spr -2.5 |
-| UTSA Roadrunners @ Air Force Falcons (neutral) | Wed 12-23 05:30 PM | +7.5 → +10 → +9.5 | 53.5 → 54.5 → 52.5 | +225 → +285 | -278 → -360 | STEAM home 2; TODAY tot -2 |
+| UTSA Roadrunners @ Air Force Falcons (neutral) | Wed 12-23 05:30 PM | +7.5 → +10 → +9.5 | 53.5 → 54.5 → 53.5 | +225 → +275 | -278 → -345 | STEAM home 2; TODAY tot -1 |
 | Stanford Cardinal @ Oregon State Beavers (neutral) | Wed 12-23 07:30 PM | +1.5 → +1.5 → +1.5 | 65.5 → 64.5 → 64.5 | +100 → -105 | -120 → -115 | - |
 | Liberty Flames @ New Mexico Lobos (neutral) | Wed 12-23 09:00 PM | -2.5 → -3.5 → -3 | 41.5 → 43.5 → 45.5 | -135 → -155 | +114 → +130 | KEY 3; TOTAL up 4; TODAY tot +2 |
 | Wyoming Cowboys @ Tulane Green Wave (neutral) | Thu 12-24 02:30 PM | -2.5 → -1.5 → -1.5 | 45.5 → 46.5 → 46.5 | -148 → -122 | +124 → +102 | - |
@@ -26,7 +25,7 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Florida Gators @ Nebraska Cornhuskers (neutral) | Thu 12-31 12:00 PM | -2.5 → -3 → -3 | 47.5 → 47.5 → 47.5 | -142 → -148 | +120 → +124 | KEY 3 |
 | SMU Mustangs @ UCLA Bruins (neutral) | Thu 12-31 02:00 PM | +4.5 → +4.5 → +4.5 | 49.5 → 49.5 → 49.5 | +154 → +164 | -185 → -198 | - |
 | USC Trojans @ Ole Miss Rebels (neutral) | Thu 12-31 03:45 PM | -1.5 → -1.5 → -1.5 | 58.5 → 61.5 → 61.5 | -115 → -118 | -105 → -102 | TOTAL up 3 |
-| Baylor Bears @ Missouri Tigers (neutral) | Thu 12-31 07:30 PM | +7 → +3 → +3 | 48.5 → 42.5 → 42.5 | +225 → +124 | -278 → -148 | STEAM away 4; KEY 3/7; TOTAL down 6 |
+| Baylor Bears @ Missouri Tigers (neutral) | Thu 12-31 07:30 PM | +7 → +3 → +3 | 48.5 → 42.5 → 42.5 | +225 → +130 | -278 → -155 | STEAM away 4; KEY 3/7; TOTAL down 6 |
 | Iowa Hawkeyes @ Notre Dame Fighting Irish (neutral) | Fri 01-01 12:00 PM | +10 → +9.5 → +9.5 | 44.5 → 43.5 → 43.5 | +300 → +300 | -380 → -380 | - |
 | BYU Cougars @ Georgia Bulldogs (neutral) | Fri 01-01 04:00 PM | +16.5 → +17.5 → +17.5 | 47.5 → 49.5 → 49.5 | +575 → +600 | -850 → -900 | KEY 17; TOTAL up 2 |
 | Texas Longhorns @ Wake Forest Demon Deacons (neutral) | Fri 01-01 08:00 PM | -3.5 → -3 → -3 | 51.5 → 51.5 → 51.5 | -166 → -166 | +140 → +140 | KEY 3 |
