@@ -1,0 +1,6 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-23T17:39-05:00,Wed 12/23 6:00 PM,Santa Clara,Oregon State,401917589,2541,1.5,3.5,169.5,168.5,ESPN open,1.5,169.5,Santa Clara +3.5,37,23,63,77,52,50,29,26,,,PUB Oregon State -3.5 77%; STEAM home 2,2
+2026-12-23T17:39-05:00,Wed 12/23 6:05 PM,Marquette,Butler,401920576,269,-7.5,-7.5,145.5,145.5,ESPN open,-7.5,145.5,Marquette -7.5,46,36,54,64,45,55,75,82,,,,0
+2026-12-23T17:39-05:00,Wed 12/23 7:00 PM,SE Louisiana,Dayton,401911194,2545,17.5,16.5,143.5,142.5,ESPN open,17.5,143.5,SE Louisiana +16.5,11,33,89,67,77,60,78,20,,,PUB Dayton -16.5 67%; SHARP Dayton -16.5 +22; RLM SE Louisiana +16.5 (+17.5→+16.5); SHARP Over +17,8
+2026-12-23T17:39-05:00,Wed 12/23 8:00 PM,St. Johns,Seton Hall,401920577,2599,-8.5,-7.5,142.5,140.5,ESPN open,-8.5,142.5,St. Johns -7.5,36,49,64,51,65,77,68,80,,,PUB Over 77%,1
+2026-12-23T17:39-05:00,Wed 12/23 8:00 PM,Idaho,Arizona State,401921738,70,22.5,21.5,149.5,145.5,ESPN open,22.5,149.5,Idaho +21.5,41,55,59,45,45,52,74,11,,,TOTAL down 4,1
