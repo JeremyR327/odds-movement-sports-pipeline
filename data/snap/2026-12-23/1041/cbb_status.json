@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-23",
+  "pulled_et": "2026-12-23T10:41-05:00",
+  "espn": "ok 10 games",
+  "torvik": "ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams",
+  "tr": "ok 365 teams (2026-12-22 1529)",
+  "bpi": "ok 365 teams",
+  "espn_lines": "9/9 priced games have ESPN's DraftKings opener",
+  "cbbd_lines": "skipped: ESPN has DraftKings open + current (saves the CBBD monthly quota)",
+  "dk_splits": "ok 9 games, pulled 09:09",
+  "books": "ok 9 games, pulled 10:41",
+  "context": "ok 1037 box scores in view (0 fetched this run, 0 still to backfill), 503 teams",
+  "games_written": 9,
+  "with_line": 9,
+  "with_espn_open": 9,
+  "flags": 0,
+  "mkt_flags": 2,
+  "tier1_mkt_flags": 0,
+  "total_flags": 3,
+  "fade_flags": 3,
+  "lag_flags": 0,
+  "early_flags": 0,
+  "rot_flags": 3,
+  "fat_flags": 2,
+  "alt_flags": 0,
+  "unmatched": [
+    "WVU Tech Golden Bears @ Marshall Thundering Herd"
+  ],
+  "sources": "espn ok 10 games \u00b7 espn_lines 9/9 priced games have ESPN's DraftKings opener \u00b7 torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams \u00b7 tr ok 365 teams (2026-12-22 1529) \u00b7 bpi ok 365 teams",
+  "calibration": {
+    "games": 74,
+    "with_open": 74,
+    "avg_gap_cons_vs_open": 2.9,
+    "avg_gap_cons_vs_close": 2.88,
+    "avg_move_open_to_close": 0.86,
+    "pct_moved_toward_consensus": 58.3,
+    "flagged_games_graded": 5,
+    "flagged_covered": 2
+  },
+  "results": "2026-12-22: 74 finals",
+  "season_graded": 1748
+}
