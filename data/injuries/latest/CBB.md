@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-23, pulled 2026-12-23 13:44 ET
+# College basketball injuries for 2026-12-23, pulled 2026-12-23 17:44 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,9 +6,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| Ohio @ Robert Morris 2:00 PM | none listed | none listed |
-| Georgetown @ UConn 3:00 PM | V. Miller (G) **Out**, Hand, Thu, Nov 5 | N. Hines (C) **Questionable**, Ankle, Mon, Dec 14; S. Ball (G) **Questionable**, Leg, Thu, Dec 3; N. Khamenia (F) **Out**, Foot, Sun, Nov 8 |
-| New Mexico @ Boise State 3:30 PM | H. Mayes (G) **Questionable**, Knee, Mon, Dec 14 | none listed |
 | Marquette @ Butler 6:00 PM | none listed | J. Jackson (G) **Questionable**, Head, Fri, Dec 11 |
 | Santa Clara @ Oregon State 6:00 PM | none listed | none listed |
 | SE Louisiana @ Dayton 7:00 PM | not found | M. Thomas (F) **Out**, Ankle, Thu, Nov 19 |
