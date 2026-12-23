@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-22",
+  "pulled_et": "2026-12-22T19:44-05:00",
+  "espn": "ok 87 games",
+  "torvik": "ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams",
+  "tr": "ok 365 teams (2026-12-22 1529)",
+  "bpi": "ok 365 teams",
+  "espn_lines": "21/21 priced games have ESPN's DraftKings opener",
+  "cbbd_lines": "skipped: ESPN has DraftKings open + current (saves the CBBD monthly quota)",
+  "dk_splits": "ok 30 games, pulled 19:44",
+  "books": "ok 30 games, pulled 19:44",
+  "context": "ok 1015 box scores in view (0 fetched this run, 0 still to backfill), 505 teams",
+  "check_names": [
+    "Purdue Fort Wayne @ Wisconsin: TR +0.3 vs BPI +20.6",
+    "Houston Christian @ TCU: TR -5.7 vs BPI +20.1"
+  ],
+  "games_written": 20,
+  "with_line": 20,
+  "with_espn_open": 20,
+  "flags": 2,
+  "mkt_flags": 9,
+  "tier1_mkt_flags": 1,
+  "total_flags": 5,
+  "fade_flags": 15,
+  "lag_flags": 0,
+  "early_flags": 0,
+  "rot_flags": 9,
+  "fat_flags": 1,
+  "alt_flags": 1,
+  "unmatched": [
+    "Central Baptist Mustangs @ Oral Roberts Golden Eagles",
+    "St. Thomas Tommies @ Stanford Cardinal",
+    "Crowley's Ridge Pioneers @ Arkansas State Red Wolves"
+  ],
+  "sources": "espn ok 87 games \u00b7 espn_lines 21/21 priced games have ESPN's DraftKings opener \u00b7 torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams \u00b7 tr ok 365 teams (2026-12-22 1529) \u00b7 bpi ok 365 teams",
+  "calibration": {
+    "games": 48,
+    "with_open": 48,
+    "avg_gap_cons_vs_open": 2.7,
+    "avg_gap_cons_vs_close": 2.29,
+    "avg_move_open_to_close": 1.08,
+    "pct_moved_toward_consensus": 77.1,
+    "flagged_games_graded": 5,
+    "flagged_covered": 2
+  },
+  "results": "2026-12-21: 51 finals",
+  "season_graded": 1675
+}

@@ -1,6 +1,6 @@
-# NFL — DK splits + DraftKings lines, pulled 2026-12-22 17:39 ET
+# NFL — DK splits + DraftKings lines, pulled 2026-12-22 19:44 ET
 
-Splits: DK Network, 16 games (page 'Updated' times: 5:38 PM). Lines: 1944_lines_NFL.csv (DraftKings via ESPN; spread = AWAY team's number, open → now). Open = the first pipeline pull that saw the game in the last 6 days (ESPN's open is the schedule-release number), so movement is this week's market.
+Splits: DK Network, 16 games (page 'Updated' times: 7:44 PM). Lines: 1944_lines_NFL.csv (DraftKings via ESPN; spread = AWAY team's number, open → now). Open = the first pipeline pull that saw the game in the last 6 days (ESPN's open is the schedule-release number), so movement is this week's market.
 Splits cells = handle% / bets% for the AWAY side (spread, ML) or the Over (total); home/Under = 100 minus.
 Flags: PUB 65%+ bets · SHARP handle−bets ≥ +15 · RLM line moved toward the side with <50% of bets · STEAM 1.5+ · KEY number crossed · TOTAL moved 2+ (CFB) / 1.5+ (NFL).
 Rows sorted by signal (RLM and SHARP first). Verify every flag against the numbers.
@@ -9,19 +9,19 @@ Unmatched to a DK line: HOU Texans @ PHI Eagles, GB Packers @ CHI Bears, BUF Bil
 
 | Game | Start (ET) | Spread open→now | DK spr h/b | Total open→now | DK over h/b | DK ML h/b | TR proj | Flags |
 |---|---|---|---|---|---|---|---|---|
-| WAS Commanders @ MIN Vikings | Sat 12/26 8:00 PM | —→— | 8/28 | —→— | 1/40 | 6/6 | — | PUB MIN Vikings -7 72%; SHARP MIN Vikings -7 +20; SHARP Under +39 |
-| LA Chargers @ MIA Dolphins | Sun 12/27 1:00 PM | —→— | 96/56 | —→— | 2/33 | 44/84 | — | SHARP LA Chargers -4.5 +40; PUB Under 67%; SHARP Under +31 |
-| TB Buccaneers @ ATL Falcons | Sun 12/27 1:00 PM | —→— | 95/33 | —→— | 76/67 | 65/67 | — | PUB ATL Falcons +3 67%; SHARP TB Buccaneers -3 +62; PUB Over 67% |
-| BUF Bills @ DEN Broncos | Fri 12/25 4:30 PM | —→— | 65/73 | —→— | 90/61 | 65/76 | — | PUB BUF Bills -3 73%; SHARP Over +29 |
-| LA Rams @ SEA Seahawks | Fri 12/25 8:15 PM | —→— | 64/60 | —→— | 60/75 | 34/29 | — | PUB Over 75%; SHARP Under +15 |
-| CIN Bengals @ IND Colts | Sat 12/26 4:30 PM | —→— | 74/87 | —→— | 92/56 | 98/97 | — | PUB CIN Bengals -7 87%; SHARP Over +36 |
-| JAX Jaguars @ DAL Cowboys | Sun 12/27 8:20 PM | —→— | 78/62 | —→— | 87/73 | 95/80 | — | SHARP JAX Jaguars -3.5 +16; PUB Over 73% |
-| GB Packers @ CHI Bears | Fri 12/25 1:00 PM | —→— | 40/33 | —→— | 83/80 | 36/24 | — | PUB CHI Bears -3.5 67%; PUB Over 80% |
-| NY Giants @ DET Lions | Mon 12/28 8:15 PM | —→— | 2/16 | —→— | 100/67 | 34/10 | — | PUB DET Lions -5.5 84% |
-| NE Patriots @ NY Jets | Sun 12/27 1:00 PM | —→— | 98/92 | —→— | 63/64 | 97/98 | +3.9 / 43.5 | PUB NE Patriots +1.5 92% |
-| CAR Panthers @ PIT Steelers | Sun 12/27 1:00 PM | —→— | 92/81 | —→— | 100/100 | 97/86 | — | PUB CAR Panthers -3 81% |
-| CLE Browns @ BAL Ravens | Sun 12/27 1:00 PM | —→— | 96/90 | —→— | 100/100 | 91/72 | — | PUB CLE Browns +3 90% |
-| SF 49ers @ KC Chiefs | Sun 12/27 4:25 PM | —→— | 75/83 | —→— | 100/100 | 53/83 | — | PUB SF 49ers -3 83% |
-| HOU Texans @ PHI Eagles | Thu 12/24 8:15 PM | —→— | 38/42 | —→— | 68/68 | 41/72 | — | PUB Over 68% |
-| ARI Cardinals @ NO Saints | Sun 12/27 1:00 PM | —→— | 59/56 | —→— | 52/40 | 38/24 | — | — |
-| TEN Titans @ LV Raiders | Sun 12/27 4:05 PM | —→— | 51/53 | —→— | 100/89 | 45/31 | — | — |
+| WAS Commanders @ MIN Vikings | Sat 12/26 8:00 PM | —→— | 9/29 | —→— | 1/40 | 8/6 | — | PUB MIN Vikings -7 71%; SHARP MIN Vikings -7 +20; SHARP Under +39 |
+| LA Chargers @ MIA Dolphins | Sun 12/27 1:00 PM | —→— | 92/53 | —→— | 2/33 | 49/85 | — | SHARP LA Chargers -4.5 +39; PUB Under 67%; SHARP Under +31 |
+| TB Buccaneers @ ATL Falcons | Sun 12/27 1:00 PM | —→— | 87/32 | —→— | 76/67 | 44/66 | — | PUB ATL Falcons +3 68%; SHARP TB Buccaneers -3 +55; PUB Over 67% |
+| BUF Bills @ DEN Broncos | Fri 12/25 4:30 PM | —→— | 64/72 | —→— | 90/58 | 65/76 | — | PUB BUF Bills -3 72%; SHARP Over +32 |
+| LA Rams @ SEA Seahawks | Fri 12/25 8:15 PM | —→— | 65/61 | —→— | 61/78 | 42/29 | — | PUB Over 78%; SHARP Under +17 |
+| CIN Bengals @ IND Colts | Sat 12/26 4:30 PM | —→— | 74/86 | —→— | 94/60 | 97/96 | — | PUB CIN Bengals -7 86%; SHARP Over +34 |
+| NE Patriots @ NY Jets | Sun 12/27 1:00 PM | —→— | 99/93 | —→— | 25/54 | 97/98 | +3.9 / 43.5 | PUB NE Patriots +1.5 93%; SHARP Under +29 |
+| JAX Jaguars @ DAL Cowboys | Sun 12/27 8:20 PM | —→— | 78/63 | —→— | 88/75 | 95/79 | — | SHARP JAX Jaguars -3.5 +15; PUB Over 75% |
+| GB Packers @ CHI Bears | Fri 12/25 1:00 PM | —→— | 41/35 | —→— | 83/83 | 36/24 | — | PUB CHI Bears -3.5 65%; PUB Over 83% |
+| NY Giants @ DET Lions | Mon 12/28 8:15 PM | —→— | 2/16 | —→— | 100/75 | 34/9 | — | PUB DET Lions -5.5 84% |
+| CAR Panthers @ PIT Steelers | Sun 12/27 1:00 PM | —→— | 92/82 | —→— | 100/100 | 96/86 | — | PUB CAR Panthers -3 82% |
+| CLE Browns @ BAL Ravens | Sun 12/27 1:00 PM | —→— | 96/90 | —→— | 100/100 | 90/72 | — | PUB CLE Browns +3 90% |
+| SF 49ers @ KC Chiefs | Sun 12/27 4:25 PM | —→— | 76/84 | —→— | 100/100 | 53/82 | — | PUB SF 49ers -3 84% |
+| HOU Texans @ PHI Eagles | Thu 12/24 8:15 PM | —→— | 35/42 | —→— | 64/65 | 39/71 | — | PUB Over 65% |
+| ARI Cardinals @ NO Saints | Sun 12/27 1:00 PM | —→— | 57/54 | —→— | 52/40 | 38/23 | — | — |
+| TEN Titans @ LV Raiders | Sun 12/27 4:05 PM | —→— | 48/52 | —→— | 100/89 | 42/33 | — | — |
