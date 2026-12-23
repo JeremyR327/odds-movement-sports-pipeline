@@ -1,20 +1,13 @@
 {
- "pulled_et": "2026-12-22 17:44",
+ "pulled_et": "2026-12-22 22:41",
  "date": "2026-12-22",
- "games": 51,
+ "games": 1,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
  "rows_read": 170,
- "slate_teams_not_found": [
-  "Pennsylvania",
-  "Utah",
-  "UNLV"
- ],
- "slate_teams_mismatch": [
-  "Florida State",
-  "SMU"
- ],
+ "slate_teams_not_found": [],
+ "slate_teams_mismatch": [],
  "unknown_headings": [
   "Jaguars",
   "Minutemen",
