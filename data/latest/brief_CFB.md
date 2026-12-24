@@ -1,11 +1,11 @@
-# CFB lines — DraftKings via ESPN, pull 07:04 ET (first pull today 07:04 ET)
+# CFB lines — DraftKings via ESPN, pull 09:09 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Wyoming Cowboys @ Tulane Green Wave (neutral) | Thu 12-24 02:30 PM | -2.5 → -1.5 → -1.5 | 45.5 → 45.5 → 45.5 | -148 → -118 | +124 → -102 | - |
-| San Diego State Aztecs @ UNLV Rebels (neutral) | Thu 12-24 07:00 PM | +1.5 → +3 → +3 | 51.5 → 50.5 → 50.5 | +114 → +130 | -135 → -155 | STEAM home 1.5; KEY 3 |
+| Wyoming Cowboys @ Tulane Green Wave (neutral) | Thu 12-24 02:30 PM | -2.5 → -1.5 → -1.5 | 45.5 → 45.5 → 45.5 | -148 → -112 | +124 → -108 | - |
+| San Diego State Aztecs @ UNLV Rebels (neutral) | Thu 12-24 07:00 PM | +1.5 → +3 → +3 | 51.5 → 50.5 → 50.5 | +114 → +136 | -135 → -162 | STEAM home 1.5; KEY 3 |
 | Virginia Cavaliers @ Northwestern Wildcats (neutral) | Sat 12-26 12:00 PM | +1.5 → +2.5 → +2.5 | 42.5 → 43.5 → 43.5 | -110 → +120 | -110 → -142 | - |
 | James Madison Dukes @ Pittsburgh Panthers (neutral) | Sat 12-26 02:00 PM | -2.5 → -4.5 → -4.5 | 53.5 → 51.5 → 51.5 | -135 → -205 | +114 → +170 | STEAM away 2; KEY 3; TOTAL down 2 |
 | Illinois Fighting Illini @ North Carolina Tar Heels (neutral) | Sat 12-26 03:30 PM | +4 → +6.5 → +6.5 | 48.5 → 47.5 → 47.5 | +154 → +205 | -185 → -250 | STEAM home 2.5 |
