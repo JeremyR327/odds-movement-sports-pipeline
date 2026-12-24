@@ -1,13 +1,12 @@
-# CFB lines — DraftKings via ESPN, pull 12:39 ET (first pull today 07:04 ET)
+# CFB lines — DraftKings via ESPN, pull 15:29 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Wyoming Cowboys @ Tulane Green Wave (neutral) | Thu 12-24 02:30 PM | -2.5 → -1.5 → -1.5 | 45.5 → 45.5 → 46.5 | -148 → -112 | +124 → -108 | TODAY tot +1 |
-| San Diego State Aztecs @ UNLV Rebels (neutral) | Thu 12-24 07:00 PM | +1.5 → +3 → +3.5 | 51.5 → 50.5 → 50.5 | +114 → +150 | -135 → -180 | STEAM home 2; KEY 3 |
+| San Diego State Aztecs @ UNLV Rebels (neutral) | Thu 12-24 07:00 PM | +1.5 → +3 → +5.5 | 51.5 → 50.5 → 50.5 | +114 → +180 | -135 → -218 | STEAM home 4; KEY 3; TODAY spr +2.5 |
 | Virginia Cavaliers @ Northwestern Wildcats (neutral) | Sat 12-26 12:00 PM | +1.5 → +2.5 → +2.5 | 42.5 → 43.5 → 42.5 | -110 → +120 | -110 → -142 | TODAY tot -1 |
-| James Madison Dukes @ Pittsburgh Panthers (neutral) | Sat 12-26 02:00 PM | -2.5 → -4.5 → -5.5 | 53.5 → 51.5 → 51.5 | -135 → -205 | +114 → +170 | STEAM away 3; KEY 3; TOTAL down 2; TODAY spr -1 |
+| James Madison Dukes @ Pittsburgh Panthers (neutral) | Sat 12-26 02:00 PM | -2.5 → -4.5 → -5.5 | 53.5 → 51.5 → 51.5 | -135 → -218 | +114 → +180 | STEAM away 3; KEY 3; TOTAL down 2; TODAY spr -1 |
 | Illinois Fighting Illini @ North Carolina Tar Heels (neutral) | Sat 12-26 03:30 PM | +4 → +6.5 → +6.5 | 48.5 → 47.5 → 47.5 | +154 → +205 | -185 → -250 | STEAM home 2.5 |
 | Marshall Thundering Herd @ Central Michigan Chippewas (neutral) | Sat 12-26 05:30 PM | -2.5 → -3.5 → -3.5 | 49.5 → 46.5 → 45.5 | -125 → -175 | +105 → +145 | KEY 3; TOTAL down 4; TODAY tot -1 |
 | Minnesota Golden Gophers @ UCF Knights (neutral) | Sat 12-26 07:30 PM | +3.5 → +3.5 → +3.5 | 41.5 → 41.5 → 41.5 | +136 → +136 | -162 → -162 | - |
@@ -21,7 +20,7 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Miami Hurricanes @ Utah Utes (neutral) | Wed 12-30 07:30 PM | -2.5 → -1.5 → -1.5 | 59.5 → 59.5 → 59.5 | -125 → -120 | +105 → +100 | - |
 | Florida Gators @ Nebraska Cornhuskers (neutral) | Thu 12-31 12:00 PM | -2.5 → -3 → -3 | 47.5 → 46.5 → 46.5 | -142 → -148 | +120 → +124 | KEY 3 |
 | SMU Mustangs @ UCLA Bruins (neutral) | Thu 12-31 02:00 PM | +4.5 → +4.5 → +4.5 | 49.5 → 49.5 → 49.5 | +154 → +164 | -185 → -198 | - |
-| USC Trojans @ Ole Miss Rebels (neutral) | Thu 12-31 03:45 PM | -1.5 → -1.5 → -1.5 | 58.5 → 61.5 → 61.5 | -115 → -118 | -105 → -102 | TOTAL up 3 |
+| USC Trojans @ Ole Miss Rebels (neutral) | Thu 12-31 03:45 PM | -1.5 → -1.5 → -1.5 | 58.5 → 61.5 → 62.5 | -115 → -118 | -105 → -102 | TOTAL up 4; TODAY tot +1 |
 | Baylor Bears @ Missouri Tigers (neutral) | Thu 12-31 07:30 PM | +7 → +3 → +3 | 48.5 → 42.5 → 42.5 | +225 → +130 | -278 → -155 | STEAM away 4; KEY 3/7; TOTAL down 6 |
 | Iowa Hawkeyes @ Notre Dame Fighting Irish (neutral) | Fri 01-01 12:00 PM | +10 → +9.5 → +10 | 44.5 → 43.5 → 43.5 | +300 → +300 | -380 → -380 | - |
 | BYU Cougars @ Georgia Bulldogs (neutral) | Fri 01-01 04:00 PM | +16.5 → +17.5 → +17.5 | 47.5 → 49.5 → 49.5 | +575 → +600 | -850 → -900 | KEY 17; TOTAL up 2 |
