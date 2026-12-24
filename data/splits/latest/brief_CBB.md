@@ -1,4 +1,4 @@
-# CBB — DK splits + DraftKings lines, pulled 2026-12-24 09:09 ET
+# CBB — DK splits + DraftKings lines, pulled 2026-12-24 12:39 ET
 
 Splits: DK Network, 0 games (page 'Updated' times: n/a). Lines: 1944_lines_CBB.csv (DraftKings via ESPN; spread = AWAY team's number, open → now). Open = ESPN's DraftKings opener.
 Splits cells = handle% / bets% for the AWAY side (spread, ML) or the Over (total); home/Under = 100 minus.
