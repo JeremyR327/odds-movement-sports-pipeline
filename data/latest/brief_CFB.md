@@ -1,12 +1,11 @@
-# CFB lines — DraftKings via ESPN, pull 19:44 ET (first pull today 07:04 ET)
+# CFB lines — DraftKings via ESPN, pull 22:41 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Liberty Flames @ New Mexico Lobos (neutral) | Wed 12-23 09:00 PM | -2.5 → -3.5 → -3 | 41.5 → 43.5 → 45.5 | -135 → -155 | +114 → +130 | KEY 3; TOTAL up 4; TODAY tot +2 |
 | Wyoming Cowboys @ Tulane Green Wave (neutral) | Thu 12-24 02:30 PM | -2.5 → -1.5 → -1.5 | 45.5 → 46.5 → 46.5 | -148 → -122 | +124 → +102 | - |
-| San Diego State Aztecs @ UNLV Rebels (neutral) | Thu 12-24 07:00 PM | +1.5 → +2.5 → +3 | 51.5 → 50.5 → 50.5 | +114 → +124 | -135 → -148 | STEAM home 1.5; KEY 3 |
+| San Diego State Aztecs @ UNLV Rebels (neutral) | Thu 12-24 07:00 PM | +1.5 → +2.5 → +3 | 51.5 → 50.5 → 50.5 | +114 → +130 | -135 → -155 | STEAM home 1.5; KEY 3 |
 | Virginia Cavaliers @ Northwestern Wildcats (neutral) | Sat 12-26 12:00 PM | +1.5 → +2.5 → +2.5 | 42.5 → 42.5 → 43.5 | -110 → +120 | -110 → -142 | TODAY tot +1 |
 | James Madison Dukes @ Pittsburgh Panthers (neutral) | Sat 12-26 02:00 PM | -2.5 → -4.5 → -4.5 | 53.5 → 51.5 → 51.5 | -135 → -198 | +114 → +164 | STEAM away 2; KEY 3; TOTAL down 2 |
 | Illinois Fighting Illini @ North Carolina Tar Heels (neutral) | Sat 12-26 03:30 PM | +4 → +6.5 → +6.5 | 48.5 → 47.5 → 47.5 | +154 → +195 | -185 → -238 | STEAM home 2.5 |
@@ -29,7 +28,7 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Texas Longhorns @ Wake Forest Demon Deacons (neutral) | Fri 01-01 08:00 PM | -3.5 → -3 → -3 | 51.5 → 51.5 → 51.5 | -166 → -166 | +140 → +140 | KEY 3 |
 | Oklahoma Sooners @ Wisconsin Badgers (neutral) | Sat 01-02 12:00 PM | -5.5 → -3 → -3 | 37.5 → 37.5 → 37.5 | -225 → -162 | +185 → +136 | STEAM home 2.5; KEY 3 |
 | Memphis Tigers @ Louisiana Tech Bulldogs (neutral) | Sat 01-02 03:30 PM | +2.5 → -7.5 → -8.5 | 59.5 → 55.5 → 55.5 | +114 → -325 | -135 → +260 | STEAM away 11; FLIP; TOTAL down 4; TODAY spr -1 |
-| Ohio Bobcats @ North Dakota State Bison (neutral) | Sat 01-02 04:30 PM | +10 → +10.5 → +10.5 | 44.5 → 44.5 → 44.5 | +320 → +310 | -410 → -395 | - |
+| Ohio Bobcats @ North Dakota State Bison (neutral) | Sat 01-02 04:30 PM | +10 → +10.5 → +10 | 44.5 → 44.5 → 44.5 | +320 → +310 | -410 → -395 | - |
 | Iowa State Cyclones @ LSU Tigers (neutral) | Sat 01-02 07:30 PM | +6.5 → +7 → +7 | 52.5 → 52.5 → 52.5 | +200 → +225 | -245 → -278 | KEY 7 |
 | TBD @ TBD (neutral) | Thu 01-14 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
 | TBD @ TBD (neutral) | Fri 01-15 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
