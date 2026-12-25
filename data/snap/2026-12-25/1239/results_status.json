@@ -1,0 +1,7 @@
+{
+  "pulled_et": "2026-12-25T12:39-05:00",
+  "source": "ESPN scoreboard + pipeline lines",
+  "NFL": "ok 20 games, 17 final, 0 final without a pipeline close",
+  "CFB": "ok 17 games, 17 final, 0 final without a pipeline close",
+  "NBA": "ok 62 games, 57 final, 0 final without a pipeline close"
+}
