@@ -1,0 +1,5 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-24T22:41-05:00,Tue 12/29 12:00 PM,Virginia,Clemson,,258,,,,,,,,Virginia -10.5,100,100,0,0,,,,,,,THIN spread sample,0
+2026-12-24T22:41-05:00,Tue 12/29 6:00 PM,Syracuse,Florida State,,183,,,,,,,,Syracuse +1.5,100,100,0,0,0,0,100,91,,,THIN spread sample,0
+2026-12-24T22:41-05:00,Tue 12/29 8:00 PM,NC State,Miami FL,,152,,,,,,,,NC State +10.5,0,0,100,100,0,0,,,,,THIN spread sample,0
+2026-12-24T22:41-05:00,Tue 12/29 10:00 PM,San Diego State,UCLA,,21,,,,,,,,San Diego State +9.5,100,33,0,67,,,,,,,THIN spread sample,0
