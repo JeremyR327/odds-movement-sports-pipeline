@@ -1,5 +1,5 @@
 event_id,commence_et,away,home,PIN_spread_away,PIN_spread_price,PIN_total,DK_spread_away,DK_spread_price,DK_total,FD_spread_away,FD_spread_price,FD_total,NOV_spread_away,NOV_spread_price,NOV_total,BOL_spread_away,BOL_spread_price,BOL_total,LV_spread_away,LV_spread_price,LV_total,KAL_spread_away,KAL_spread_price,KAL_total,spread_range,spread_median,MKT_spread_away,lag_flag,lag_side,lag_spread_away,lag_book,lag_ref,pulled_et
-a510424cdc0771e98b35466d95527fb2,2026-12-29T12:00-05:00,Virginia Cavaliers,Clemson Tigers,,,,-10.5,-111,140.5,,,,,,,,,,,,,,,,,-10.5,,,,,,,2026-12-25T07:04-05:00
-32b9775f096e2a7e0f7c41d7e35d20de,2026-12-29T18:00-05:00,Syracuse Orange,Florida St Seminoles,,,,1.5,-118,160.5,,,,,,,,,,,,,,,,,1.5,,,,,,,2026-12-25T07:04-05:00
-234bc707ac290092cf9301880e952769,2026-12-29T20:00-05:00,NC State Wolfpack,Miami Hurricanes,,,,10.5,-119,156.5,,,,,,,,,,,,,,,,,10.5,,,,,,,2026-12-25T07:04-05:00
-acfeda6cc1ee0242b2126833f73262d5,2026-12-29T22:00-05:00,San Diego St Aztecs,UCLA Bruins,,,,9.5,-112,148.5,,,,,,,,,,,,,,,,,9.5,,,,,,,2026-12-25T07:04-05:00
+a510424cdc0771e98b35466d95527fb2,2026-12-29T12:00-05:00,Virginia Cavaliers,Clemson Tigers,,,,-10.5,-111,140.5,,,,,,,,,,,,,,,,,-10.5,,,,,,,2026-12-25T10:41-05:00
+32b9775f096e2a7e0f7c41d7e35d20de,2026-12-29T18:00-05:00,Syracuse Orange,Florida St Seminoles,,,,1.5,-118,160.5,,,,,,,,,,,,,,,,,1.5,,,,,,,2026-12-25T10:41-05:00
+234bc707ac290092cf9301880e952769,2026-12-29T20:00-05:00,NC State Wolfpack,Miami Hurricanes,,,,10.5,-119,156.5,,,,,,,,,,,,,,,,,10.5,,,,,,,2026-12-25T10:41-05:00
+acfeda6cc1ee0242b2126833f73262d5,2026-12-29T22:00-05:00,San Diego St Aztecs,UCLA Bruins,,,,9.5,-112,148.5,,,,,,,,,,,,,,,,,9.5,,,,,,,2026-12-25T10:41-05:00
