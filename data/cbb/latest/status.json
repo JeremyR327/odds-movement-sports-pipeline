@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "pulled_et": "2026-12-24T17:44-05:00",
+  "pulled_et": "2026-12-24T19:44-05:00",
   "espn": "ok 0 games",
   "torvik": "ok 365 teams (saved copy from today)",
   "tr": "ok 365 teams (2026-12-24 1529)",
@@ -8,7 +8,7 @@
   "espn_lines": "0/0 priced games have ESPN's DraftKings opener",
   "cbbd_lines": "skipped: every game today has tipped (nothing to price)",
   "dk_splits": "dk_CBB.csv has no games joined to ESPN",
-  "books": "ok 4 games, pulled 15:32",
+  "books": "ok 4 games, pulled 19:44",
   "context": "ok 976 box scores in view (0 fetched this run, 0 still to backfill), 499 teams",
   "games_written": 0,
   "with_line": 0,
