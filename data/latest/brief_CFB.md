@@ -1,10 +1,9 @@
-# CFB lines — DraftKings via ESPN, pull 17:39 ET (first pull today 07:04 ET)
+# CFB lines — DraftKings via ESPN, pull 19:44 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| San Diego State Aztecs @ UNLV Rebels (neutral) | Thu 12-24 07:00 PM | +1.5 → +3 → +6.5 | 51.5 → 50.5 → 50.5 | +114 → +195 | -135 → -238 | STEAM home 5; KEY 3; TODAY spr +3.5 |
 | Virginia Cavaliers @ Northwestern Wildcats (neutral) | Sat 12-26 12:00 PM | +1.5 → +2.5 → +2.5 | 42.5 → 43.5 → 42.5 | -110 → +114 | -110 → -135 | TODAY tot -1 |
 | James Madison Dukes @ Pittsburgh Panthers (neutral) | Sat 12-26 02:00 PM | -2.5 → -4.5 → -5.5 | 53.5 → 51.5 → 50.5 | -135 → -218 | +114 → +180 | STEAM away 3; KEY 3; TOTAL down 3; TODAY spr -1; TODAY tot -1 |
 | Illinois Fighting Illini @ North Carolina Tar Heels (neutral) | Sat 12-26 03:30 PM | +4 → +6.5 → +7 | 48.5 → 47.5 → 47.5 | +154 → +210 | -185 → -258 | STEAM home 3; KEY 7 |
