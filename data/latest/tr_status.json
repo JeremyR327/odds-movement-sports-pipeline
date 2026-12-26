@@ -1,7 +1,7 @@
 {
-  "pulled_et": "2026-12-25T15:29-05:00",
+  "pulled_et": "2026-12-26T15:29-05:00",
   "cookie_set": true,
-  "tr_picks_NFL": "ok 17 rows",
+  "tr_picks_NFL": "ok 20 rows",
   "tr_picks_NFL_logged_in": false,
   "tr_ratings_NFL": "ok 32 rows",
   "tr_ats_NFL": "ok 32 rows",
@@ -19,7 +19,7 @@
   "tr_splits_CFB": "ok 825 rows",
   "tr_ratings_more_CFB": "ok 414 rows",
   "tr_proj_CFB": "ok 0 games",
-  "tr_picks_NBA": "ok 15 rows",
+  "tr_picks_NBA": "ok 5 rows",
   "tr_picks_NBA_logged_in": false,
   "tr_ratings_NBA": "ok 30 rows",
   "tr_ats_NBA": "ok 30 rows",
