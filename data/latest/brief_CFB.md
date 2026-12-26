@@ -1,15 +1,15 @@
-# CFB lines — DraftKings via ESPN, pull 09:09 ET (first pull today 07:04 ET)
+# CFB lines — DraftKings via ESPN, pull 09:59 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Virginia Cavaliers @ Northwestern Wildcats (neutral) | Sat 12-26 12:00 PM | +1.5 → +3 → +3 | 42.5 → 43.5 → 43.5 | -110 → +124 | -110 → -148 | STEAM home 1.5; KEY 3 |
-| James Madison Dukes @ Pittsburgh Panthers (neutral) | Sat 12-26 02:00 PM | -2.5 → -7 → -7 | 53.5 → 50.5 → 50.5 | -135 → -278 | +114 → +225 | STEAM away 4.5; KEY 3/7; TOTAL down 3 |
-| Illinois Fighting Illini @ North Carolina Tar Heels (neutral) | Sat 12-26 03:30 PM | +4 → +7.5 → +7.5 | 48.5 → 46.5 → 46.5 | +154 → +225 | -185 → -278 | STEAM home 3.5; KEY 7; TOTAL down 2 |
-| Marshall Thundering Herd @ Central Michigan Chippewas (neutral) | Sat 12-26 05:30 PM | -2.5 → -4 → -4 | 49.5 → 43.5 → 43.5 | -125 → -180 | +105 → +150 | STEAM away 1.5; KEY 3; TOTAL down 6 |
+| Virginia Cavaliers @ Northwestern Wildcats (neutral) | Sat 12-26 12:00 PM | +1.5 → +3 → +1.5 | 42.5 → 43.5 → 44.5 | -110 → +105 | -110 → -125 | TOTAL up 2; TODAY spr -1.5; TODAY tot +1 |
+| James Madison Dukes @ Pittsburgh Panthers (neutral) | Sat 12-26 02:00 PM | -2.5 → -7 → -7.5 | 53.5 → 50.5 → 49.5 | -135 → -298 | +114 → +240 | STEAM away 5; KEY 3/7; TOTAL down 4; TODAY tot -1 |
+| Illinois Fighting Illini @ North Carolina Tar Heels (neutral) | Sat 12-26 03:30 PM | +4 → +7.5 → +7.5 | 48.5 → 46.5 → 46.5 | +154 → +235 | -185 → -290 | STEAM home 3.5; KEY 7; TOTAL down 2 |
+| Marshall Thundering Herd @ Central Michigan Chippewas (neutral) | Sat 12-26 05:30 PM | -2.5 → -4 → -4.5 | 49.5 → 43.5 → 43.5 | -125 → -198 | +105 → +164 | STEAM away 2; KEY 3; TOTAL down 6 |
 | Minnesota Golden Gophers @ UCF Knights (neutral) | Sat 12-26 07:30 PM | +3.5 → +3.5 → +3.5 | 41.5 → 41.5 → 41.5 | +136 → +150 | -162 → -180 | - |
-| Army Black Knights @ Virginia Tech Hokies (neutral) | Mon 12-28 02:00 PM | +3.5 → +1.5 → +1.5 | 50.5 → 48.5 → 48.5 | +130 → +110 | -155 → -130 | STEAM away 2; KEY 3; TOTAL down 2 |
+| Army Black Knights @ Virginia Tech Hokies (neutral) | Mon 12-28 02:00 PM | +3.5 → +1.5 → +1.5 | 50.5 → 48.5 → 47.5 | +130 → +110 | -155 → -130 | STEAM away 2; KEY 3; TOTAL down 3; TODAY tot -1 |
 | Duke Blue Devils @ Arizona Wildcats (neutral) | Mon 12-28 05:00 PM | +5.5 → +5.5 → +5.5 | 51.5 → 51.5 → 51.5 | +170 → +180 | -205 → -218 | - |
 | East Carolina Pirates @ South Carolina Gamecocks (neutral) | Tue 12-29 02:00 PM | +11.5 → +15.5 → +15.5 | 45.5 → 46.5 → 46.5 | +410 → +470 | -550 → -650 | STEAM home 4; KEY 14 |
 | Oklahoma State Cowboys @ Clemson Tigers (neutral) | Tue 12-29 05:30 PM | -2.5 → +2.5 → +2.5 | 52.5 → 51.5 → 51.5 | -142 → +114 | +120 → -135 | STEAM home 5; FLIP |
