@@ -1,13 +1,13 @@
-# NFL lines — DraftKings via ESPN, pull 07:04 ET (first pull today 07:04 ET)
+# NFL lines — DraftKings via ESPN, pull 09:09 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 1.5+; KEY = crossed a key number (3/7/10); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Cincinnati Bengals @ Indianapolis Colts | Sat 12-26 04:30 PM | -1.5 → -9.5 → -9.5 | 52.5 → 53.5 → 53.5 | -125 → -434 | +105 → +340 | STEAM away 8; KEY 3/7 |
-| Washington Commanders @ Minnesota Vikings | Sat 12-26 08:00 PM | +2.5 → +7 → +7 | 46.5 → 42.5 → 42.5 | +120 → +280 | -142 → -349 | STEAM home 4.5; KEY 3/7; TOTAL down 4 |
-| Tampa Bay Buccaneers @ Atlanta Falcons | Sun 12-27 01:00 PM | -1.5 → -3 → -3 | 45.5 → 41.5 → 41.5 | -125 → -172 | +105 → +144 | STEAM away 1.5; KEY 3; TOTAL down 4 |
-| Los Angeles Chargers @ Miami Dolphins | Sun 12-27 01:00 PM | -7 → -4.5 → -4.5 | 44.5 → 42.5 → 42.5 | -340 → -214 | +270 → +178 | STEAM home 2.5; KEY 7; TOTAL down 2 |
+| Cincinnati Bengals @ Indianapolis Colts | Sat 12-26 04:30 PM | -1.5 → -9.5 → -9.5 | 52.5 → 53.5 → 53.5 | -125 → -456 | +105 → +354 | STEAM away 8; KEY 3/7 |
+| Washington Commanders @ Minnesota Vikings | Sat 12-26 08:00 PM | +2.5 → +7 → +7 | 46.5 → 42.5 → 42.5 | +120 → +278 | -142 → -346 | STEAM home 4.5; KEY 3/7; TOTAL down 4 |
+| Tampa Bay Buccaneers @ Atlanta Falcons | Sun 12-27 01:00 PM | -1.5 → -3 → -3 | 45.5 → 41.5 → 41.5 | -125 → -173 | +105 → +146 | STEAM away 1.5; KEY 3; TOTAL down 4 |
+| Los Angeles Chargers @ Miami Dolphins | Sun 12-27 01:00 PM | -7 → -4.5 → -4.5 | 44.5 → 42.5 → 42.5 | -340 → -213 | +270 → +178 | STEAM home 2.5; KEY 7; TOTAL down 2 |
 | Arizona Cardinals @ New Orleans Saints | Sun 12-27 01:00 PM | +5.5 → +6.5 → +6.5 | 44.5 → 45.5 → 45.5 | +205 → +225 | -250 → -274 | - |
 | New England Patriots @ New York Jets | Sun 12-27 01:00 PM | -6.5 → +3 → +3 | 41.5 → 41.5 → 41.5 | -285 → +128 | +230 → -152 | STEAM home 9.5; FLIP |
 | Carolina Panthers @ Pittsburgh Steelers | Sun 12-27 01:00 PM | +3.5 → -3 → -3 | 41.5 → 42.5 → 42.5 | +160 → -150 | -192 → +127 | STEAM away 6.5; FLIP |
