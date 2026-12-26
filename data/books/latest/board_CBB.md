@@ -1,4 +1,4 @@
-# Lines across books — CBB (pulled 2026-12-26 07:04 ET, The Odds API)
+# Lines across books — CBB (pulled 2026-12-26 10:41 ET, The Odds API)
 
 Spread = AWAY team's number. PIN = Pinnacle (public-site odds, can lag a little), NOV = Novig, KAL = Kalshi. Market = median of PIN/DK/BOL/LV. LAG = FanDuel or Novig 1+ pt better than the market on a side (totals 1.5+): the bettable number hasn't caught up. Tracked on CLV, not a bet by itself. Lines priced outside -160/+140 (empty exchange books, alt lines) and games already started are dropped.
 

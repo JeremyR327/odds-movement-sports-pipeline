@@ -1,14 +1,14 @@
 {
   "date": "2026-12-26",
-  "pulled_et": "2026-12-26T07:04-05:00",
+  "pulled_et": "2026-12-26T10:41-05:00",
   "espn": "ok 0 games",
-  "torvik": "ok 365 teams (CollegeBasketballData adjusted efficiency, 68 poss); pace from TeamRankings for 353 teams",
+  "torvik": "ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams",
   "tr": "ok 365 teams (2026-12-25 1529)",
   "bpi": "ok 365 teams",
   "espn_lines": "0/0 priced games have ESPN's DraftKings opener",
   "cbbd_lines": "skipped: every game today has tipped (nothing to price)",
   "dk_splits": "dk_CBB.csv has no games joined to ESPN",
-  "books": "ok 4 games, pulled 07:04",
+  "books": "ok 4 games, pulled 10:41",
   "context": "ok 926 box scores in view (0 fetched this run, 0 still to backfill), 494 teams",
   "games_written": 0,
   "with_line": 0,
@@ -24,7 +24,7 @@
   "fat_flags": 0,
   "alt_flags": 0,
   "unmatched": [],
-  "sources": "espn ok 0 games \u00b7 espn_lines 0/0 priced games have ESPN's DraftKings opener \u00b7 torvik ok 365 teams (CollegeBasketballData adjusted efficiency, 68 poss); pace from TeamRankings for 353 teams \u00b7 tr ok 365 teams (2026-12-25 1529) \u00b7 bpi ok 365 teams",
+  "sources": "espn ok 0 games \u00b7 espn_lines 0/0 priced games have ESPN's DraftKings opener \u00b7 torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams \u00b7 tr ok 365 teams (2026-12-25 1529) \u00b7 bpi ok 365 teams",
   "results": "no earlier slate files yet",
   "season_graded": 1757
 }
