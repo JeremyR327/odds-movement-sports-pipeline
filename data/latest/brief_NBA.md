@@ -1,10 +1,10 @@
-# NBA lines — DraftKings via ESPN, pull 17:39 ET (first pull today 07:04 ET)
+# NBA lines — DraftKings via ESPN, pull 19:44 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Oklahoma City Thunder @ Minnesota Timberwolves | Fri 12-25 08:00 PM | -3.5 → +5.5 → +4.5 | 231.5 → 223.5 → 223.5 | -170 → +149 | +142 → -178 | STEAM home 8; FLIP; TOTAL down 8; TODAY spr -1 |
+| Oklahoma City Thunder @ Minnesota Timberwolves | Fri 12-25 08:00 PM | -3.5 → +5.5 → +4.5 | 231.5 → 223.5 → 223.5 | -170 → +150 | +142 → -179 | STEAM home 8; FLIP; TOTAL down 8; TODAY spr -1 |
 | Denver Nuggets @ Golden State Warriors | Fri 12-25 10:30 PM | -2.5 → -4.5 → -4.5 | 233.5 → 234.5 → 235.5 | -135 → -185 | +114 → +155 | STEAM away 2; TOTAL up 2; TODAY tot +1 |
 | Portland Trail Blazers @ Washington Wizards | Sat 12-26 01:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Charlotte Hornets @ Atlanta Hawks | Sat 12-26 03:30 PM | - → - → - | - → - → - | - → - | - → - | - |
