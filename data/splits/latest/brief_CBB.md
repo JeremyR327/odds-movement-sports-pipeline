@@ -1,6 +1,6 @@
-# CBB — DK splits + DraftKings lines, pulled 2026-12-27 07:04 ET
+# CBB — DK splits + DraftKings lines, pulled 2026-12-27 09:09 ET
 
-Splits: DK Network, 7 games (page 'Updated' times: 7:02 AM). Lines: 0704_lines_CBB.csv (DraftKings via ESPN; spread = AWAY team's number, open → now). Open = ESPN's DraftKings opener.
+Splits: DK Network, 7 games (page 'Updated' times: 9:08 AM). Lines: 0909_lines_CBB.csv (DraftKings via ESPN; spread = AWAY team's number, open → now). Open = ESPN's DraftKings opener.
 Splits cells = handle% / bets% for the AWAY side (spread, ML) or the Over (total); home/Under = 100 minus.
 Flags: PUB 65%+ bets · SHARP handle−bets ≥ +15 · RLM line moved toward the side with <50% of bets · STEAM 1.5+ · KEY number crossed · TOTAL moved 2+ (CFB) / 1.5+ (NFL).
 Rows sorted by signal (RLM and SHARP first). Verify every flag against the numbers.
