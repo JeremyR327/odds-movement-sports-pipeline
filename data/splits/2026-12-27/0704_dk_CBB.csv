@@ -1,0 +1,8 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-27T07:04-05:00,Mon 12/28 8:00 PM,ULM,Oklahoma,401906814,2433,24.5,25.5,144.5,144.5,ESPN open,24.5,144.5,ULM +25.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-27T07:04-05:00,Mon 12/28 8:00 PM,Washington State,LSU,401921814,265,19.5,20.5,152.5,152.5,ESPN open,19.5,152.5,Washington State +20.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-27T07:04-05:00,Mon 12/28 8:00 PM,West Florida,Tarleton State,401922258,2697,8.5,7.5,142.5,143.5,ESPN open,8.5,142.5,West Florida +7.5,0,0,100,100,,,,,,,THIN spread sample,0
+2026-12-27T07:04-05:00,Tue 12/29 12:00 PM,Virginia,Clemson,,258,,,,,,,,Virginia -10.5,100,89,0,11,100,83,,,,,THIN spread sample,0
+2026-12-27T07:04-05:00,Tue 12/29 6:00 PM,Syracuse,Florida State,,183,,,,,,,,Syracuse -1.5,86,50,14,50,0,27,73,80,,,SHARP Syracuse -1.5 +36,2
+2026-12-27T07:04-05:00,Tue 12/29 8:00 PM,NC State,Miami FL,,152,,,,,,,,NC State +10.5,51,24,49,76,1,50,,,,,PUB Miami FL -10.5 76%; SHARP NC State +10.5 +27; SHARP Under +49,5
+2026-12-27T07:04-05:00,Tue 12/29 10:00 PM,San Diego State,UCLA,,21,,,,,,,,San Diego State +9.5,73,11,27,89,16,50,,,,,PUB UCLA -9.5 89%; SHARP San Diego State +9.5 +62; SHARP Under +34,5
