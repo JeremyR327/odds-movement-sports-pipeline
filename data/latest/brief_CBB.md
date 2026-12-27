@@ -1,11 +1,9 @@
-# CBB lines — DraftKings via ESPN, pull 12:39 ET (first pull today 07:04 ET)
+# CBB lines — DraftKings via ESPN, pull 15:29 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Cleary University Cougars @ Duquesne Dukes | Sun 12-27 02:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Missouri Baptist Spartans @ Saint Louis Billikens | Sun 12-27 03:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Our Lady of the Lake Saints @ Sam Houston Bearkats | Sun 12-27 03:30 PM | - → - → - | - → - → - | - → - | - → - | - |
 | McDaniel Green Terror @ George Mason Patriots | Sun 12-27 04:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Cairn Highlanders @ Drexel Dragons | Mon 12-28 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
@@ -22,7 +20,7 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Columbia (SC) Fighting Koalas @ UNC Wilmington Seahawks | Mon 12-28 05:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Lynchburg Hornets @ Longwood Lancers | Mon 12-28 05:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Evergreen State Geoducks @ Portland Pilots | Mon 12-28 05:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Charleston Southern Buccaneers @ Old Dominion Monarchs | Mon 12-28 05:00 PM | +16.5 → +13.5 → +13.5 | 144.5 → 144.5 → 144.5 | - → - | - → - | STEAM away 3 |
+| Charleston Southern Buccaneers @ Old Dominion Monarchs | Mon 12-28 05:00 PM | +16.5 → +13.5 → +13.5 | 144.5 → 144.5 → 144.5 | +730 → +730 | -1040 → -1040 | STEAM away 3 |
 | Johns Hopkins Blue Jays @ Towson Tigers | Mon 12-28 06:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Jackson State Tigers @ Ole Miss Rebels | Mon 12-28 07:00 PM | +33.5 → +34.5 → +34.5 | 142.5 → 142.5 → 142.5 | - → - | - → - | - |
 | Gardner-Webb Runnin' Bulldogs @ Kentucky Wildcats | Mon 12-28 07:00 PM | +32.5 → +30.5 → +30.5 | 148.5 → 147.5 → 147.5 | - → - | - → - | STEAM away 2 |
@@ -32,8 +30,8 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Mississippi Valley State Delta Devils @ Texas Tech Red Raiders | Mon 12-28 07:30 PM | +36.5 → +36.5 → +36.5 | 135.5 → 135.5 → 135.5 | - → - | - → - | - |
 | Bethel (TN) Wildcats @ Western Kentucky Hilltoppers | Mon 12-28 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Stetson Hatters @ Central Arkansas Bears | Mon 12-28 07:30 PM | +13.5 → - → +13.5 | 156.5 → - → 156.5 | +630 → +630 | -880 → -880 | - |
-| Campbell Fighting Camels @ Mississippi State Bulldogs | Mon 12-28 07:30 PM | +16.5 → +16.5 → +16.5 | 154.5 → 153.5 → 153.5 | - → - | - → - | - |
-| Washington State Cougars @ LSU Tigers | Mon 12-28 08:00 PM | +19.5 → +20.5 → +20.5 | 152.5 → 152.5 → 152.5 | - → - | - → - | - |
+| Campbell Fighting Camels @ Mississippi State Bulldogs | Mon 12-28 07:30 PM | +16.5 → +16.5 → +16.5 | 154.5 → 153.5 → 153.5 | +1140 → +1220 | -1860 → -2100 | - |
+| Washington State Cougars @ LSU Tigers | Mon 12-28 08:00 PM | +19.5 → +20.5 → +20.5 | 152.5 → 152.5 → 152.5 | +1620 → +1740 | -3100 → -3500 | - |
 | Mobile Rams @ South Alabama Jaguars | Mon 12-28 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Benedictine Mesa Redhawks @ Northern Arizona Lumberjacks | Mon 12-28 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Brescia Bearcats @ Southern Indiana Screaming Eagles | Mon 12-28 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
@@ -43,4 +41,4 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Incarnate Word Cardinals @ Arizona Wildcats | Mon 12-28 09:00 PM | +38.5 → +36.5 → +36.5 | 148.5 → 149.5 → 150.5 | - → - | - → - | STEAM away 2; TOTAL up 2; TODAY tot +1 |
 | Northwest Indian RedHawks @ Idaho State Bengals | Mon 12-28 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Pacific Union Pioneers @ UC Davis Aggies | Mon 12-28 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Cornell Big Red @ Washington Huskies | Mon 12-28 10:00 PM | +12.5 → +13.5 → +14.5 | 160.5 → 159.5 → 159.5 | - → - | - → - | STEAM home 2; TODAY spr +1 |
+| Cornell Big Red @ Washington Huskies | Mon 12-28 10:00 PM | +12.5 → +13.5 → +14.5 | 160.5 → 159.5 → 159.5 | +730 → +730 | -1040 → -1040 | STEAM home 2; TODAY spr +1 |
