@@ -1,5 +1,14 @@
 event_id,commence_et,away,home,PIN_spread_away,PIN_spread_price,PIN_total,DK_spread_away,DK_spread_price,DK_total,FD_spread_away,FD_spread_price,FD_total,NOV_spread_away,NOV_spread_price,NOV_total,BOL_spread_away,BOL_spread_price,BOL_total,LV_spread_away,LV_spread_price,LV_total,KAL_spread_away,KAL_spread_price,KAL_total,spread_range,spread_median,MKT_spread_away,lag_flag,lag_side,lag_spread_away,lag_book,lag_ref,pulled_et
-a510424cdc0771e98b35466d95527fb2,2026-12-29T12:00-05:00,Virginia Cavaliers,Clemson Tigers,,,,-10.5,-111,140.5,,,,,,,,,,,,,-10.5,104,140.5,0.0,-10.5,,,,,,,2026-12-26T15:31-05:00
-32b9775f096e2a7e0f7c41d7e35d20de,2026-12-29T18:00-05:00,Syracuse Orange,Florida St Seminoles,,,,1.5,-118,160.5,,,,,,,,,,,,,1.5,-138,159.5,0.0,1.5,,,,,,,2026-12-26T15:31-05:00
-234bc707ac290092cf9301880e952769,2026-12-29T20:00-05:00,NC State Wolfpack,Miami Hurricanes,,,,10.5,-119,156.5,,,,,,,,,,,,,,,,,10.5,,,,,,,2026-12-26T15:31-05:00
-acfeda6cc1ee0242b2126833f73262d5,2026-12-29T22:00-05:00,San Diego St Aztecs,UCLA Bruins,,,,9.5,-112,148.5,,,,,,,,,,,,,9.5,-117,147.5,0.0,9.5,,,,,,,2026-12-26T15:31-05:00
+b0d271e9ede8a6cbda8abe843811259f,2026-12-28T17:00-05:00,Charleston Southern Buccaneers,Old Dominion Monarchs,,,,16.5,-110,144.5,,,,16.5,-160,,,,,,,,,,,0.0,16.5,,,,,,,2026-12-26T19:44-05:00
+d326057374497f1602ae8d72ef618254,2026-12-28T19:00-05:00,Gardner-Webb Bulldogs,Kentucky Wildcats,,,,32.5,-109,148.5,,,,,,,,,,,,,,,,,32.5,,,,,,,2026-12-26T19:44-05:00
+1c01d567fb86e496895ccc9337c1f16f,2026-12-28T19:00-05:00,Jackson St Tigers,Ole Miss Rebels,,,,33.5,-111,142.5,,,,,,,,,,,,,,,,,33.5,,,,,,,2026-12-26T19:44-05:00
+6e25088f50cd8557f2fbf145a870ad55,2026-12-28T19:30-05:00,Campbell Fighting Camels,Mississippi St Bulldogs,,,,16.5,-112,153.5,,,,16.5,-138,153.5,,,,,,,16.5,-122,153.5,0.0,16.5,,,,,,,2026-12-26T19:44-05:00
+5842eba937740ae02ed257b67881dc26,2026-12-28T20:00-05:00,Washington St Cougars,LSU Tigers,,,,20.5,-114,152.5,,,,20.5,-150,,,,,,,,19.5,-113,152.5,1.0,20.5,,,,,,,2026-12-26T19:44-05:00
+7fefbb55e86ca0d1c686e91830da7017,2026-12-28T20:00-05:00,UL Monroe Warhawks,Oklahoma Sooners,,,,25.5,-108,144.5,,,,,,,,,,,,,,,144.5,,25.5,,,,,,,2026-12-26T19:44-05:00
+187caecaf091f8458d10647c13cb7c38,2026-12-28T20:00-05:00,West Florida Argonauts,Tarleton State Texans,,,,8.5,-114,142.5,,,,,,,,,,,,,,,,,8.5,,,,,,,2026-12-26T19:44-05:00
+d98dd78f86ea6c6296b9191a1f193391,2026-12-28T21:00-05:00,Incarnate Word Cardinals,Arizona Wildcats,,,,38.5,-104,148.5,,,,,,,,,,,,,,,,,38.5,,,,,,,2026-12-26T19:44-05:00
+05df94b23600bcb58539bac252393ba0,2026-12-28T22:00-05:00,Cornell Big Red,Washington Huskies,,,,13.5,-112,159.5,,,,,,,,,,,,,15.5,-150,160.5,2.0,14.5,,,,,,,2026-12-26T19:44-05:00
+a510424cdc0771e98b35466d95527fb2,2026-12-29T12:00-05:00,Virginia Cavaliers,Clemson Tigers,,,,-10.5,-111,140.5,,,,,,,,,,,,,-10.5,-108,140.5,0.0,-10.5,,,,,,,2026-12-26T19:44-05:00
+32b9775f096e2a7e0f7c41d7e35d20de,2026-12-29T18:00-05:00,Syracuse Orange,Florida St Seminoles,,,,-1.5,-103,160.5,,,,,,,,,,,,,1.5,-127,158.5,3.0,0.0,,,,,,,2026-12-26T19:44-05:00
+234bc707ac290092cf9301880e952769,2026-12-29T20:00-05:00,NC State Wolfpack,Miami Hurricanes,,,,10.5,-119,156.5,,,,,,,,,,,,,,,,,10.5,,,,,,,2026-12-26T19:44-05:00
+acfeda6cc1ee0242b2126833f73262d5,2026-12-29T22:00-05:00,San Diego St Aztecs,UCLA Bruins,,,,9.5,-112,148.5,,,,,,,,,,,,,9.5,-122,147.5,0.0,9.5,,,,,,,2026-12-26T19:44-05:00
