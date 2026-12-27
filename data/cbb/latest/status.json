@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "pulled_et": "2026-12-27T10:41-05:00",
+  "pulled_et": "2026-12-27T13:44-05:00",
   "espn": "ok 4 games",
   "torvik": "ok 365 teams (saved copy from today)",
   "tr": "ok 365 teams (2026-12-26 1529)",
@@ -8,7 +8,7 @@
   "espn_lines": "0/0 priced games have ESPN's DraftKings opener",
   "cbbd_lines": "ok 0 games; books: none",
   "cbbd_sign_check": "0/0 games agree with ESPN on the favorite",
-  "dk_splits": "ok 4 games, pulled 09:59",
+  "dk_splits": "ok 8 games, pulled 12:39",
   "books": "ok 15 games, pulled 10:41",
   "context": "ok 805 box scores in view (0 fetched this run, 0 still to backfill), 489 teams",
   "games_written": 1,
