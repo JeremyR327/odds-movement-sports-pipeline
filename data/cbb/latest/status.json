@@ -1,15 +1,15 @@
 {
   "date": "2026-12-27",
-  "pulled_et": "2026-12-27T07:04-05:00",
+  "pulled_et": "2026-12-27T10:41-05:00",
   "espn": "ok 4 games",
-  "torvik": "ok 365 teams (barttorvik)",
+  "torvik": "ok 365 teams (saved copy from today)",
   "tr": "ok 365 teams (2026-12-26 1529)",
   "bpi": "ok 365 teams",
   "espn_lines": "0/0 priced games have ESPN's DraftKings opener",
   "cbbd_lines": "ok 0 games; books: none",
   "cbbd_sign_check": "0/0 games agree with ESPN on the favorite",
-  "dk_splits": "ok 3 games, pulled 07:04",
-  "books": "ok 15 games, pulled 07:04",
+  "dk_splits": "ok 4 games, pulled 09:59",
+  "books": "ok 15 games, pulled 10:41",
   "context": "ok 805 box scores in view (0 fetched this run, 0 still to backfill), 489 teams",
   "games_written": 1,
   "with_line": 0,
@@ -29,7 +29,7 @@
     "Our Lady of the Lake Saints @ Sam Houston Bearkats",
     "McDaniel Green Terror @ George Mason Patriots"
   ],
-  "sources": "espn ok 4 games \u00b7 espn_lines 0/0 priced games have ESPN's DraftKings opener \u00b7 torvik ok 365 teams (barttorvik) \u00b7 tr ok 365 teams (2026-12-26 1529) \u00b7 bpi ok 365 teams",
+  "sources": "espn ok 4 games \u00b7 espn_lines 0/0 priced games have ESPN's DraftKings opener \u00b7 torvik ok 365 teams (saved copy from today) \u00b7 tr ok 365 teams (2026-12-26 1529) \u00b7 bpi ok 365 teams",
   "results": "no earlier slate files yet",
   "season_graded": 1757
 }
