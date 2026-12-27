@@ -1,0 +1,5 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-27T15:29-05:00,401873152,Sun 12-27 04:05 PM,Tennessee Titans,Las Vegas Raiders,TEN,LV,DraftKings,1.5,2.5,100.0,43.5,51.5,105.0,125.0,-125.0,-148.0,,10,13,1.5,ok
+2026-12-27T15:29-05:00,401873153,Sun 12-27 04:25 PM,San Francisco 49ers,Kansas City Chiefs,SF,KC,DraftKings,2.5,-2.5,-107.0,46.5,47.5,130.0,-134.0,-155.0,113.0,,25,12,2.5,ok
+2026-12-27T15:29-05:00,401873154,Sun 12-27 08:20 PM,Jacksonville Jaguars,Dallas Cowboys,JAX,DAL,DraftKings,2.5,-3.0,-118.0,51.5,56.5,120.0,-179.0,-142.0,150.0,,30,6,2.5,ok
+2026-12-27T15:29-05:00,401873155,Mon 12-28 08:15 PM,New York Giants,Detroit Lions,NYG,DET,DraftKings,5.5,6.0,-108.0,48.5,50.5,200.0,236.0,-245.0,-289.0,,19,8,5.5,ok
