@@ -1,10 +1,10 @@
-# CFB lines — DraftKings via ESPN, pull 07:04 ET (first pull today 07:04 ET)
+# CFB lines — DraftKings via ESPN, pull 09:09 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Army Black Knights @ Virginia Tech Hokies (neutral) | Mon 12-28 02:00 PM | +3.5 → +1.5 → +1.5 | 50.5 → 45.5 → 45.5 | +130 → +100 | -155 → -120 | STEAM away 2; KEY 3; TOTAL down 5 |
+| Army Black Knights @ Virginia Tech Hokies (neutral) | Mon 12-28 02:00 PM | +3.5 → +1.5 → +1.5 | 50.5 → 45.5 → 45.5 | +130 → -105 | -155 → -115 | STEAM away 2; KEY 3; TOTAL down 5 |
 | Duke Blue Devils @ Arizona Wildcats (neutral) | Mon 12-28 05:00 PM | +5.5 → +7 → +7 | 51.5 → 51.5 → 51.5 | +170 → +205 | -205 → -250 | STEAM home 1.5; KEY 7 |
 | East Carolina Pirates @ South Carolina Gamecocks (neutral) | Tue 12-29 02:00 PM | +11.5 → +14.5 → +14.5 | 45.5 → 46.5 → 46.5 | +410 → +490 | -550 → -675 | STEAM home 3; KEY 14 |
 | Oklahoma State Cowboys @ Clemson Tigers (neutral) | Tue 12-29 05:30 PM | -2.5 → +2.5 → +2.5 | 52.5 → 51.5 → 51.5 | -142 → +114 | +120 → -135 | STEAM home 5; FLIP |

@@ -1,16 +1,16 @@
-# NFL lines — DraftKings via ESPN, pull 07:04 ET (first pull today 07:04 ET)
+# NFL lines — DraftKings via ESPN, pull 09:09 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 1.5+; KEY = crossed a key number (3/7/10); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
 | Tampa Bay Buccaneers @ Atlanta Falcons | Sun 12-27 01:00 PM | -1.5 → -3.5 → -3.5 | 45.5 → 40.5 → 40.5 | -125 → -182 | +105 → +153 | STEAM away 2; KEY 3; TOTAL down 5 |
-| Los Angeles Chargers @ Miami Dolphins | Sun 12-27 01:00 PM | -7 → -4.5 → -4.5 | 44.5 → 42.5 → 42.5 | -340 → -210 | +270 → +175 | STEAM home 2.5; KEY 7; TOTAL down 2 |
-| Arizona Cardinals @ New Orleans Saints | Sun 12-27 01:00 PM | +5.5 → +7 → +7 | 44.5 → 44.5 → 44.5 | +205 → +279 | -250 → -347 | STEAM home 1.5; KEY 7 |
-| New England Patriots @ New York Jets | Sun 12-27 01:00 PM | -6.5 → +2.5 → +2.5 | 41.5 → 40.5 → 40.5 | -285 → +118 | +230 → -139 | STEAM home 9; FLIP |
-| Carolina Panthers @ Pittsburgh Steelers | Sun 12-27 01:00 PM | +3.5 → -2.5 → -2.5 | 41.5 → 42.5 → 42.5 | +160 → -150 | -192 → +127 | STEAM away 6; FLIP |
-| Cleveland Browns @ Baltimore Ravens | Sun 12-27 01:00 PM | +9.5 → +3 → +3 | 43.5 → 41.5 → 41.5 | +340 → +131 | -440 → -155 | STEAM away 6.5; KEY 3/7; TOTAL down 2 |
-| Tennessee Titans @ Las Vegas Raiders | Sun 12-27 04:05 PM | +1.5 → +3 → +3 | 43.5 → 51.5 → 51.5 | +105 → +133 | -125 → -157 | STEAM home 1.5; KEY 3; TOTAL up 8 |
-| San Francisco 49ers @ Kansas City Chiefs | Sun 12-27 04:25 PM | +2.5 → -3 → -3 | 46.5 → 46.5 → 46.5 | +130 → -156 | -155 → +132 | STEAM away 5.5; FLIP |
-| Jacksonville Jaguars @ Dallas Cowboys | Sun 12-27 08:20 PM | +2.5 → -3.5 → -3.5 | 51.5 → 54.5 → 54.5 | +120 → -182 | -142 → +153 | STEAM away 6; FLIP; TOTAL up 3 |
+| Los Angeles Chargers @ Miami Dolphins | Sun 12-27 01:00 PM | -7 → -4.5 → -4.5 | 44.5 → 42.5 → 42.5 | -340 → -220 | +270 → +183 | STEAM home 2.5; KEY 7; TOTAL down 2 |
+| Arizona Cardinals @ New Orleans Saints | Sun 12-27 01:00 PM | +5.5 → +7 → +7 | 44.5 → 44.5 → 44.5 | +205 → +277 | -250 → -345 | STEAM home 1.5; KEY 7 |
+| New England Patriots @ New York Jets | Sun 12-27 01:00 PM | -6.5 → +2.5 → +2.5 | 41.5 → 40.5 → 40.5 | -285 → +117 | +230 → -139 | STEAM home 9; FLIP |
+| Carolina Panthers @ Pittsburgh Steelers | Sun 12-27 01:00 PM | +3.5 → -2.5 → -3 | 41.5 → 42.5 → 42.5 | +160 → -159 | -192 → +134 | STEAM away 6.5; FLIP |
+| Cleveland Browns @ Baltimore Ravens | Sun 12-27 01:00 PM | +9.5 → +3 → +3 | 43.5 → 41.5 → 42.5 | +340 → +135 | -440 → -160 | STEAM away 6.5; KEY 3/7; TODAY tot +1 |
+| Tennessee Titans @ Las Vegas Raiders | Sun 12-27 04:05 PM | +1.5 → +3 → +3 | 43.5 → 51.5 → 51.5 | +105 → +130 | -125 → -154 | STEAM home 1.5; KEY 3; TOTAL up 8 |
+| San Francisco 49ers @ Kansas City Chiefs | Sun 12-27 04:25 PM | +2.5 → -3 → -2.5 | 46.5 → 46.5 → 47.5 | +130 → -150 | -155 → +126 | STEAM away 5; FLIP; TODAY tot +1 |
+| Jacksonville Jaguars @ Dallas Cowboys | Sun 12-27 08:20 PM | +2.5 → -3.5 → -3 | 51.5 → 54.5 → 55.5 | +120 → -175 | -142 → +147 | STEAM away 5.5; FLIP; TOTAL up 4; TODAY tot +1 |
 | New York Giants @ Detroit Lions | Mon 12-28 08:15 PM | +5.5 → +6 → +6 | 48.5 → 50.5 → 50.5 | +200 → +234 | -245 → -286 | TOTAL up 2 |
