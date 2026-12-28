@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-28, pulled 2026-12-28 07:05 ET
+# College basketball injuries for 2026-12-28, pulled 2026-12-28 10:41 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,7 +6,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| Virginia Lynchburg @ South Carolina Upstate 2:00 PM | not Division I / not matched | not found |
 | Florida Tech @ Florida Gulf Coast 2:00 PM | not Division I / not matched | none listed |
 | Southern New Orleans @ Southern 3:00 PM | not Division I / not matched | not found |
 | Columbia (SC) @ UNC Wilmington 5:00 PM | not Division I / not matched | none listed |
@@ -24,3 +23,4 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 | Incarnate Word @ Arizona 9:00 PM | none listed | R. Godfrey (F) **Out**, Eligibility, Tue, Nov 17 |
 | Pacific Union @ UC Davis 9:00 PM | not Division I / not matched | none listed |
 | Cornell @ Washington 10:00 PM | none listed | M. Traore (F) **Out**, Undisclosed, Mon, Nov 30; W. Yates III (G) **Out**, Calf, Sat, Nov 28 |
+| Virginia Lynchburg @ South Carolina Upstate 2:00 PM | not Division I / not matched | not found |
