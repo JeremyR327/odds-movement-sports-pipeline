@@ -1,16 +1,14 @@
 {
- "pulled_et": "2026-12-28 13:44",
+ "pulled_et": "2026-12-28 17:44",
  "date": "2026-12-28",
- "games": 18,
+ "games": 13,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
  "rows_read": 170,
  "slate_teams_not_found": [
-  "Southern",
   "Ole Miss",
-  "UL Monroe",
-  "South Carolina Upstate"
+  "UL Monroe"
  ],
  "slate_teams_mismatch": [],
  "unknown_headings": [

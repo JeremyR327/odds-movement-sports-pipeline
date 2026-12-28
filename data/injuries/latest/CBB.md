@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-28, pulled 2026-12-28 13:44 ET
+# College basketball injuries for 2026-12-28, pulled 2026-12-28 17:44 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,10 +6,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| Florida Tech @ Florida Gulf Coast 2:00 PM | not Division I / not matched | none listed |
-| Southern New Orleans @ Southern 3:00 PM | not Division I / not matched | not found |
-| Columbia (SC) @ UNC Wilmington 5:00 PM | not Division I / not matched | none listed |
-| Charleston Southern @ Old Dominion 5:00 PM | none listed | N. Eddy (G) **Questionable**, Undisclosed, Tue, Dec 15; Z. Weluche-Ume (F) **Questionable**, Undisclosed, Mon, Nov 23 |
 | Jackson State @ Ole Miss 7:00 PM | none listed | not found |
 | Gardner-Webb @ Kentucky 7:00 PM | none listed | O. N’Diaye (F) **Questionable**, Ankle, Tue, Dec 15; T. Noah (F) **Out**, Hamstring, Wed, Oct 21 |
 | Notre Dame (MD) @ James Madison 7:00 PM | not Division I / not matched | C. Reilly (G) **Questionable**, Undisclosed, Tue, Dec 15; K. Windham (G) **Questionable**, Undisclosed, Tue, Dec 15 |
@@ -23,4 +19,3 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 | Incarnate Word @ Arizona 9:00 PM | none listed | R. Godfrey (F) **Out**, Eligibility, Tue, Nov 17 |
 | Pacific Union @ UC Davis 9:00 PM | not Division I / not matched | none listed |
 | Cornell @ Washington 10:00 PM | none listed | M. Traore (F) **Out**, Undisclosed, Mon, Nov 30; W. Yates III (G) **Out**, Calf, Sat, Nov 28 |
-| Virginia Lynchburg @ South Carolina Upstate 2:00 PM | not Division I / not matched | not found |
