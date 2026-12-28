@@ -1,4 +1,4 @@
-# CBB lines — DraftKings via ESPN, pull 17:39 ET (first pull today 07:04 ET)
+# CBB lines — DraftKings via ESPN, pull 19:44 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
@@ -27,15 +27,15 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Pfeiffer Falcons @ High Point Panthers | Mon 12-28 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Mississippi Valley State Delta Devils @ Texas Tech Red Raiders | Mon 12-28 07:30 PM | +36.5 → +36.5 → +36.5 | 135.5 → 135.5 → 135.5 | - → - | - → - | - |
 | Bethel (TN) Wildcats @ Western Kentucky Hilltoppers | Mon 12-28 07:30 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Stetson Hatters @ Central Arkansas Bears | Mon 12-28 07:30 PM | +13.5 → - → +13.5 | 156.5 → - → 156.5 | +630 → +630 | -880 → -880 | - |
-| Campbell Fighting Camels @ Mississippi State Bulldogs | Mon 12-28 07:30 PM | +16.5 → +16.5 → +17.5 | 154.5 → 153.5 → 153.5 | +1140 → +1220 | -1860 → -2100 | TODAY spr +1 |
+| Stetson Hatters @ Central Arkansas Bears | Mon 12-28 07:30 PM | +13.5 → - → +14.5 | 156.5 → - → 156.5 | +630 → +730 | -880 → -1060 | - |
+| Campbell Fighting Camels @ Mississippi State Bulldogs | Mon 12-28 07:30 PM | +16.5 → +16.5 → +18.5 | 154.5 → 153.5 → 152.5 | +1140 → +1220 | -1860 → -2100 | STEAM home 2; TOTAL down 2; TODAY spr +2; TODAY tot -1 |
 | Washington State Cougars @ LSU Tigers | Mon 12-28 08:00 PM | +19.5 → +20.5 → +20.5 | 152.5 → 152.5 → 152.5 | +1620 → +1740 | -3100 → -3500 | - |
 | Mobile Rams @ South Alabama Jaguars | Mon 12-28 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Benedictine Mesa Redhawks @ Northern Arizona Lumberjacks | Mon 12-28 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Brescia Bearcats @ Southern Indiana Screaming Eagles | Mon 12-28 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| West Florida Argonauts @ Tarleton State Texans | Mon 12-28 08:00 PM | +8.5 → +7.5 → +7.5 | 142.5 → 143.5 → 143.5 | - → - | - → - | - |
+| West Florida Argonauts @ Tarleton State Texans | Mon 12-28 08:00 PM | +8.5 → +7.5 → +6.5 | 142.5 → 143.5 → 143.5 | - → - | - → - | STEAM away 2; TODAY spr -1 |
 | UT Southern Firehawks @ Austin Peay Governors | Mon 12-28 08:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| UL Monroe Warhawks @ Oklahoma Sooners | Mon 12-28 08:00 PM | +24.5 → +25.5 → +26.5 | 144.5 → 144.5 → 144.5 | - → - | - → - | STEAM home 2; TODAY spr +1 |
+| UL Monroe Warhawks @ Oklahoma Sooners | Mon 12-28 08:00 PM | +24.5 → +25.5 → +27.5 | 144.5 → 144.5 → 143.5 | - → - | - → - | STEAM home 3; TODAY spr +2; TODAY tot -1 |
 | Incarnate Word Cardinals @ Arizona Wildcats | Mon 12-28 09:00 PM | +38.5 → +36.5 → +36.5 | 148.5 → 149.5 → 150.5 | - → - | - → - | STEAM away 2; TOTAL up 2; TODAY tot +1 |
 | Northwest Indian RedHawks @ Idaho State Bengals | Mon 12-28 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Pacific Union Pioneers @ UC Davis Aggies | Mon 12-28 09:00 PM | - → - → - | - → - → - | - → - | - → - | - |
