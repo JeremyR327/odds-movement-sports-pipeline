@@ -102,3 +102,7 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2026-12-27T19:44-05:00,401910208,Mon 12-28 08:00 PM,Cleveland Cavaliers,Boston Celtics,CLE,BOS,,,,,,,,,,,,5,2,,no_spread
 2026-12-27T19:44-05:00,401910209,Mon 12-28 09:00 PM,Golden State Warriors,Phoenix Suns,GS,PHX,,,,,,,,,,,,9,21,,no_spread
 2026-12-27T19:44-05:00,401910210,Mon 12-28 10:30 PM,Minnesota Timberwolves,Denver Nuggets,MIN,DEN,,,,,,,,,,,,16,7,,no_spread
+2026-12-27T22:41-05:00,401910207,Mon 12-28 07:30 PM,New Orleans Pelicans,Toronto Raptors,NO,TOR,Draft Kings,5.5,5.5,-103.0,223.5,223.5,195.0,181.0,-236.0,-218.0,,3,28,5.5,ok
+2026-12-27T22:41-05:00,401910208,Mon 12-28 08:00 PM,Cleveland Cavaliers,Boston Celtics,CLE,BOS,Draft Kings,10.5,10.5,-110.0,222.5,222.5,326.0,326.0,-416.0,-416.0,,5,2,10.5,ok
+2026-12-27T22:41-05:00,401910209,Mon 12-28 09:00 PM,Golden State Warriors,Phoenix Suns,GS,PHX,,,,,,,,,,,,9,21,,no_spread
+2026-12-27T22:41-05:00,401910210,Mon 12-28 10:30 PM,Minnesota Timberwolves,Denver Nuggets,MIN,DEN,,,,,,,,,,,,16,7,,no_spread

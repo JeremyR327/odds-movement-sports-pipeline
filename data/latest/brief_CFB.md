@@ -1,10 +1,10 @@
-# CFB lines — DraftKings via ESPN, pull 19:44 ET (first pull today 07:04 ET)
+# CFB lines — DraftKings via ESPN, pull 22:41 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number (3/7/14/17); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Army Black Knights @ Virginia Tech Hokies (neutral) | Mon 12-28 02:00 PM | +3.5 → +1.5 → -3 | 50.5 → 45.5 → 44.5 | +130 → -166 | -155 → +140 | STEAM away 6.5; FLIP; TOTAL down 6; TODAY spr -4.5; TODAY tot -1 |
+| Army Black Knights @ Virginia Tech Hokies (neutral) | Mon 12-28 02:00 PM | +3.5 → +1.5 → -3.5 | 50.5 → 45.5 → 43.5 | +130 → -175 | -155 → +145 | STEAM away 7; FLIP; TOTAL down 7; TODAY spr -5; TODAY tot -2 |
 | Duke Blue Devils @ Arizona Wildcats (neutral) | Mon 12-28 05:00 PM | +5.5 → +7 → +9.5 | 51.5 → 51.5 → 50.5 | +170 → +270 | -205 → -340 | STEAM home 4; KEY 7; TODAY spr +2.5; TODAY tot -1 |
 | East Carolina Pirates @ South Carolina Gamecocks (neutral) | Tue 12-29 02:00 PM | +11.5 → +14.5 → +14.5 | 45.5 → 46.5 → 46.5 | +410 → +490 | -550 → -675 | STEAM home 3; KEY 14 |
 | Oklahoma State Cowboys @ Clemson Tigers (neutral) | Tue 12-29 05:30 PM | -2.5 → +2.5 → +2.5 | 52.5 → 51.5 → 51.5 | -142 → +114 | +120 → -135 | STEAM home 5; FLIP |
@@ -13,7 +13,7 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Penn State Nittany Lions @ Kentucky Wildcats (neutral) | Wed 12-30 03:00 PM | +3 → +3.5 → +3.5 | 46.5 → 45.5 → 45.5 | +145 → +150 | -175 → -180 | KEY 3 |
 | Miami Hurricanes @ Utah Utes (neutral) | Wed 12-30 07:30 PM | -2.5 → -1.5 → -1.5 | 59.5 → 59.5 → 59.5 | -125 → -115 | +105 → -105 | - |
 | Florida Gators @ Nebraska Cornhuskers (neutral) | Thu 12-31 12:00 PM | -2.5 → -3 → -2.5 | 47.5 → 47.5 → 47.5 | -142 → -142 | +120 → +120 | - |
-| SMU Mustangs @ UCLA Bruins (neutral) | Thu 12-31 02:00 PM | +4.5 → +6.5 → +6.5 | 49.5 → 49.5 → 49.5 | +154 → +190 | -185 → -230 | STEAM home 2 |
+| SMU Mustangs @ UCLA Bruins (neutral) | Thu 12-31 02:00 PM | +4.5 → +6.5 → +6.5 | 49.5 → 49.5 → 49.5 | +154 → +200 | -185 → -245 | STEAM home 2 |
 | USC Trojans @ Ole Miss Rebels (neutral) | Thu 12-31 03:45 PM | -1.5 → -1.5 → -1.5 | 58.5 → 64.5 → 64.5 | -115 → -122 | -105 → +102 | TOTAL up 6 |
 | Baylor Bears @ Missouri Tigers (neutral) | Thu 12-31 07:30 PM | +7 → +3 → +3 | 48.5 → 42.5 → 42.5 | +225 → +130 | -278 → -155 | STEAM away 4; KEY 3/7; TOTAL down 6 |
 | Iowa Hawkeyes @ Notre Dame Fighting Irish (neutral) | Fri 01-01 12:00 PM | +10 → +10 → +10 | 44.5 → 43.5 → 43.5 | +300 → +310 | -380 → -395 | - |

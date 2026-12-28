@@ -1,8 +1,7 @@
-# NFL lines — DraftKings via ESPN, pull 19:44 ET (first pull today 07:04 ET)
+# NFL lines — DraftKings via ESPN, pull 22:41 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 1.5+; KEY = crossed a key number (3/7/10); FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
-| Jacksonville Jaguars @ Dallas Cowboys | Sun 12-27 08:20 PM | +2.5 → -3.5 → -3 | 51.5 → 54.5 → 56.5 | +120 → -169 | -142 → +142 | STEAM away 5.5; FLIP; TOTAL up 5; TODAY tot +2 |
-| New York Giants @ Detroit Lions | Mon 12-28 08:15 PM | +5.5 → +6 → +6 | 48.5 → 50.5 → 50.5 | +200 → +238 | -245 → -291 | TOTAL up 2 |
+| New York Giants @ Detroit Lions | Mon 12-28 08:15 PM | +5.5 → +6 → +6.5 | 48.5 → 50.5 → 50.5 | +200 → +261 | -245 → -323 | TOTAL up 2 |
