@@ -1,12 +1,15 @@
 {
- "pulled_et": "2026-12-26 22:41",
- "date": "2026-12-27",
- "games": 1,
+ "pulled_et": "2026-12-27 22:41",
+ "date": "2026-12-28",
+ "games": 17,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
  "rows_read": 170,
- "slate_teams_not_found": [],
+ "slate_teams_not_found": [
+  "South Carolina Upstate",
+  "Southern"
+ ],
  "slate_teams_mismatch": [],
  "unknown_headings": [
   "Jaguars",
