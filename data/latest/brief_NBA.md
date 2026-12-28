@@ -1,13 +1,13 @@
-# NBA lines — DraftKings via ESPN, pull 07:04 ET (first pull today 07:04 ET)
+# NBA lines — DraftKings via ESPN, pull 09:09 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
 | Game | Start (ET) | Spread open→today→now | Total open→today→now | ML away open→now | ML home open→now | Flags |
 |---|---|---|---|---|---|---|
 | New Orleans Pelicans @ Toronto Raptors | Mon 12-28 07:30 PM | +5.5 → +4.5 → +4.5 | 223.5 → 223.5 → 223.5 | +195 → +155 | -236 → -184 | - |
-| Cleveland Cavaliers @ Boston Celtics | Mon 12-28 08:00 PM | +10.5 → +10.5 → +10.5 | 222.5 → 222.5 → 222.5 | +326 → +311 | -416 → -394 | - |
-| Golden State Warriors @ Phoenix Suns | Mon 12-28 09:00 PM | +8.5 → +9.5 → +9.5 | 218.5 → 218.5 → 218.5 | +291 → +314 | -365 → -398 | - |
-| Minnesota Timberwolves @ Denver Nuggets | Mon 12-28 10:30 PM | +5.5 → +5.5 → +5.5 | 230.5 → 229.5 → 229.5 | +169 → +179 | -203 → -215 | - |
+| Cleveland Cavaliers @ Boston Celtics | Mon 12-28 08:00 PM | +10.5 → +10.5 → +10.5 | 222.5 → 222.5 → 221.5 | +326 → +319 | -416 → -405 | TODAY tot -1 |
+| Golden State Warriors @ Phoenix Suns | Mon 12-28 09:00 PM | +8.5 → +9.5 → +9.5 | 218.5 → 218.5 → 219.5 | +291 → +296 | -365 → -372 | TODAY tot +1 |
+| Minnesota Timberwolves @ Denver Nuggets | Mon 12-28 10:30 PM | +5.5 → +5.5 → +5.5 | 230.5 → 229.5 → 231.5 | +169 → +180 | -203 → -216 | TODAY tot +2 |
 | Chicago Bulls @ Atlanta Hawks | Tue 12-29 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Orlando Magic @ Charlotte Hornets | Tue 12-29 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | LA Clippers @ Indiana Pacers | Tue 12-29 07:00 PM | - → - → - | - → - → - | - → - | - → - | - |
