@@ -1,4 +1,4 @@
-# CBB calibration, season to date — 1757 games graded (updated 2026-12-27 22:41 ET)
+# CBB calibration, season to date — 1758 games graded (updated 2026-12-28 07:04 ET)
 
 Mean absolute error vs the final margin; lower is better. The closing line is the benchmark to beat.
 
@@ -6,10 +6,10 @@ Mean absolute error vs the final margin; lower is better. The closing line is th
 |---|---|---|---|---|
 | Closing line | 9.50 (n=1688) | 9.66 (n=217) | 9.63 (n=799) | 9.30 (n=672) |
 | Opener | 9.64 (n=1650) | 9.67 (n=212) | 9.82 (n=784) | 9.42 (n=654) |
-| Torvik | 12.32 (n=1754) | 11.06 (n=218) | 13.63 (n=845) | 11.11 (n=691) |
-| TeamRankings | 11.59 (n=1661) | 9.97 (n=218) | 12.51 (n=797) | 11.01 (n=646) |
+| Torvik | 12.33 (n=1755) | 11.19 (n=219) | 13.63 (n=845) | 11.11 (n=691) |
+| TeamRankings | 11.61 (n=1662) | 10.11 (n=219) | 12.51 (n=797) | 11.01 (n=646) |
 | BPI | 9.86 (n=1690) | 9.77 (n=217) | 10.08 (n=801) | 9.63 (n=672) |
-| Model consensus | 11.51 (n=1757) | 10.13 (n=218) | 12.65 (n=847) | 10.54 (n=692) |
+| Model consensus | 11.52 (n=1758) | 10.27 (n=219) | 12.65 (n=847) | 10.54 (n=692) |
 | Fair line | 9.66 (n=1688) | 9.70 (n=217) | 9.82 (n=799) | 9.46 (n=672) |
 
 Records vs the closing line (break-even at -110 is 52.4%):
@@ -26,7 +26,7 @@ Records vs the closing line (break-even at -110 is 52.4%):
 - Pace CLASH games, Under vs the closing total: 50-48
 - TOTAL-MKT agreeing with pace (Under + SLOW, Over + FAST): 42-50
 - Retired model-total rule (stand-in total 4+ off the close, not de-biased): 437-413
-- Totals MAE: Torvik 13.75 (n=1754) · TR projection 11.75 (n=33) vs closing total 12.42 (n=1687)
+- Totals MAE: Torvik 13.75 (n=1755) · TR projection 11.75 (n=33) vs closing total 12.42 (n=1687)
 - TR projected margin MAE (Tier 1-type games only): 8.82 (n=33) vs closing line 8.65 (n=33)
 - TR projected total 4+ off the close (side vs the closing total): 0-0
 

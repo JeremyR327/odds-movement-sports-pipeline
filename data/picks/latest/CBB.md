@@ -1,9 +1,19 @@
-# College basketball outside picks for 2026-12-27, pulled 2026-12-27 13:44 ET
+# College basketball outside picks for 2026-12-28, pulled 2026-12-28 07:05 ET
 
 One vote per site per game. 'To win' picks don't count on spreads over 4. 'Check' = the script found the article but not a clearly labelled pick: open it.
 
-Sites: Pick Dawgz ok (0); Sports Gambling Podcast ok (0); DK Network ok (0); Predictem ok (0); Bang the Book ok (0); YouWager ok (1); RotoWire ok (0)
+Sites: Pick Dawgz ok (7); Sports Gambling Podcast ok (0); DK Network ok (0); Predictem ok (10); Bang the Book ok (4); YouWager ok (0); RotoWire ok (0)
 
 | Game | Away side | Home side | Over / Under | Check these | Player news |
 |---|---|---|---|---|---|
-| Missouri Baptist @ Saint Louis | 0 | **1** [YouWager to win](https://blog.youwager.lv/2026/12/26/college-basketball-predictions-december-27-28-2026/), [YouWager to win](https://blog.youwager.lv/2026/12/26/missouri-baptist-vs-saint-louis-betting-prediction-december-27-2026/) | 0 |  |  |
+| Cornell @ Washington | **1** [Predictem +14.5](https://www.predictem.com/college-basketball/cornell-at-washington-college-basketball-prediction-dec-28/) | **1** [Pick Dawgz -14.5](https://pickdawgz.com/college-basketball-picks/cornell-vs-washington-prediction-12-28-2026-todays-college-basketball-picks/) | 0 | [Bang the Book Cornell to win only](https://bangthebook.com/cornell-big-red-vs-washington-huskies-prediction-2026-12-28/) |  |
+| Campbell @ Mississippi State | **1** [Predictem +18.5](https://www.predictem.com/college-basketball/campbell-at-mississippi-state-college-basketball-prediction/) | 0 | 0 | [Pick Dawgz](https://pickdawgz.com/college-basketball-picks/campbell-vs-mississippi-state-prediction-12-28-2026-todays-college-basketball-picks/), [Bang the Book Mississippi State to win only](https://bangthebook.com/campbell-fighting-camels-vs-mississippi-state-bulldogs-prediction-2026-12-28/) |  |
+| Washington State @ LSU | **1** [Predictem +20.5](https://www.predictem.com/college-basketball/washington-state-at-lsu-college-basketball-prediction-dec-28/) | **1** [Pick Dawgz -20.5](https://pickdawgz.com/college-basketball-picks/washington-state-vs-lsu-prediction-12-28-2026-todays-college-basketball-picks/) | 0 |  |  |
+| UL Monroe @ Oklahoma | **1** [Predictem +27.5](https://www.predictem.com/college-basketball/ul-monroe-at-oklahoma-college-basketball-picks-dec-28/) | 0 | 0 | [Pick Dawgz](https://pickdawgz.com/college-basketball-picks/ul-monroe-vs-oklahoma-prediction-12-28-2026-todays-college-basketball-picks/) |  |
+| Incarnate Word @ Arizona | 0 | **1** [Pick Dawgz -36.5](https://pickdawgz.com/college-basketball-picks/incarnate-word-vs-arizona-prediction-12-28-2026-todays-college-basketball-picks/) | [Predictem under 151.5](https://www.predictem.com/college-basketball/incarnate-word-at-arizona-college-basketball-prediction/) |  |  |
+| Mississippi Valley State @ Texas Tech | **1** [Predictem +37.5](https://www.predictem.com/college-basketball/mississippi-valley-state-at-texas-tech-college-basketball-odds-prediction/) | **1** [Pick Dawgz -36.5](https://pickdawgz.com/college-basketball-picks/mississippi-valley-state-vs-texas-tech-prediction-12-28-2026-todays-college-basketball-picks/) | 0 |  |  |
+| Stetson @ Central Arkansas | **1** [Predictem +14.5](https://www.predictem.com/college-basketball/stetson-at-central-arkansas-college-basketball-prediction/) | 0 | 0 | [Bang the Book Central Arkansas to win only](https://bangthebook.com/stetson-hatters-vs-central-arkansas-bears-prediction-2026-12-28/) |  |
+| Charleston Southern @ Old Dominion | **1** [Predictem +12.5](https://www.predictem.com/college-basketball/charleston-southern-at-old-dominion-college-basketball-odds/) | 0 | 0 | [Bang the Book Old Dominion to win only](https://bangthebook.com/charleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-2026-12-28/) |  |
+| West Florida @ Tarleton State | 0 | **1** [Pick Dawgz -7.5](https://pickdawgz.com/college-basketball-picks/west-florida-vs-tarleton-prediction-12-28-2026-todays-college-basketball-picks/) | 0 |  |  |
+| Jackson State @ Ole Miss | **1** [Predictem +34.5](https://www.predictem.com/college-basketball/jackson-state-at-ole-miss-college-basketball-prediction/) | 0 | 0 |  |  |
+| Gardner-Webb @ Kentucky | 0 | 0 | [Predictem over 146.5](https://www.predictem.com/college-basketball/gardner-webb-at-kentucky-college-basketball-pick-dec-28/) |  |  |

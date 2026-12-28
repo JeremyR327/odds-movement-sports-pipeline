@@ -1,0 +1,17 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-28T07:04-05:00,Mon 12/28 8:15 PM,NY Giants,DET Lions,401873155,19,5.5,6.5,50.5,50.5,first pull 12-23 0704,5.5,48.5,NY Giants +6.5,25,22,75,78,42,62,26,9,,,PUB DET Lions -6.5 78%; SHARP Under +20,3
+2026-12-28T07:04-05:00,Thu 12/31 8:15 PM,BAL Ravens,CIN Bengals,,,,,,,,,,BAL Ravens +8.5,13,13,87,87,98,83,51,13,,,PUB CIN Bengals -8.5 87%; PUB Over 83%; SHARP Over +15,4
+2026-12-28T07:04-05:00,Sat 1/2 4:30 PM,WAS Commanders,JAX Jaguars,,,,,,,,,,WAS Commanders +7,100,71,0,29,0,0,74,22,,,THIN spread sample,0
+2026-12-28T07:04-05:00,Sat 1/2 8:00 PM,KC Chiefs,LA Chargers,,,,,,,,,,KC Chiefs -7.5,60,67,40,33,100,100,67,85,,,PUB KC Chiefs -7.5 67%,1
+2026-12-28T07:04-05:00,Sun 1/3 1:00 PM,SEA Seahawks,CAR Panthers,,,,,,,,,,SEA Seahawks -3.5,41,40,59,60,0,0,17,61,,,,0
+2026-12-28T07:04-05:00,Sun 1/3 1:00 PM,BUF Bills,MIA Dolphins,,,,,,,,,,BUF Bills -14.5,88,40,12,60,100,100,19,74,,,SHARP BUF Bills -14.5 +48,2
+2026-12-28T07:04-05:00,Sun 1/3 1:00 PM,PIT Steelers,TEN Titans,,,,,,,,,,PIT Steelers -1.5,38,18,62,82,,,59,52,,,PUB TEN Titans +1.5 82%; SHARP PIT Steelers -1.5 +20,3
+2026-12-28T07:04-05:00,Sun 1/3 1:00 PM,IND Colts,CLE Browns,,,,,,,,,,IND Colts +5.5,9,18,91,82,100,100,64,30,,,PUB CLE Browns -5.5 82%,1
+2026-12-28T07:04-05:00,Sun 1/3 1:00 PM,MIN Vikings,NY Jets,,,,,,,,,,MIN Vikings -3.5,88,58,12,42,,,38,79,,,SHARP MIN Vikings -3.5 +30,2
+2026-12-28T07:04-05:00,Sun 1/3 1:00 PM,LA Rams,TB Buccaneers,,,,,,,,,,LA Rams -3.5,31,71,69,29,,,48,73,,,PUB LA Rams -3.5 71%; SHARP TB Buccaneers +3.5 +40,3
+2026-12-28T07:04-05:00,Sun 1/3 1:00 PM,NY Giants,DAL Cowboys,,,,,,,,,,NY Giants +2.5,45,60,55,40,100,100,89,74,,,SHARP DAL Cowboys -2.5 +15,2
+2026-12-28T07:04-05:00,Sun 1/3 1:00 PM,NO Saints,ATL Falcons,,,,,,,,,,NO Saints -3,93,67,7,33,0,0,80,68,,,PUB NO Saints -3 67%; SHARP NO Saints -3 +26,3
+2026-12-28T07:04-05:00,Sun 1/3 4:05 PM,PHI Eagles,SF 49ers,,,,,,,,,,PHI Eagles +17.5,100,100,0,0,,,77,25,,,THIN spread sample,0
+2026-12-28T07:04-05:00,Sun 1/3 4:05 PM,LV Raiders,ARI Cardinals,,,,,,,,,,LV Raiders -6,100,67,0,33,,,76,84,,,THIN spread sample,0
+2026-12-28T07:04-05:00,Sun 1/3 4:25 PM,DET Lions,CHI Bears,,,,,,,,,,DET Lions +4.5,100,100,0,0,0,0,26,55,,,THIN spread sample,0
+2026-12-28T07:04-05:00,Sun 1/3 8:20 PM,DEN Broncos,NE Patriots,,,,,,,,,,DEN Broncos -3,8,18,92,82,100,100,1,21,,,PUB NE Patriots +3 82%,1
