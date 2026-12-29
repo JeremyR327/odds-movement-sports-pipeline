@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-29, pulled 2026-12-29 13:44 ET
+# College basketball injuries for 2026-12-29, pulled 2026-12-29 17:44 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,14 +6,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| Texas A&M-Corpus Christi @ Houston 2:00 PM | none listed | none listed |
-| Harvard @ Bryant 2:00 PM | none listed | none listed |
-| Stonehill @ Dartmouth 2:00 PM | none listed | none listed |
-| Houston Christian @ Oklahoma State 2:00 PM | none listed | none listed |
-| Bryant & Stratton (OH) @ Ohio 3:00 PM | not Division I / not matched | none listed |
-| Michigan Dearborn @ Central Michigan 3:30 PM | not Division I / not matched | none listed |
-| Texas A&M-San Antonio @ Texas Southern 5:00 PM | not Division I / not matched | none listed |
-| Bethune-Cookman @ Cincinnati 5:00 PM | none listed | J. Hastings (F) **Questionable**, Shoulder, Sun, Dec 13; A. Fleming (G) **Questionable**, Knee, Sun, Dec 13 |
 | Long Island University @ Florida 6:00 PM | none listed | B. Fland (G) **Out**, Shoulder, Wed, Nov 18 |
 | Delaware State @ Rutgers 6:00 PM | none listed | L. Mark (G) **Questionable**, Illness, Tue, Dec 15 |
 | South Carolina State @ South Carolina 6:00 PM | none listed | count mismatch (page says 1, read 0) |
