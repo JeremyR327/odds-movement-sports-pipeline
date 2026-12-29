@@ -1,0 +1,14 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2026-12-28T22:41-05:00,Thu 12/31 8:15 PM,BAL Ravens,CIN Bengals,,,,,,,,,,BAL Ravens +8.5,13,24,87,76,80,55,35,12,,,PUB CIN Bengals -8.5 76%; SHARP Over +25,3
+2026-12-28T22:41-05:00,Sat 1/2 4:30 PM,WAS Commanders,JAX Jaguars,,,,,,,,,,WAS Commanders +7,100,67,0,33,2,50,74,20,,,SHARP Under +48; THIN spread sample,2
+2026-12-28T22:41-05:00,Sat 1/2 8:00 PM,KC Chiefs,LA Chargers,,,,,,,,,,KC Chiefs -7,81,68,19,32,100,100,73,88,,,PUB KC Chiefs -7 68%,1
+2026-12-28T22:41-05:00,Sun 1/3 1:00 PM,SEA Seahawks,CAR Panthers,,,,,,,,,,SEA Seahawks -3,67,48,33,52,0,40,28,63,,,SHARP SEA Seahawks -3 +19,2
+2026-12-28T22:41-05:00,Sun 1/3 1:00 PM,BUF Bills,MIA Dolphins,,,,,,,,,,BUF Bills -16.5,89,53,11,47,100,100,27,84,,,SHARP BUF Bills -16.5 +36,2
+2026-12-28T22:41-05:00,Sun 1/3 1:00 PM,IND Colts,CLE Browns,,,,,,,,,,IND Colts +4.5,15,23,85,77,100,100,13,23,,,PUB CLE Browns -4.5 77%,1
+2026-12-28T22:41-05:00,Sun 1/3 1:00 PM,MIN Vikings,NY Jets,,,,,,,,,,MIN Vikings -4.5,87,52,13,48,3,67,55,86,,,SHARP MIN Vikings -4.5 +35; PUB Over 67%; SHARP Under +64,5
+2026-12-28T22:41-05:00,Sun 1/3 1:00 PM,PIT Steelers,TEN Titans,,,,,,,,,,PIT Steelers -1.5,37,22,63,78,0,0,70,46,,,PUB TEN Titans +1.5 78%; SHARP PIT Steelers -1.5 +15,3
+2026-12-28T22:41-05:00,Sun 1/3 1:00 PM,LA Rams,TB Buccaneers,,,,,,,,,,LA Rams -3.5,42,82,58,18,,,60,74,,,PUB LA Rams -3.5 82%; SHARP TB Buccaneers +3.5 +40,3
+2026-12-28T22:41-05:00,Sun 1/3 1:00 PM,NO Saints,ATL Falcons,,,,,,,,,,NO Saints -3,18,60,82,40,0,0,80,67,,,SHARP ATL Falcons +3 +42,2
+2026-12-28T22:41-05:00,Sun 1/3 4:05 PM,PHI Eagles,SF 49ers,,,,,,,,,,PHI Eagles +17.5,100,83,0,17,,,66,19,,,THIN spread sample,0
+2026-12-28T22:41-05:00,Sun 1/3 4:05 PM,LV Raiders,ARI Cardinals,,,,,,,,,,LV Raiders -5.5,100,57,0,43,100,100,64,85,,,THIN spread sample,0
+2026-12-28T22:41-05:00,Sun 1/3 8:20 PM,DEN Broncos,NE Patriots,,,,,,,,,,DEN Broncos -3,12,24,88,76,98,67,23,41,,,PUB NE Patriots +3 76%; PUB Over 67%; SHARP Over +31,4
