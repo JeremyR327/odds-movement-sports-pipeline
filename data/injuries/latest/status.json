@@ -1,16 +1,20 @@
 {
- "pulled_et": "2026-12-28 17:44",
- "date": "2026-12-28",
- "games": 13,
+ "pulled_et": "2026-12-29 07:05",
+ "date": "2026-12-29",
+ "games": 59,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
  "rows_read": 170,
  "slate_teams_not_found": [
-  "Ole Miss",
-  "UL Monroe"
+  "Pennsylvania",
+  "Miami",
+  "Utah"
  ],
- "slate_teams_mismatch": [],
+ "slate_teams_mismatch": [
+  "South Carolina",
+  "Florida State"
+ ],
  "unknown_headings": [
   "Jaguars",
   "Minutemen",
