@@ -14,3 +14,18 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2026-12-29T07:04-05:00,401910223,Wed 12-30 09:00 PM,Philadelphia 76ers,Phoenix Suns,PHI,PHX,,,,,,,,,,,,20,21,,no_spread
 2026-12-29T07:04-05:00,401910224,Wed 12-30 09:00 PM,New York Knicks,Utah Jazz,NY,UTAH,,,,,,,,,,,,18,26,,no_spread
 2026-12-29T07:04-05:00,401910225,Wed 12-30 10:00 PM,Houston Rockets,Golden State Warriors,HOU,GS,,,,,,,,,,,,10,9,,no_spread
+2026-12-29T09:09-05:00,401910211,Tue 12-29 07:00 PM,Chicago Bulls,Atlanta Hawks,CHI,ATL,DraftKings,4.5,5.5,-114.0,231.5,233.5,159.0,170.0,-190.0,-204.0,,4,1,4.5,ok
+2026-12-29T09:09-05:00,401910212,Tue 12-29 07:00 PM,Orlando Magic,Charlotte Hornets,ORL,CHA,DraftKings,-1.5,1.5,-113.0,205.5,204.5,-110.0,-103.0,-107.0,-115.0,,19,30,-1.5,ok
+2026-12-29T09:09-05:00,401910213,Tue 12-29 07:00 PM,LA Clippers,Indiana Pacers,LAC,IND,DraftKings,6.5,7.5,-115.0,224.5,224.5,217.0,226.0,-264.0,-277.0,,12,11,6.5,ok
+2026-12-29T09:09-05:00,401910214,Tue 12-29 08:00 PM,Miami Heat,Dallas Mavericks,MIA,DAL,DraftKings,-1.5,-1.5,-109.0,230.5,233.5,-105.0,-117.0,-113.0,-101.0,,14,6,-1.5,suspect
+2026-12-29T09:09-05:00,401910215,Tue 12-29 08:00 PM,San Antonio Spurs,Memphis Grizzlies,SA,MEM,DraftKings,-5.5,-4.5,-110.0,217.5,217.5,-197.0,-185.0,165.0,155.0,,24,29,-5.5,ok
+2026-12-29T09:09-05:00,401910216,Tue 12-29 08:00 PM,Milwaukee Bucks,Oklahoma City Thunder,MIL,OKC,DraftKings,12.5,12.5,-108.0,224.5,225.5,450.0,466.0,-610.0,-640.0,,15,25,12.5,ok
+2026-12-29T09:09-05:00,401910217,Tue 12-29 10:00 PM,Brooklyn Nets,Portland Trail Blazers,BKN,POR,DraftKings,6.5,8.5,-112.0,222.5,221.5,198.0,262.0,-240.0,-325.0,,17,22,6.5,ok
+2026-12-29T09:09-05:00,401910218,Tue 12-29 10:00 PM,Philadelphia 76ers,Sacramento Kings,PHI,SAC,DraftKings,-8.5,-9.5,-114.0,226.5,228.5,-332.0,-397.0,267.0,313.0,,20,23,-8.5,ok
+2026-12-29T09:09-05:00,401910219,Tue 12-29 10:30 PM,Houston Rockets,Los Angeles Lakers,HOU,LAL,DraftKings,-1.5,-3.5,-103.0,225.5,226.5,-125.0,-147.0,106.0,124.0,,10,13,-1.5,ok
+2026-12-29T09:09-05:00,401910220,Wed 12-30 07:00 PM,New Orleans Pelicans,Detroit Pistons,NO,DET,,,,,,,,,,,,3,8,,no_spread
+2026-12-29T09:09-05:00,401910221,Wed 12-30 07:30 PM,Washington Wizards,Toronto Raptors,WSH,TOR,,,,,,,,,,,,27,28,,no_spread
+2026-12-29T09:09-05:00,401910222,Wed 12-30 08:00 PM,Boston Celtics,Chicago Bulls,BOS,CHI,,,,,,,,,,,,2,4,,no_spread
+2026-12-29T09:09-05:00,401910223,Wed 12-30 09:00 PM,Philadelphia 76ers,Phoenix Suns,PHI,PHX,,,,,,,,,,,,20,21,,no_spread
+2026-12-29T09:09-05:00,401910224,Wed 12-30 09:00 PM,New York Knicks,Utah Jazz,NY,UTAH,,,,,,,,,,,,18,26,,no_spread
+2026-12-29T09:09-05:00,401910225,Wed 12-30 10:00 PM,Houston Rockets,Golden State Warriors,HOU,GS,,,,,,,,,,,,10,9,,no_spread
