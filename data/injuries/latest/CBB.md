@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-29, pulled 2026-12-29 10:41 ET
+# College basketball injuries for 2026-12-29, pulled 2026-12-29 13:44 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,7 +6,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| Virginia @ Clemson 12:00 PM | C. Harmon (G) **Questionable**, Lower Body, Sat, Dec 12; O. Odom (G) **Questionable**, Undisclosed, Sat, Dec 12; C. Mallory (G) **Out**, Undisclosed, Sat, Dec 12; D. Roberts (G) **Questionable**, Back, Mon, Oct 19 | H. Huff (G) **Questionable**, Eligibility, Fri, Dec 11; H. Reynolds (G) **Out**, Lower Body, Thu, Nov 26; Z. Foster (G) **Out**, Knee, Mon, Oct 12; C. Welling (F) **Out**, Knee, Mon, Sep 14 |
 | Texas A&M-Corpus Christi @ Houston 2:00 PM | none listed | none listed |
 | Harvard @ Bryant 2:00 PM | none listed | none listed |
 | Stonehill @ Dartmouth 2:00 PM | none listed | none listed |
