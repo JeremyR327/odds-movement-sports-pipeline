@@ -1,19 +1,20 @@
 {
- "pulled_et": "2026-12-28 22:41",
- "date": "2026-12-29",
- "games": 59,
+ "pulled_et": "2026-12-29 22:41",
+ "date": "2026-12-30",
+ "games": 44,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
- "rows_read": 170,
+ "rows_read": 171,
  "slate_teams_not_found": [
-  "Pennsylvania",
-  "Miami",
-  "Utah"
+  "Massachusetts",
+  "IU Indianapolis",
+  "UT Martin"
  ],
  "slate_teams_mismatch": [
-  "South Carolina",
-  "Florida State"
+  "Michigan",
+  "Green Bay",
+  "UAB"
  ],
  "unknown_headings": [
   "Jaguars",

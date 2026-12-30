@@ -1,0 +1,8 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-29T22:41-05:00,401910219,Tue 12-29 10:30 PM,Houston Rockets,Los Angeles Lakers,HOU,LAL,DraftKings,-1.5,-1.5,-109.0,225.5,225.5,-125.0,-123.0,106.0,104.0,,10,13,-1.5,ok
+2026-12-29T22:41-05:00,401910220,Wed 12-30 07:00 PM,New Orleans Pelicans,Detroit Pistons,NO,DET,DraftKings,9.5,9.5,-116.0,220.5,220.5,295.0,293.0,-371.0,-369.0,,3,8,9.5,ok
+2026-12-29T22:41-05:00,401910221,Wed 12-30 07:30 PM,Washington Wizards,Toronto Raptors,WSH,TOR,DraftKings,8.5,8.5,-116.0,220.5,220.5,276.0,268.0,-344.0,-333.0,,27,28,8.5,ok
+2026-12-29T22:41-05:00,401910222,Wed 12-30 08:00 PM,Boston Celtics,Chicago Bulls,BOS,CHI,DraftKings,-11.5,-11.5,-114.0,225.5,225.5,-581.0,-581.0,433.0,433.0,,2,4,-11.5,ok
+2026-12-29T22:41-05:00,401910223,Wed 12-30 09:00 PM,Philadelphia 76ers,Phoenix Suns,PHI,PHX,,,,,,,,,,,,20,21,,no_spread
+2026-12-29T22:41-05:00,401910224,Wed 12-30 09:00 PM,New York Knicks,Utah Jazz,NY,UTAH,DraftKings,-4.5,-4.5,-117.0,226.5,226.5,-189.0,-191.0,158.0,160.0,,18,26,-4.5,ok
+2026-12-29T22:41-05:00,401910225,Wed 12-30 10:00 PM,Houston Rockets,Golden State Warriors,HOU,GS,,,,,,,,,,,,10,9,,no_spread
