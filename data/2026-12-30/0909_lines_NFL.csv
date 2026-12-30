@@ -1,0 +1,17 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-30T09:09-05:00,401873156,Thu 12-31 08:15 PM,Baltimore Ravens,Cincinnati Bengals,BAL,CIN,Draft Kings,1.5,10.5,-109.0,51.5,51.5,110.0,410.0,-130.0,-541.0,,33,4,1.5,ok
+2026-12-30T09:09-05:00,401873160,Sat 01-02 04:30 PM,Washington Commanders,Jacksonville Jaguars,WSH,JAX,Draft Kings,3.5,6.5,-109.0,48.5,43.5,160.0,240.0,-192.0,-294.0,,28,30,3.5,ok
+2026-12-30T09:09-05:00,401873158,Sat 01-02 08:00 PM,Kansas City Chiefs,Los Angeles Chargers,KC,LAC,Draft Kings,1.5,-7.5,-106.0,45.5,43.5,105.0,-378.0,-125.0,300.0,,12,24,1.5,ok
+2026-12-30T09:09-05:00,401873164,Sun 01-03 01:00 PM,New Orleans Saints,Atlanta Falcons,NO,ATL,Draft Kings,1.5,-3.0,-107.0,44.5,44.5,105.0,-161.0,-125.0,136.0,,18,1,1.5,ok
+2026-12-30T09:09-05:00,401873162,Sun 01-03 01:00 PM,Indianapolis Colts,Cleveland Browns,IND,CLE,Draft Kings,-1.5,4.5,-108.0,43.5,40.5,-122.0,196.0,102.0,-236.0,,11,5,-1.5,ok
+2026-12-30T09:09-05:00,401873165,Sun 01-03 01:00 PM,New York Giants,Dallas Cowboys,NYG,DAL,Draft Kings,4.5,3.5,-112.0,49.5,53.5,180.0,151.0,-218.0,-179.0,,19,6,4.5,ok
+2026-12-30T09:09-05:00,401873166,Sun 01-03 01:00 PM,Pittsburgh Steelers,Tennessee Titans,PIT,TEN,Draft Kings,-1.5,-2.5,-110.0,42.5,37.5,-125.0,-136.0,105.0,115.0,,23,10,-1.5,ok
+2026-12-30T09:09-05:00,401873161,Sun 01-03 01:00 PM,Buffalo Bills,Miami Dolphins,BUF,MIA,Draft Kings,-7.5,-17.5,-102.0,48.5,43.5,-355.0,-1280.0,280.0,780.0,,2,15,-7.5,ok
+2026-12-30T09:09-05:00,401873163,Sun 01-03 01:00 PM,Minnesota Vikings,New York Jets,MIN,NYJ,Draft Kings,-3.5,-4.5,-109.0,40.5,37.5,-185.0,-202.0,154.0,169.0,,16,20,-3.5,ok
+2026-12-30T09:09-05:00,401873159,Sun 01-03 01:00 PM,Los Angeles Rams,Tampa Bay Buccaneers,LAR,TB,Draft Kings,-3.5,-3.5,-117.0,48.5,40.5,-185.0,-195.0,154.0,163.0,,14,27,-3.5,ok
+2026-12-30T09:09-05:00,401873167,Sun 01-03 01:00 PM,Seattle Seahawks,Carolina Panthers,SEA,CAR,Draft Kings,-5.5,-3.5,-105.0,42.5,45.5,-245.0,-184.0,200.0,154.0,,26,29,-5.5,ok
+2026-12-30T09:09-05:00,401873168,Sun 01-03 04:05 PM,Las Vegas Raiders,Arizona Cardinals,LV,ARI,Draft Kings,-1.5,-6.0,-106.0,42.5,46.5,-125.0,-267.0,105.0,220.0,,13,22,-1.5,ok
+2026-12-30T09:09-05:00,401873169,Sun 01-03 04:25 PM,Detroit Lions,Chicago Bears,DET,CHI,Draft Kings,1.5,5.5,-109.0,49.5,49.5,105.0,190.0,-125.0,-229.0,,8,3,1.5,ok
+2026-12-30T09:09-05:00,401873170,Sun 01-03 04:25 PM,Philadelphia Eagles,San Francisco 49ers,PHI,SF,Draft Kings,1.5,16.5,-101.0,45.5,40.5,105.0,920.0,-125.0,-1620.0,,21,25,1.5,ok
+2026-12-30T09:09-05:00,401873157,Sun 01-03 08:20 PM,Denver Broncos,New England Patriots,DEN,NE,Draft Kings,2.5,-2.5,-116.0,43.5,38.5,114.0,-145.0,-135.0,122.0,,7,17,2.5,ok
+2026-12-30T09:09-05:00,401873171,Mon 01-04 08:15 PM,Houston Texans,Green Bay Packers,HOU,GB,Draft Kings,2.5,3.5,-112.0,42.5,41.5,114.0,148.0,-135.0,-177.0,,34,9,2.5,ok
