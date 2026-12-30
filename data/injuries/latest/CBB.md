@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-30, pulled 2026-12-30 13:44 ET
+# College basketball injuries for 2026-12-30, pulled 2026-12-30 17:44 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,16 +6,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| New Haven @ Nebraska 2:00 PM | none listed | J. Lanier (G) **Out**, Knee, Fri, Nov 27 |
-| Temple @ Rice 2:00 PM | S. Herron (F) **Questionable**, Illness, Tue, Dec 15; D. Drake (G) **Questionable**, Illness, Tue, Dec 15; B. Njie (F) **Questionable**, Lower Body, Tue, Dec 15 | none listed |
-| Army @ Holy Cross 2:00 PM | none listed | none listed |
-| Boston University @ Loyola Maryland 2:00 PM | none listed | none listed |
-| Stanford @ Notre Dame 2:00 PM | A. Maurer (C) **Questionable**, Lower Body, Sun, Dec 13 | T. Ahneman (C) **Out**, Wrist, Tue, Nov 10 |
-| Oregon @ Ohio State 4:00 PM | J. Johnson (G) **Questionable**, Upper Body, Thu, Dec 3; T. Bol Bowen (F) **Out**, Appendix, Mon, Nov 30 | J. Pippen (G) **Questionable**, Illness, Mon, Dec 14 |
-| Lafayette @ Navy 4:00 PM | none listed | none listed |
-| Seton Hall @ DePaul 4:00 PM | D. Jones (G) **Questionable**, Undisclosed, Mon, Dec 14; M. Petrovic (G) **Questionable**, Ankle, Mon, Dec 14; D. Moore Jr. (G) **Questionable**, Undisclosed, Mon, Dec 14; T. Airhienbuwa (F) **Questionable**, Back, Sun, Dec 6; S. Wilcher (G) **Out**, Ankle/Foot, Thu, Dec 3 | K. McClure (G) **Questionable**, Undisclosed, Fri, Dec 11; M. Lockett IV (G) **Questionable**, Foot, Sun, Oct 18; A. Delalic (G) **Out**, Knee, Thu, Aug 6 |
-| California @ North Carolina 4:00 PM | none listed | A. Samodurov (F) **Questionable**, Undisclosed, Mon, Dec 14; N. Avdalas (G) **Out**, Undisclosed, Mon, Nov 16; M. Smith (G) **Out**, Hip, Sat, Oct 17 |
-| American University @ Lehigh 4:30 PM | none listed | none listed |
 | St. John's @ Providence 6:00 PM | Z. Maronka (F) **Out**, Foot, Tue, Dec 1; D. Freeman (F) **Out**, Achilles, Tue, Jun 30 | C. Walters (F) **Out**, Knee, Mon, Nov 30 |
 | USC @ Purdue 6:00 PM | J. Cox (G) **Questionable**, Undisclosed, Sat, Dec 12; E. Reibe (C) **Out**, Foot, Mon, Oct 19 | none listed |
 | Northern Illinois @ Youngstown State 6:00 PM | none listed | none listed |
