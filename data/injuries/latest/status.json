@@ -1,7 +1,7 @@
 {
- "pulled_et": "2026-12-30 10:41",
+ "pulled_et": "2026-12-30 13:44",
  "date": "2026-12-30",
- "games": 44,
+ "games": 42,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
@@ -12,7 +12,6 @@
   "UT Martin"
  ],
  "slate_teams_mismatch": [
-  "Michigan",
   "Green Bay",
   "UAB"
  ],

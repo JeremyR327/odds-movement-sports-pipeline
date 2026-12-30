@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-30, pulled 2026-12-30 10:41 ET
+# College basketball injuries for 2026-12-30, pulled 2026-12-30 13:44 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,8 +6,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| Toledo @ Michigan 12:00 PM | none listed | O. Goodman (F) **Questionable**, Ankle, Thu, Dec 10; M. Thiam (C) **Questionable**, Ankle, Mon, Dec 7 [count mismatch (page says 4, read 2)] |
-| Chattanooga @ Western Carolina 1:00 PM | none listed | none listed |
 | New Haven @ Nebraska 2:00 PM | none listed | J. Lanier (G) **Out**, Knee, Fri, Nov 27 |
 | Temple @ Rice 2:00 PM | S. Herron (F) **Questionable**, Illness, Tue, Dec 15; D. Drake (G) **Questionable**, Illness, Tue, Dec 15; B. Njie (F) **Questionable**, Lower Body, Tue, Dec 15 | none listed |
 | Army @ Holy Cross 2:00 PM | none listed | none listed |
