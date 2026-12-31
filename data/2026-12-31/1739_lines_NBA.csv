@@ -1,0 +1,11 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2026-12-31T17:39-05:00,401910231,Thu 12-31 06:00 PM,Brooklyn Nets,Sacramento Kings,BKN,SAC,DraftKings,-4.5,-5.5,-106.0,225.5,224.5,-191.0,-204.0,159.0,170.0,,17,23,-4.5,ok
+2026-12-31T17:39-05:00,401910232,Thu 12-31 08:00 PM,Los Angeles Lakers,New Orleans Pelicans,LAL,NO,DraftKings,-12.5,-10.5,-115.0,227.5,225.5,-610.0,-566.0,447.0,424.0,,13,3,-12.5,ok
+2026-12-31T17:39-05:00,401910233,Thu 12-31 08:00 PM,Miami Heat,Oklahoma City Thunder,MIA,OKC,DraftKings,1.5,2.5,-114.0,230.5,226.5,106.0,110.0,-126.0,-130.0,,14,25,1.5,ok
+2026-12-31T17:39-05:00,401910234,Thu 12-31 09:00 PM,New York Knicks,Phoenix Suns,NY,PHX,DraftKings,-2.5,1.5,-104.0,212.5,211.5,-131.0,110.0,111.0,-130.0,,18,21,-2.5,ok
+2026-12-31T17:39-05:00,401910235,Fri 01-01 05:00 PM,San Antonio Spurs,Washington Wizards,SA,WSH,,,,,,,,,,,,24,27,,no_spread
+2026-12-31T17:39-05:00,401910236,Fri 01-01 07:30 PM,Orlando Magic,Detroit Pistons,ORL,DET,,,,,,,,,,,,19,8,,no_spread
+2026-12-31T17:39-05:00,401910237,Fri 01-01 07:30 PM,LA Clippers,Toronto Raptors,LAC,TOR,,,,,,,,,,,,12,28,,no_spread
+2026-12-31T17:39-05:00,401910238,Fri 01-01 08:00 PM,Philadelphia 76ers,Milwaukee Bucks,PHI,MIL,,,,,,,,,,,,20,15,,no_spread
+2026-12-31T17:39-05:00,401910239,Fri 01-01 08:30 PM,Dallas Mavericks,Houston Rockets,DAL,HOU,,,,,,,,,,,,6,10,,no_spread
+2026-12-31T17:39-05:00,401910240,Fri 01-01 09:30 PM,Boston Celtics,Utah Jazz,BOS,UTAH,,,,,,,,,,,,2,26,,no_spread
