@@ -1,14 +1,14 @@
 {
- "pulled_et": "2026-12-31 07:05",
+ "pulled_et": "2026-12-31 10:41",
  "date": "2026-12-31",
  "games_on_slate": 41,
- "articles": 78,
- "games_with_articles": 39,
+ "articles": 154,
+ "games_with_articles": 41,
  "sites": {
   "Pick Dawgz": {
    "state": "ok",
-   "items": 60,
-   "matched": 13
+   "items": 72,
+   "matched": 23
   },
   "Sports Gambling Podcast": {
    "state": "ok",
@@ -17,7 +17,7 @@
   },
   "DK Network": {
    "state": "ok",
-   "items": 42,
+   "items": 47,
    "matched": 0
   },
   "Predictem": {
@@ -31,9 +31,9 @@
    "matched": 32
   },
   "YouWager": {
-   "state": "error: TimeoutError The read operation timed out",
-   "items": 0,
-   "matched": 0
+   "state": "ok",
+   "items": 200,
+   "matched": 66
   },
   "RotoWire": {
    "state": "ok",
