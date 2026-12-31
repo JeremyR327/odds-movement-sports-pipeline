@@ -1,14 +1,12 @@
 {
- "pulled_et": "2026-12-31 13:44",
+ "pulled_et": "2026-12-31 17:44",
  "date": "2026-12-31",
- "games": 38,
+ "games": 10,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
  "rows_read": 171,
- "slate_teams_not_found": [
-  "UL Monroe"
- ],
+ "slate_teams_not_found": [],
  "slate_teams_mismatch": [],
  "unknown_headings": [
   "Jaguars",
