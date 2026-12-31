@@ -1,21 +1,15 @@
 {
- "pulled_et": "2026-12-29 22:41",
- "date": "2026-12-30",
- "games": 44,
+ "pulled_et": "2026-12-30 22:41",
+ "date": "2026-12-31",
+ "games": 41,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
  "rows_read": 171,
  "slate_teams_not_found": [
-  "Massachusetts",
-  "IU Indianapolis",
-  "UT Martin"
+  "UL Monroe"
  ],
- "slate_teams_mismatch": [
-  "Michigan",
-  "Green Bay",
-  "UAB"
- ],
+ "slate_teams_mismatch": [],
  "unknown_headings": [
   "Jaguars",
   "Minutemen",
