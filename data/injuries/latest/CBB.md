@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-31, pulled 2026-12-31 10:41 ET
+# College basketball injuries for 2026-12-31, pulled 2026-12-31 13:44 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,9 +6,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| Southern Miss @ Georgia State 1:00 PM | none listed | J. Sirtautas (F) **Questionable**, Undisclosed, Tue, Dec 15; J. Jackson (G) **Questionable**, Undisclosed, Tue, Dec 15; E. Parnell (G) **Questionable**, Lower Leg, Fri, Dec 4 |
-| Troy @ App State 1:00 PM | D. Oday (G) **Questionable**, Undisclosed, Tue, Dec 15; W. Piggott Jr. (G) **Questionable**, Undisclosed, Tue, Dec 15; A. Pacheco (C) **Questionable**, Undisclosed, Tue, Dec 15 | none listed |
-| Monmouth @ Stony Brook 1:00 PM | none listed | none listed |
 | North Alabama @ Bellarmine 2:00 PM | none listed | none listed |
 | Austin Peay @ Queens University 2:00 PM | none listed | none listed |
 | Florida Gulf Coast @ Central Arkansas 2:00 PM | none listed | none listed |
@@ -44,6 +41,6 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 | UConn @ Butler 7:00 PM | N. Hines (C) **Questionable**, Ankle, Mon, Dec 14; S. Ball (G) **Questionable**, Leg, Thu, Dec 3; N. Khamenia (F) **Out**, Foot, Sun, Nov 8 | J. Jackson (G) **Questionable**, Head, Fri, Dec 11 |
 | North Texas @ Wichita State 8:00 PM | M. Holmes (F) **Questionable**, Undisclosed, Fri, Oct 30 | W. Berg (C) **Questionable**, Undisclosed, Sun, Dec 13; N. Hill (F) **Out**, Toe, Mon, Oct 19 |
 | Cornell @ Gonzaga 8:00 PM | none listed | J. Bennett (G) **Out**, Knee, Mon, Nov 23 |
-| Utah Tech @ Idaho 8:00 PM | none listed | none listed |
 | Tennessee State @ Southern Indiana 8:30 PM | none listed | none listed |
 | UC Santa Barbara @ California Baptist 9:00 PM | none listed | none listed |
+| Utah Tech @ Idaho 9:00 PM | none listed | none listed |
