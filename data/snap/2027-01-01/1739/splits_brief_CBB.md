@@ -1,0 +1,50 @@
+# CBB — DK splits + DraftKings lines, pulled 2027-01-01 17:39 ET
+
+Splits: DK Network, 39 games (page 'Updated' times: 5:38 PM). Lines: 1739_lines_CBB.csv (DraftKings via ESPN; spread = AWAY team's number, open → now). Open = ESPN's DraftKings opener.
+Splits cells = handle% / bets% for the AWAY side (spread, ML) or the Over (total); home/Under = 100 minus.
+Flags: PUB 65%+ bets · SHARP handle−bets ≥ +15 · RLM line moved toward the side with <50% of bets · STEAM 1.5+ · KEY number crossed · TOTAL moved 2+ (CFB) / 1.5+ (NFL).
+Rows sorted by signal (RLM and SHARP first). Verify every flag against the numbers.
+TR proj = TeamRankings' final-score projection as the AWAY team's spread / total (pulled 01-01 1529); a model check only, never a signal.
+Unmatched to a DK line: none
+
+| Game | Start (ET) | Spread open→now | DK spr h/b | Total open→now | DK over h/b | DK ML h/b | TR proj | Flags |
+|---|---|---|---|---|---|---|---|---|
+| Providence @ DePaul | Sat 1/2 2:00 PM | -1.5→1.5 | 68/67 | 136.5→140.5 | / | / | — | PUB Providence +1.5 67%; RLM DePaul -1.5 (-1.5→+1.5); STEAM home 3; FLIP favorite; TOTAL up 4 |
+| Michigan State @ Nebraska | Sat 1/2 3:45 PM | 2.5→3.5 | 5/67 | 150.5→149.5 | 100/100 | 98/87 | — | PUB Michigan State +3.5 67%; SHARP Nebraska -3.5 +62; RLM Nebraska -3.5 (+2.5→+3.5) |
+| Fairfield @ Rider | Fri 1/1 7:00 PM | -9.5→-9.5 | 34/60 | 140.5→138.5 | 23/40 | 95/93 | — | SHARP Rider +9.5 +26; SHARP Under +17 |
+| USC @ Indiana | Sat 1/2 2:00 PM | 6.5→6.5 | 5/33 | 154.5→154.5 | 100/100 | 2/6 | — | PUB Indiana -6.5 67%; SHARP Indiana -6.5 +28 |
+| Vanderbilt @ Tennessee | Sat 1/2 8:00 PM | -1.5→-2.5 | 98/83 | 145.5→145.5 | 100/100 | 100/100 | — | PUB Vanderbilt -2.5 83%; SHARP Vanderbilt -2.5 +15 |
+| Seton Hall @ Xavier | Sat 1/2 12:00 PM | 7.5→7.5 | 76/50 | 140.5→140.5 | / | 5/17 | — | SHARP Seton Hall +7.5 +26 |
+| West Virginia @ Kansas | Sat 1/2 1:30 PM | 8.5→8.5 | 20/38 | 146.5→147.5 | / | 2/3 | — | SHARP Kansas -8.5 +17 |
+| Miami FL @ Pittsburgh | Sat 1/2 2:00 PM | -6.5→-6.5 | 12/50 | 150.5→151.5 | 100/100 | 100/100 | — | SHARP Pittsburgh +6.5 +38 |
+| Kentucky @ Oklahoma | Sat 1/2 4:00 PM | -1.5→-1.5 | 35/50 | 141.5→142.5 | 100/100 | 100/100 | — | SHARP Oklahoma +1.5 +15 |
+| Arizona @ Iowa State | Sat 1/2 12:00 PM | 1.5→4.5 | 100/100 | 149.5→150.5 | 63/60 | 23/78 | — | STEAM home 3; THIN spread sample |
+| Kansas State @ Baylor | Sat 1/2 12:00 PM | 15.5→15.5 | 100/100 | 151.5→154.5 | 100/100 | 0/0 | — | TOTAL up 3; THIN spread sample |
+| Ohio State @ Iowa | Sat 1/2 12:00 PM | 3.5→3.5 | 0/0 | 143.5→140.5 | / | 77/33 | — | TOTAL down 3; THIN spread sample |
+| Duquesne @ VCU | Sat 1/2 12:30 PM | 14.5→14.5 | / | 145.5→142.5 | 100/100 | / | — | TOTAL down 3 |
+| Georgia @ Ole Miss | Sat 1/2 1:00 PM | 8.5→9.5 | 0/0 | 147.5→150.5 | / | 0/0 | — | TOTAL up 3; THIN spread sample |
+| Clemson @ NC State | Sat 1/2 1:00 PM | 7.5→7.5 | 0/0 | 140.5→137.5 | / | 0/0 | — | TOTAL down 3; THIN spread sample |
+| Virginia Tech @ Wake Forest | Sat 1/2 3:30 PM | 1.5→1.5 | / | 152.5→149.5 | 0/0 | 0/50 | — | TOTAL down 3 |
+| North Carolina @ Boston College | Sat 1/2 4:00 PM | -1.5→-1.5 | 100/100 | 146.5→142.5 | 0/0 | 100/100 | — | TOTAL down 4; THIN spread sample |
+| Florida @ Texas | Sat 1/2 6:00 PM | 1.5→2.5 | 20/20 | 152.5→154.5 | 100/100 | 0/0 | — | PUB Texas -2.5 80% |
+| BYU @ Arizona State | Sat 1/2 10:00 PM | -1.5→-1.5 | / | 151.5→152.5 | / | 100/100 | — | — |
+| CSU Bakersfield @ Sacramento State | Sat 1/2 10:00 PM | 2.5→2.5 | 100/100 | 153.5→155.5 | / | / | — | THIN spread sample |
+| Texas Tech @ Cincinnati | Sat 1/2 12:00 PM | 1.5→1.5 | 0/0 | 137.5→137.5 | 100/100 | 17/86 | — | THIN spread sample |
+| Rutgers @ Purdue | Sat 1/2 12:00 PM | 8.5→8.5 | 0/0 | 149.5→151.5 | / | 0/0 | — | THIN spread sample |
+| Georgia Tech @ Syracuse | Sat 1/2 12:00 PM | 15.5→16.5 | 0/0 | 151.5→149.5 | 100/100 | 0/0 | — | THIN spread sample |
+| Towson @ Campbell | Sat 1/2 12:00 PM | 1.5→1.5 | / | 139.5→139.5 | / | 100/100 | — | — |
+| Washington @ Michigan | Sat 1/2 2:00 PM | 11.5→11.5 | / | 162.5→161.5 | / | 0/0 | — | — |
+| Dayton @ Davidson | Sat 1/2 2:30 PM | 5.5→5.5 | 0/0 | 137.5→139.5 | / | / | — | THIN spread sample |
+| South Carolina @ LSU | Sat 1/2 3:30 PM | 12.5→12.5 | / | 149.5→150.5 | / | 0/0 | — | — |
+| Missouri @ Arkansas | Sat 1/2 4:00 PM | 7.5→7.5 | 0/0 | 153.5→152.5 | / | 0/0 | — | THIN spread sample |
+| Utah @ UCF | Sat 1/2 4:00 PM | 12.5→10.5 | / | 148.5→149.5 | / | 0/0 | — | — |
+| Hawaii @ San Jose State | Sat 1/2 5:00 PM | 3.5→3.5 | 0/33 | 146.5→147.5 | / | 100/100 | — | THIN spread sample |
+| Alabama @ Mississippi State | Sat 1/2 6:00 PM | -1.5→-1.5 | 0/0 | 164.5→164.5 | / | 100/100 | — | THIN spread sample |
+| Stanford @ Louisville | Sat 1/2 6:00 PM | 11.5→11.5 | 0/0 | 139.5→139.5 | 100/100 | 0/0 | — | THIN spread sample |
+| UCLA @ Maryland | Sat 1/2 6:00 PM | -5.5→-5.5 | 100/100 | 147.5→147.5 | / | 100/100 | — | THIN spread sample |
+| SMU @ Virginia | Sat 1/2 6:00 PM | 14.5→14.5 | / | 150.5→150.5 | / | 0/0 | — | — |
+| Santa Clara @ Pacific | Sat 1/2 7:00 PM | -4.5→-4.5 | 0/0 | 151.5→151.5 | / | / | — | THIN spread sample |
+| TCU @ Houston | Sat 1/2 8:00 PM | 13.5→13.5 | 100/100 | 143.5→143.5 | / | 0/0 | — | THIN spread sample |
+| Colorado @ Oklahoma State | Sat 1/2 8:00 PM | 12.5→12.5 | 0/0 | 154.5→155.5 | 100/100 | 0/0 | — | THIN spread sample |
+| Illinois @ Wisconsin | Sat 1/2 8:00 PM | -13.5→-13.5 | / | 167.5→166.5 | / | 100/100 | — | — |
+| Auburn @ Texas A&M | Sat 1/2 8:30 PM | 4.5→4.5 | 0/25 | 165.5→165.5 | / | / | — | THIN spread sample |
