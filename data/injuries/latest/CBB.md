@@ -1,4 +1,4 @@
-# College basketball injuries for 2027-01-01, pulled 2027-01-01 10:41 ET
+# College basketball injuries for 2027-01-01, pulled 2027-01-01 13:44 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 

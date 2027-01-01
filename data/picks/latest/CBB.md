@@ -1,4 +1,4 @@
-# College basketball outside picks for 2027-01-01, pulled 2027-01-01 10:41 ET
+# College basketball outside picks for 2027-01-01, pulled 2027-01-01 13:44 ET
 
 One vote per site per game. 'To win' picks don't count on spreads over 4. 'Check' = the script found the article but not a clearly labelled pick: open it.
 

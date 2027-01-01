@@ -1,5 +1,5 @@
 {
- "pulled_et": "2027-01-01 10:41",
+ "pulled_et": "2027-01-01 13:44",
  "date": "2027-01-01",
  "games_on_slate": 12,
  "articles": 55,
@@ -7,7 +7,7 @@
  "sites": {
   "Pick Dawgz": {
    "state": "ok",
-   "items": 57,
+   "items": 52,
    "matched": 7
   },
   "Sports Gambling Podcast": {
@@ -17,7 +17,7 @@
   },
   "DK Network": {
    "state": "ok",
-   "items": 47,
+   "items": 58,
    "matched": 0
   },
   "Predictem": {
@@ -27,7 +27,7 @@
   },
   "Bang the Book": {
    "state": "ok",
-   "items": 29,
+   "items": 40,
    "matched": 9
   },
   "YouWager": {
