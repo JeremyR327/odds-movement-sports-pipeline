@@ -1,4 +1,4 @@
-# CBB lines — DraftKings via ESPN, pull 07:04 ET (first pull today 07:04 ET)
+# CBB lines — DraftKings via ESPN, pull 09:09 ET (first pull today 07:04 ET)
 
 Spread = AWAY team's number. Each cell is open → first pull today → now (DraftKings open is its opener for the game). Flags: STEAM = spread moved 1.5+ since open (direction = side the market moved toward); TOTAL = total moved 2+; KEY = crossed a key number; FLIP = favorite changed; TODAY = moved 1+ since the first pull today. No splits here: read DK splits from DK Network.
 
@@ -7,16 +7,16 @@ Spread = AWAY team's number. Each cell is open → first pull today → now (Dra
 | Saint Peter's Peacocks @ Quinnipiac Bobcats | Fri 01-01 02:00 PM | +4.5 → +3.5 → +3.5 | 133.5 → 130.5 → 130.5 | +157 → +138 | -190 → -168 | TOTAL down 3 |
 | Niagara Purple Eagles @ Sacred Heart Pioneers | Fri 01-01 02:00 PM | +4.5 → +5.5 → +5.5 | 152.5 → 153.5 → 153.5 | +155 → +176 | -189 → -215 | - |
 | Merrimack Warriors @ Manhattan Jaspers | Fri 01-01 02:00 PM | -3.5 → -4.5 → -4.5 | 135.5 → 133.5 → 133.5 | -165 → -179 | +136 → +147 | TOTAL down 2 |
-| UNC Asheville Bulldogs @ South Carolina Upstate Spartans | Fri 01-01 02:00 PM | +1.5 → +1.5 → +1.5 | 145.5 → 144.5 → 144.5 | -104 → -104 | -116 → -116 | - |
-| Gardner-Webb Runnin' Bulldogs @ Winthrop Eagles | Fri 01-01 02:00 PM | +5.5 → +5.5 → +5.5 | 156.5 → 156.5 → 156.5 | +175 → +182 | -213 → -223 | - |
-| Canisius Golden Griffins @ Marist Red Foxes | Fri 01-01 02:00 PM | +12.5 → +12.5 → +12.5 | 133.5 → 131.5 → 131.5 | +533 → +610 | -720 → -840 | TOTAL down 2 |
-| Iona Gaels @ Siena Saints | Fri 01-01 03:00 PM | +8.5 → +8.5 → +8.5 | 162.5 → 162.5 → 162.5 | +266 → +297 | -332 → -375 | - |
+| UNC Asheville Bulldogs @ South Carolina Upstate Spartans | Fri 01-01 02:00 PM | +1.5 → +1.5 → +1.5 | 145.5 → 144.5 → 142.5 | -104 → -104 | -116 → -116 | TOTAL down 3; TODAY tot -2 |
+| Gardner-Webb Runnin' Bulldogs @ Winthrop Eagles | Fri 01-01 02:00 PM | +5.5 → +5.5 → +5.5 | 156.5 → 156.5 → 157.5 | +175 → +182 | -213 → -223 | TODAY tot +1 |
+| Canisius Golden Griffins @ Marist Red Foxes | Fri 01-01 02:00 PM | +12.5 → +12.5 → +12.5 | 133.5 → 131.5 → 131.5 | +533 → +640 | -720 → -890 | TOTAL down 2 |
+| Iona Gaels @ Siena Saints | Fri 01-01 03:00 PM | +8.5 → +8.5 → +8.5 | 162.5 → 162.5 → 165.5 | +266 → +297 | -332 → -375 | TOTAL up 3; TODAY tot +3 |
 | Westminster (UT) Griffins @ Utah State Aggies | Fri 01-01 04:00 PM | - → - → - | - → - → - | - → - | - → - | - |
-| Presbyterian Blue Hose @ Radford Highlanders | Fri 01-01 04:00 PM | +1.5 → +1.5 → +1.5 | 139.5 → 139.5 → 139.5 | +109 → +104 | -131 → -125 | - |
+| Presbyterian Blue Hose @ Radford Highlanders | Fri 01-01 04:00 PM | +1.5 → +1.5 → +1.5 | 139.5 → 139.5 → 139.5 | +109 → +100 | -131 → -121 | - |
 | Drake Bulldogs @ Murray State Racers | Fri 01-01 04:00 PM | +15.5 → +15.5 → +15.5 | 151.5 → 153.5 → 153.5 | +1180 → +1120 | -1960 → -1820 | TOTAL up 2 |
 | Charleston Southern Buccaneers @ Longwood Lancers | Fri 01-01 05:00 PM | +5.5 → +2.5 → +2.5 | 165.5 → 161.5 → 161.5 | +180 → +141 | -220 → -170 | STEAM away 3; TOTAL down 4 |
 | UIC Flames @ Belmont Bruins | Fri 01-01 05:00 PM | -1.5 → -1.5 → -1.5 | 136.5 → 136.5 → 136.5 | -119 → -113 | -101 → -107 | - |
-| Fairfield Stags @ Rider Broncs | Fri 01-01 07:00 PM | -9.5 → -9.5 → -9.5 | 140.5 → 139.5 → 139.5 | -415 → -471 | +326 → +366 | - |
+| Fairfield Stags @ Rider Broncs | Fri 01-01 07:00 PM | -9.5 → -9.5 → -9.5 | 140.5 → 139.5 → 138.5 | -415 → -471 | +326 → +366 | TOTAL down 2; TODAY tot -1 |
 | Arizona Wildcats @ Iowa State Cyclones | Sat 01-02 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Texas Tech Red Raiders @ Cincinnati Bearcats | Sat 01-02 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
 | Kansas State Wildcats @ Baylor Bears | Sat 01-02 12:00 PM | - → - → - | - → - → - | - → - | - → - | - |
