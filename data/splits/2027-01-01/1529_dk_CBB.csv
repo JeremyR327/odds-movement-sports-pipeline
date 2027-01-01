@@ -1,0 +1,23 @@
+pulled_et,when,away,home,espn_id,away_team_id,spread_open,spread_now,total_open,total_now,open_at,spread_open_espn,total_open_espn,spr_away_sel,spr_away_handle,spr_away_bets,spr_home_handle,spr_home_bets,over_handle,over_bets,ml_away_handle,ml_away_bets,tr_proj_spread_away,tr_proj_total,flags,signal
+2027-01-01T15:29-05:00,Fri 1/1 4:00 PM,Drake,Murray State,401922526,2181,15.5,15.5,151.5,155.5,ESPN open,15.5,151.5,Drake +15.5,21,33,79,67,98,46,81,9,,,PUB Murray State -15.5 67%; SHARP Over +52; TOTAL up 4,4
+2027-01-01T15:29-05:00,Fri 1/1 4:00 PM,Presbyterian,Radford,401924033,2506,1.5,1.5,139.5,139.5,ESPN open,1.5,139.5,Presbyterian +1.5,64,59,36,41,74,67,41,49,,,PUB Over 67%,1
+2027-01-01T15:29-05:00,Fri 1/1 5:00 PM,Charleston Southern,Longwood,401924031,2127,5.5,4.5,165.5,162.5,ESPN open,5.5,165.5,Charleston Southern +4.5,6,27,94,73,22,27,28,61,,,PUB Longwood -4.5 73%; SHARP Longwood -4.5 +21; RLM Charleston Southern +4.5 (+5.5→+4.5); PUB Under 73%; TOTAL down 3,8
+2027-01-01T15:29-05:00,Fri 1/1 5:00 PM,Illinois Chicago,Belmont,401922527,82,-1.5,-1.5,136.5,136.5,ESPN open,-1.5,136.5,Illinois Chicago -1.5,2,22,98,78,18,35,11,60,,,PUB Belmont +1.5 78%; SHARP Belmont +1.5 +20; PUB Under 65%; SHARP Under +17,6
+2027-01-01T15:29-05:00,Fri 1/1 7:00 PM,Fairfield,Rider,401924768,2217,-9.5,-9.5,140.5,138.5,ESPN open,-9.5,140.5,Fairfield -9.5,39,63,61,37,44,31,88,94,,,SHARP Rider +9.5 +24; PUB Under 69%,3
+2027-01-01T15:29-05:00,Sat 1/2 12:00 PM,Arizona,Iowa State,401922769,12,1.5,1.5,149.5,150.5,ESPN open,1.5,149.5,Arizona +1.5,100,100,0,0,96,67,14,65,,,PUB Over 67%; SHARP Over +29; THIN spread sample,3
+2027-01-01T15:29-05:00,Sat 1/2 12:00 PM,Texas Tech,Cincinnati,401922774,2641,1.5,1.5,137.5,137.5,ESPN open,1.5,137.5,,,,,,100,100,8,83,,,,0
+2027-01-01T15:29-05:00,Sat 1/2 12:00 PM,Kansas State,Baylor,401922772,2306,15.5,15.5,151.5,152.5,ESPN open,15.5,151.5,Kansas State +15.5,100,100,0,0,100,100,,,,,THIN spread sample,0
+2027-01-01T15:29-05:00,Sat 1/2 1:00 PM,Georgia,Ole Miss,401902308,61,8.5,8.5,147.5,148.5,ESPN open,8.5,147.5,Georgia +8.5,0,0,100,100,,,0,0,,,THIN spread sample,0
+2027-01-01T15:29-05:00,Sat 1/2 1:30 PM,West Virginia,Kansas,401922776,277,8.5,8.5,146.5,146.5,ESPN open,8.5,146.5,West Virginia +8.5,29,50,71,50,,,2,4,,,SHARP Kansas -8.5 +21,2
+2027-01-01T15:29-05:00,Sat 1/2 2:00 PM,USC,Indiana,401921782,30,6.5,6.5,154.5,154.5,ESPN open,6.5,154.5,USC +6.5,7,50,93,50,100,100,2,7,,,SHARP Indiana -6.5 +43,2
+2027-01-01T15:29-05:00,Sat 1/2 3:30 PM,South Carolina,LSU,401902304,2579,12.5,12.5,149.5,149.5,ESPN open,12.5,149.5,,,,,,,,0,0,,,,0
+2027-01-01T15:29-05:00,Sat 1/2 3:45 PM,Michigan State,Nebraska,401921896,127,2.5,3.5,150.5,150.5,ESPN open,2.5,150.5,Michigan State +3.5,4,57,96,43,100,100,97,90,,,SHARP Nebraska -3.5 +53; RLM Nebraska -3.5 (+2.5→+3.5),5
+2027-01-01T15:29-05:00,Sat 1/2 4:00 PM,Kentucky,Oklahoma,401902306,96,-1.5,-1.5,141.5,142.5,ESPN open,-1.5,141.5,Kentucky -1.5,100,100,0,0,100,100,100,100,,,THIN spread sample,0
+2027-01-01T15:29-05:00,Sat 1/2 4:00 PM,Missouri,Arkansas,401902303,142,7.5,7.5,153.5,153.5,ESPN open,7.5,153.5,Missouri +7.5,0,0,100,100,,,0,0,,,THIN spread sample,0
+2027-01-01T15:29-05:00,Sat 1/2 4:00 PM,Utah,UCF,401922775,254,12.5,11.5,148.5,148.5,ESPN open,12.5,148.5,,,,,,,,0,0,,,,0
+2027-01-01T15:29-05:00,Sat 1/2 6:00 PM,Florida,Texas,401902310,57,1.5,2.5,152.5,153.5,ESPN open,1.5,152.5,Florida +2.5,0,0,100,100,100,100,0,0,,,THIN spread sample,0
+2027-01-01T15:29-05:00,Sat 1/2 6:00 PM,Alabama,Mississippi State,401902305,333,-1.5,-1.5,164.5,164.5,ESPN open,-1.5,164.5,Alabama -1.5,0,0,100,100,,,100,100,,,THIN spread sample,0
+2027-01-01T15:29-05:00,Sat 1/2 8:00 PM,Vanderbilt,Tennessee,401902309,238,-1.5,-2.5,145.5,145.5,ESPN open,-1.5,145.5,Vanderbilt -2.5,12,67,88,33,100,100,100,100,,,PUB Vanderbilt -2.5 67%; SHARP Tennessee +2.5 +55,3
+2027-01-01T15:29-05:00,Sat 1/2 8:00 PM,Colorado,Oklahoma State,401922771,38,12.5,12.5,154.5,154.5,ESPN open,12.5,154.5,Colorado +12.5,0,0,100,100,100,100,,,,,THIN spread sample,0
+2027-01-01T15:29-05:00,Sat 1/2 8:00 PM,TCU,Houston,401922773,2628,13.5,13.5,143.5,143.5,ESPN open,13.5,143.5,TCU +13.5,100,100,0,0,,,,,,,THIN spread sample,0
+2027-01-01T15:29-05:00,Sat 1/2 10:00 PM,BYU,Arizona State,401922770,252,-1.5,-1.5,151.5,151.5,ESPN open,-1.5,151.5,,,,,,,,100,100,,,,0

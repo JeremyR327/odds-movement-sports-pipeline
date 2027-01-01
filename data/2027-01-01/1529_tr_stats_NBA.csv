@@ -1,0 +1,151 @@
+pulled_et,stat,season_label,rank,team,season,last3,last1,home,away,prev_season
+2027-01-01T15:29-05:00,possessions-per-game,2026,1,Chicago,105.0,102.6,97.6,104.0,106.0,106.1
+2027-01-01T15:29-05:00,possessions-per-game,2026,2,New Orleans,104.5,102.9,104.0,105.1,103.8,104.6
+2027-01-01T15:29-05:00,possessions-per-game,2026,3,Miami,104.4,97.5,99.3,104.8,103.9,107.0
+2027-01-01T15:29-05:00,possessions-per-game,2026,4,Atlanta,103.8,104.2,102.2,102.2,105.5,105.0
+2027-01-01T15:29-05:00,possessions-per-game,2026,5,Utah,103.7,101.2,102.3,103.2,104.2,106.6
+2027-01-01T15:29-05:00,possessions-per-game,2026,6,Portland,103.6,104.8,100.2,103.0,103.9,104.5
+2027-01-01T15:29-05:00,possessions-per-game,2026,7,Minnesota,103.5,106.0,107.0,103.1,103.8,104.5
+2027-01-01T15:29-05:00,possessions-per-game,2026,8,Denver,103.0,104.9,107.0,102.9,103.1,102.9
+2027-01-01T15:29-05:00,possessions-per-game,2026,9,Sacramento,102.8,102.8,101.0,102.4,103.4,103.0
+2027-01-01T15:29-05:00,possessions-per-game,2026,10,Cleveland,102.6,103.7,103.1,103.0,102.1,103.2
+2027-01-01T15:29-05:00,possessions-per-game,2026,11,LA Clippers,102.5,101.8,103.1,103.2,101.8,100.4
+2027-01-01T15:29-05:00,possessions-per-game,2026,12,Indiana,102.4,101.5,103.2,101.7,103.1,104.7
+2027-01-01T15:29-05:00,possessions-per-game,2026,13,LA Lakers,102.4,100.3,104.0,103.1,101.8,101.1
+2027-01-01T15:29-05:00,possessions-per-game,2026,14,Milwaukee,102.3,97.5,102.2,102.9,101.6,101.0
+2027-01-01T15:29-05:00,possessions-per-game,2026,15,Golden State,102.0,102.0,101.1,101.5,102.4,102.9
+2027-01-01T15:29-05:00,possessions-per-game,2026,16,Washington,101.7,103.9,96.8,102.7,100.9,105.2
+2027-01-01T15:29-05:00,possessions-per-game,2026,17,Dallas,101.2,96.9,97.6,100.9,101.6,105.9
+2027-01-01T15:29-05:00,possessions-per-game,2026,18,Memphis,101.2,98.8,95.8,101.5,100.8,105.1
+2027-01-01T15:29-05:00,possessions-per-game,2026,19,Brooklyn,101.1,99.7,101.0,101.1,101.1,100.8
+2027-01-01T15:29-05:00,possessions-per-game,2026,20,San Antonio,101.1,96.0,93.7,102.8,99.7,103.2
+2027-01-01T15:29-05:00,possessions-per-game,2026,21,Philadelphia,100.9,103.3,98.6,101.0,100.7,103.3
+2027-01-01T15:29-05:00,possessions-per-game,2026,22,Houston,100.8,100.7,101.1,99.9,101.9,100.6
+2027-01-01T15:29-05:00,possessions-per-game,2026,23,Okla City,100.7,97.9,99.3,101.8,99.8,103.0
+2027-01-01T15:29-05:00,possessions-per-game,2026,24,Phoenix,100.6,97.6,93.6,100.5,100.7,101.0
+2027-01-01T15:29-05:00,possessions-per-game,2026,25,Toronto,100.6,99.5,96.8,99.4,101.9,102.4
+2027-01-01T15:29-05:00,possessions-per-game,2026,26,Boston,100.5,101.5,97.6,103.0,98.3,98.5
+2027-01-01T15:29-05:00,possessions-per-game,2026,27,Detroit,100.4,102.1,104.1,99.4,101.3,103.1
+2027-01-01T15:29-05:00,possessions-per-game,2026,28,Orlando,99.4,97.3,103.2,99.2,99.6,103.9
+2027-01-01T15:29-05:00,possessions-per-game,2026,29,New York,99.2,97.9,93.6,99.7,98.8,100.4
+2027-01-01T15:29-05:00,possessions-per-game,2026,30,Charlotte,97.3,94.1,93.7,96.6,98.4,101.1
+2027-01-01T15:29-05:00,offensive-efficiency,2026,1,Houston,1.162,1.060,1.038,1.165,1.160,1.134
+2027-01-01T15:29-05:00,offensive-efficiency,2026,2,LA Lakers,1.141,1.186,1.115,1.140,1.142,1.135
+2027-01-01T15:29-05:00,offensive-efficiency,2026,3,Boston,1.136,1.248,1.178,1.161,1.112,1.159
+2027-01-01T15:29-05:00,offensive-efficiency,2026,4,Memphis,1.135,1.094,1.086,1.147,1.123,1.091
+2027-01-01T15:29-05:00,offensive-efficiency,2026,5,San Antonio,1.135,1.284,1.227,1.124,1.145,1.144
+2027-01-01T15:29-05:00,offensive-efficiency,2026,6,Cleveland,1.133,1.215,1.309,1.143,1.121,1.138
+2027-01-01T15:29-05:00,offensive-efficiency,2026,7,Dallas,1.131,1.201,1.178,1.143,1.115,1.077
+2027-01-01T15:29-05:00,offensive-efficiency,2026,8,Okla City,1.128,1.188,1.148,1.121,1.134,1.150
+2027-01-01T15:29-05:00,offensive-efficiency,2026,9,Denver,1.128,1.109,1.149,1.121,1.132,1.177
+2027-01-01T15:29-05:00,offensive-efficiency,2026,10,Miami,1.119,1.131,1.098,1.165,1.066,1.130
+2027-01-01T15:29-05:00,offensive-efficiency,2026,11,Phoenix,1.118,1.209,1.293,1.123,1.112,1.111
+2027-01-01T15:29-05:00,offensive-efficiency,2026,12,Minnesota,1.110,1.041,1.065,1.104,1.118,1.118
+2027-01-01T15:29-05:00,offensive-efficiency,2026,13,Indiana,1.109,1.091,1.066,1.091,1.124,1.074
+2027-01-01T15:29-05:00,offensive-efficiency,2026,14,Detroit,1.108,1.091,1.104,1.095,1.121,1.124
+2027-01-01T15:29-05:00,offensive-efficiency,2026,15,Philadelphia,1.108,1.175,1.186,1.100,1.115,1.106
+2027-01-01T15:29-05:00,offensive-efficiency,2026,16,Golden State,1.103,1.040,1.048,1.142,1.068,1.113
+2027-01-01T15:29-05:00,offensive-efficiency,2026,17,Toronto,1.098,1.022,1.168,1.118,1.077,1.116
+2027-01-01T15:29-05:00,offensive-efficiency,2026,18,Orlando,1.097,1.120,1.308,1.095,1.098,1.099
+2027-01-01T15:29-05:00,offensive-efficiency,2026,19,Atlanta,1.096,1.075,1.253,1.121,1.071,1.117
+2027-01-01T15:29-05:00,offensive-efficiency,2026,20,New York,1.096,1.131,1.090,1.097,1.095,1.160
+2027-01-01T15:29-05:00,offensive-efficiency,2026,21,Chicago,1.095,1.030,1.024,1.115,1.074,1.096
+2027-01-01T15:29-05:00,offensive-efficiency,2026,22,Brooklyn,1.094,1.181,1.277,1.065,1.120,1.051
+2027-01-01T15:29-05:00,offensive-efficiency,2026,23,Portland,1.091,1.088,1.317,1.097,1.087,1.096
+2027-01-01T15:29-05:00,offensive-efficiency,2026,24,Charlotte,1.081,1.147,0.992,1.093,1.067,1.146
+2027-01-01T15:29-05:00,offensive-efficiency,2026,25,Utah,1.077,1.143,1.085,1.083,1.071,1.103
+2027-01-01T15:29-05:00,offensive-efficiency,2026,26,Washington,1.071,1.049,1.034,1.084,1.059,1.073
+2027-01-01T15:29-05:00,offensive-efficiency,2026,27,New Orleans,1.065,0.982,1.067,1.060,1.072,1.104
+2027-01-01T15:29-05:00,offensive-efficiency,2026,28,LA Clippers,1.065,1.172,1.193,1.088,1.043,1.134
+2027-01-01T15:29-05:00,offensive-efficiency,2026,29,Milwaukee,1.062,1.049,1.087,1.071,1.054,1.095
+2027-01-01T15:29-05:00,offensive-efficiency,2026,30,Sacramento,1.035,0.996,1.039,1.035,1.035,1.077
+2027-01-01T15:29-05:00,defensive-efficiency,2026,1,Boston,1.031,1.001,1.024,1.034,1.028,1.085
+2027-01-01T15:29-05:00,defensive-efficiency,2026,2,San Antonio,1.032,1.017,0.992,1.014,1.047,1.067
+2027-01-01T15:29-05:00,defensive-efficiency,2026,3,Minnesota,1.051,1.035,1.149,1.055,1.046,1.097
+2027-01-01T15:29-05:00,defensive-efficiency,2026,4,Portland,1.070,1.097,1.177,1.068,1.071,1.105
+2027-01-01T15:29-05:00,defensive-efficiency,2026,5,Detroit,1.071,0.980,0.932,1.064,1.078,1.054
+2027-01-01T15:29-05:00,defensive-efficiency,2026,6,Memphis,1.077,1.124,1.284,1.105,1.047,1.148
+2027-01-01T15:29-05:00,defensive-efficiency,2026,7,Atlanta,1.079,1.133,1.087,1.102,1.056,1.106
+2027-01-01T15:29-05:00,defensive-efficiency,2026,8,New York,1.081,1.151,1.293,1.062,1.099,1.080
+2027-01-01T15:29-05:00,defensive-efficiency,2026,9,Orlando,1.084,1.042,1.066,1.100,1.072,1.095
+2027-01-01T15:29-05:00,defensive-efficiency,2026,10,Houston,1.090,1.179,1.048,1.076,1.105,1.087
+2027-01-01T15:29-05:00,defensive-efficiency,2026,11,Okla City,1.095,1.072,1.098,1.066,1.118,1.048
+2027-01-01T15:29-05:00,defensive-efficiency,2026,12,LA Lakers,1.097,1.070,1.067,1.107,1.087,1.125
+2027-01-01T15:29-05:00,defensive-efficiency,2026,13,Dallas,1.100,1.098,1.014,1.063,1.144,1.129
+2027-01-01T15:29-05:00,defensive-efficiency,2026,14,Toronto,1.103,0.968,1.034,1.069,1.139,1.092
+2027-01-01T15:29-05:00,defensive-efficiency,2026,15,Philadelphia,1.108,1.049,1.247,1.111,1.105,1.118
+2027-01-01T15:29-05:00,defensive-efficiency,2026,16,Denver,1.109,1.045,1.065,1.130,1.094,1.133
+2027-01-01T15:29-05:00,defensive-efficiency,2026,17,Golden State,1.110,1.043,1.038,1.060,1.154,1.119
+2027-01-01T15:29-05:00,defensive-efficiency,2026,18,Indiana,1.112,1.242,1.308,1.102,1.120,1.151
+2027-01-01T15:29-05:00,defensive-efficiency,2026,19,Charlotte,1.113,1.122,1.227,1.126,1.095,1.103
+2027-01-01T15:29-05:00,defensive-efficiency,2026,20,Miami,1.125,1.223,1.148,1.114,1.136,1.109
+2027-01-01T15:29-05:00,defensive-efficiency,2026,21,Phoenix,1.126,1.114,1.090,1.130,1.121,1.104
+2027-01-01T15:29-05:00,defensive-efficiency,2026,22,Chicago,1.128,1.111,1.178,1.131,1.126,1.145
+2027-01-01T15:29-05:00,defensive-efficiency,2026,23,New Orleans,1.129,1.099,1.115,1.112,1.150,1.147
+2027-01-01T15:29-05:00,defensive-efficiency,2026,24,Utah,1.131,1.153,1.124,1.133,1.128,1.183
+2027-01-01T15:29-05:00,defensive-efficiency,2026,25,Brooklyn,1.131,1.177,1.039,1.119,1.141,1.150
+2027-01-01T15:29-05:00,defensive-efficiency,2026,26,Washington,1.132,1.120,1.168,1.122,1.142,1.187
+2027-01-01T15:29-05:00,defensive-efficiency,2026,27,LA Clippers,1.140,1.225,1.309,1.137,1.143,1.124
+2027-01-01T15:29-05:00,defensive-efficiency,2026,28,Cleveland,1.142,1.160,1.193,1.121,1.169,1.110
+2027-01-01T15:29-05:00,defensive-efficiency,2026,29,Sacramento,1.162,1.229,1.277,1.160,1.165,1.175
+2027-01-01T15:29-05:00,defensive-efficiency,2026,30,Milwaukee,1.172,1.220,1.253,1.150,1.192,1.157
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,1,LA Lakers,56.1%,59.2%,56.0%,56.7%,55.5%,57.0%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,2,Houston,55.9%,49.2%,46.8%,56.5%,55.2%,53.8%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,3,Cleveland,55.6%,60.3%,64.6%,56.5%,54.5%,55.6%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,4,Minnesota,55.4%,52.9%,51.0%,56.3%,54.5%,55.1%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,5,Miami,55.3%,58.5%,59.3%,57.2%,53.1%,54.2%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,6,Denver,54.9%,52.2%,57.7%,54.3%,55.4%,57.2%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,7,Indiana,54.8%,56.9%,54.7%,53.5%,55.9%,53.3%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,8,Dallas,54.7%,59.9%,58.0%,55.6%,53.7%,52.7%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,9,Memphis,54.6%,47.3%,40.4%,54.7%,54.5%,53.3%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,10,Boston,54.6%,59.4%,53.3%,56.2%,53.2%,55.1%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,11,Phoenix,54.4%,57.4%,57.9%,55.4%,53.2%,53.7%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,12,Detroit,54.2%,53.1%,56.9%,53.5%,54.8%,54.2%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,13,Utah,54.1%,54.3%,51.8%,54.0%,54.3%,53.6%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,14,Orlando,54.1%,55.4%,68.2%,55.0%,53.4%,52.5%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,15,Chicago,54.0%,49.4%,43.2%,55.7%,52.3%,54.7%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,16,Brooklyn,53.9%,55.2%,60.6%,53.0%,54.7%,52.0%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,17,Okla City,53.7%,58.1%,54.8%,53.8%,53.7%,55.9%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,18,Golden State,53.5%,48.3%,47.3%,56.1%,51.2%,55.1%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,19,San Antonio,53.3%,60.0%,58.0%,54.1%,52.7%,55.3%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,20,New York,53.1%,54.3%,51.3%,53.0%,53.2%,55.9%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,21,Philadelphia,53.0%,58.8%,59.0%,52.6%,53.5%,52.8%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,22,LA Clippers,52.9%,55.8%,57.5%,53.2%,52.6%,55.9%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,23,Portland,52.8%,52.8%,66.9%,52.1%,53.2%,53.0%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,24,Washington,52.7%,54.7%,52.8%,53.1%,52.3%,53.5%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,25,Milwaukee,52.4%,52.2%,54.4%,52.7%,52.1%,56.5%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,26,Atlanta,52.3%,49.1%,59.0%,53.7%,50.8%,55.1%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,27,Charlotte,51.9%,57.2%,50.0%,52.9%,50.7%,55.0%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,28,Toronto,51.6%,49.4%,55.4%,52.5%,50.7%,54.5%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,29,Sacramento,51.0%,46.2%,50.0%,50.2%,52.2%,52.5%
+2027-01-01T15:29-05:00,effective-field-goal-pct,2026,30,New Orleans,50.3%,49.6%,50.6%,50.2%,50.4%,52.7%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,1,San Antonio,49.9%,42.8%,50.0%,49.3%,50.4%,51.3%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,2,Boston,50.4%,47.0%,43.2%,50.9%,50.0%,52.2%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,3,Portland,50.7%,52.6%,53.1%,49.6%,51.6%,54.2%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,4,Minnesota,50.9%,49.3%,57.7%,51.6%,49.9%,52.9%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,5,Memphis,52.0%,52.4%,58.6%,53.6%,50.3%,56.2%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,6,New York,52.1%,53.8%,57.9%,50.4%,53.6%,53.3%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,7,Detroit,52.3%,49.8%,45.5%,53.0%,51.7%,51.5%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,8,Okla City,52.8%,53.2%,59.3%,52.5%,53.1%,51.9%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,9,Houston,52.9%,57.4%,47.3%,51.9%,54.1%,53.1%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,10,Orlando,53.1%,52.7%,54.7%,53.4%,52.9%,54.0%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,11,Washington,53.6%,52.5%,55.4%,52.1%,55.0%,56.3%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,12,Utah,53.8%,54.4%,54.2%,54.0%,53.6%,57.8%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,13,LA Lakers,54.0%,51.6%,50.6%,55.8%,52.3%,55.2%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,14,Atlanta,54.1%,56.1%,54.4%,54.1%,54.1%,54.7%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,15,Chicago,54.2%,52.4%,53.3%,53.7%,54.7%,55.3%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,16,Philadelphia,54.2%,50.2%,61.6%,54.2%,54.1%,54.3%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,17,Dallas,54.2%,57.4%,57.4%,52.9%,55.8%,54.6%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,18,Indiana,54.2%,58.9%,68.2%,53.9%,54.4%,55.6%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,19,Denver,54.3%,54.3%,51.0%,55.4%,53.5%,54.2%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,20,Golden State,54.4%,50.9%,46.8%,52.1%,56.4%,55.4%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,21,Phoenix,54.7%,54.5%,51.3%,55.0%,54.3%,54.2%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,22,Charlotte,54.8%,52.0%,58.0%,55.3%,54.1%,54.0%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,23,Brooklyn,54.9%,57.9%,50.0%,54.1%,55.6%,57.1%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,24,New Orleans,55.1%,54.9%,56.0%,54.4%,55.9%,55.5%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,25,Cleveland,55.3%,57.4%,57.5%,54.2%,56.7%,54.3%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,26,Miami,55.5%,58.6%,54.8%,53.7%,57.7%,54.0%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,27,Toronto,55.6%,50.2%,52.8%,52.6%,58.9%,54.0%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,28,Milwaukee,55.7%,59.1%,59.0%,55.2%,56.2%,55.8%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,29,LA Clippers,55.9%,61.4%,64.6%,54.4%,57.4%,54.6%
+2027-01-01T15:29-05:00,opponent-effective-field-goal-pct,2026,30,Sacramento,56.1%,58.5%,60.6%,55.1%,57.6%,57.2%
