@@ -63,3 +63,18 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2027-01-01T15:29-05:00,401910248,Sat 01-02 08:30 PM,Brooklyn Nets,Golden State Warriors,BKN,GS,,,,,,,,,,,,17,9,,no_spread
 2027-01-01T15:29-05:00,401910249,Sat 01-02 09:00 PM,Sacramento Kings,Phoenix Suns,SAC,PHX,,,,,,,,,,,,23,21,,no_spread
 2027-01-01T15:29-05:00,401910250,Sat 01-02 10:00 PM,Boston Celtics,Portland Trail Blazers,BOS,POR,,,,,,,,,,,,2,22,,no_spread
+2027-01-01T17:39-05:00,401910236,Fri 01-01 07:30 PM,Orlando Magic,Detroit Pistons,ORL,DET,DraftKings,7.5,6.5,-108.0,210.5,213.5,214.0,212.0,-260.0,-259.0,,19,8,7.5,ok
+2027-01-01T17:39-05:00,401910237,Fri 01-01 07:30 PM,LA Clippers,Toronto Raptors,LAC,TOR,DraftKings,7.5,9.5,-108.0,217.5,218.5,270.0,302.0,-336.0,-382.0,,12,28,7.5,ok
+2027-01-01T17:39-05:00,401910238,Fri 01-01 08:00 PM,Philadelphia 76ers,Milwaukee Bucks,PHI,MIL,DraftKings,-11.5,-11.5,-110.0,224.5,229.5,-610.0,-545.0,447.0,411.0,,20,15,-11.5,ok
+2027-01-01T17:39-05:00,401910239,Fri 01-01 08:30 PM,Dallas Mavericks,Houston Rockets,DAL,HOU,DraftKings,16.5,13.5,-112.0,222.5,219.5,740.0,510.0,-1180.0,-710.0,,6,10,16.5,ok
+2027-01-01T17:39-05:00,401910240,Fri 01-01 09:30 PM,Boston Celtics,Utah Jazz,BOS,UTAH,DraftKings,-7.5,-8.5,-106.0,223.5,224.5,-290.0,-309.0,236.0,250.0,,2,26,-7.5,ok
+2027-01-01T17:39-05:00,401910241,Sat 01-02 01:00 PM,Cleveland Cavaliers,Charlotte Hornets,CLE,CHA,,,,,,,,,,,,5,30,,no_spread
+2027-01-01T17:39-05:00,401910242,Sat 01-02 05:00 PM,New York Knicks,Denver Nuggets,NY,DEN,,,,,,,,,,,,18,7,,no_spread
+2027-01-01T17:39-05:00,401910243,Sat 01-02 07:00 PM,Minnesota Timberwolves,Indiana Pacers,MIN,IND,,,,,,,,,,,,16,11,,no_spread
+2027-01-01T17:39-05:00,401910244,Sat 01-02 07:00 PM,Miami Heat,New Orleans Pelicans,MIA,NO,,,,,,,,,,,,14,3,,no_spread
+2027-01-01T17:39-05:00,401910245,Sat 01-02 07:30 PM,Dallas Mavericks,Atlanta Hawks,DAL,ATL,,,,,,,,,,,,6,1,,no_spread
+2027-01-01T17:39-05:00,401910246,Sat 01-02 08:00 PM,Los Angeles Lakers,Chicago Bulls,LAL,CHI,,,,,,,,,,,,13,4,,no_spread
+2027-01-01T17:39-05:00,401910247,Sat 01-02 08:00 PM,Utah Jazz,Oklahoma City Thunder,UTAH,OKC,,,,,,,,,,,,26,25,,no_spread
+2027-01-01T17:39-05:00,401910248,Sat 01-02 08:30 PM,Brooklyn Nets,Golden State Warriors,BKN,GS,,,,,,,,,,,,17,9,,no_spread
+2027-01-01T17:39-05:00,401910249,Sat 01-02 09:00 PM,Sacramento Kings,Phoenix Suns,SAC,PHX,,,,,,,,,,,,23,21,,no_spread
+2027-01-01T17:39-05:00,401910250,Sat 01-02 10:00 PM,Boston Celtics,Portland Trail Blazers,BOS,POR,,,,,,,,,,,,2,22,,no_spread
