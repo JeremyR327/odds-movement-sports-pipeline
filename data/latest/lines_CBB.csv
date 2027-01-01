@@ -470,3 +470,153 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2027-01-01T12:39-05:00,401917596,Sat 01-02 10:00 PM,Loyola Marymount Lions,Seattle U Redhawks,LMU,SEA,,,,,,,,,,,,2351,2547,,no_spread
 2027-01-01T12:39-05:00,401917595,Sat 01-02 10:00 PM,San Diego Toreros,Saint Mary's Gaels,USD,SMC,,,,,,,,,,,,301,2608,,no_spread
 2027-01-01T12:39-05:00,401917392,Sat 01-02 10:00 PM,Cal State Bakersfield Roadrunners,Sacramento State Hornets,CSUB,SAC,,,,,,,,,,,,2934,16,,no_spread
+2027-01-01T15:29-05:00,401929294,Fri 01-01 04:00 PM,Westminster (UT) Griffins,Utah State Aggies,WUUT,USU,,,,,,,,,,,,224,328,,no_spread
+2027-01-01T15:29-05:00,401924033,Fri 01-01 04:00 PM,Presbyterian Blue Hose,Radford Highlanders,PRES,RAD,DraftKings,1.5,1.5,-114.0,139.5,139.5,109.0,-101.0,-131.0,-120.0,,2506,2515,1.5,ok
+2027-01-01T15:29-05:00,401922526,Fri 01-01 04:00 PM,Drake Bulldogs,Murray State Racers,DRKE,MUR,DraftKings,15.5,15.5,-110.0,151.5,155.5,1180.0,1020.0,-1960.0,-1620.0,,2181,93,15.5,ok
+2027-01-01T15:29-05:00,401924031,Fri 01-01 05:00 PM,Charleston Southern Buccaneers,Longwood Lancers,CHSO,LONG,DraftKings,5.5,4.5,-110.0,165.5,162.5,180.0,157.0,-220.0,-191.0,,2127,2344,5.5,ok
+2027-01-01T15:29-05:00,401922527,Fri 01-01 05:00 PM,UIC Flames,Belmont Bruins,UIC,BEL,DraftKings,-1.5,-1.5,-108.0,136.5,136.5,-119.0,-120.0,-101.0,-101.0,,82,2057,-1.5,ok
+2027-01-01T15:29-05:00,401924768,Fri 01-01 07:00 PM,Fairfield Stags,Rider Broncs,FAIR,RID,DraftKings,-9.5,-9.5,-104.0,140.5,138.5,-415.0,-450.0,326.0,351.0,,2217,2520,-9.5,ok
+2027-01-01T15:29-05:00,401922769,Sat 01-02 12:00 PM,Arizona Wildcats,Iowa State Cyclones,ARIZ,ISU,DraftKings,1.5,1.5,-109.0,149.5,150.5,-102.0,102.0,-118.0,-123.0,,12,66,1.5,ok
+2027-01-01T15:29-05:00,401922774,Sat 01-02 12:00 PM,Texas Tech Red Raiders,Cincinnati Bearcats,TTU,CIN,DraftKings,1.5,1.5,-111.0,137.5,137.5,-101.0,101.0,-120.0,-122.0,,2641,2132,1.5,ok
+2027-01-01T15:29-05:00,401922772,Sat 01-02 12:00 PM,Kansas State Wildcats,Baylor Bears,KSU,BAY,DraftKings,15.5,15.5,-111.0,151.5,152.5,,,,,,2306,239,15.5,no_ml
+2027-01-01T15:29-05:00,401921898,Sat 01-02 12:00 PM,Rutgers Scarlet Knights,Purdue Boilermakers,RUTG,PUR,,,,,,,,,,,,164,2509,,no_spread
+2027-01-01T15:29-05:00,401921893,Sat 01-02 12:00 PM,Ohio State Buckeyes,Iowa Hawkeyes,OSU,IOWA,,,,,,,,,,,,194,2294,,no_spread
+2027-01-01T15:29-05:00,401920585,Sat 01-02 12:00 PM,Seton Hall Pirates,Xavier Musketeers,HALL,XAV,,,,,,,,,,,,2550,2752,,no_spread
+2027-01-01T15:29-05:00,401918105,Sat 01-02 12:00 PM,Georgia Tech Yellow Jackets,Syracuse Orange,GT,SYR,,,,,,,,,,,,59,183,,no_spread
+2027-01-01T15:29-05:00,401913273,Sat 01-02 12:00 PM,New Hampshire Wildcats,UMass Lowell River Hawks,UNH,UML,,,,,,,,,,,,160,2349,,no_spread
+2027-01-01T15:29-05:00,401905219,Sat 01-02 12:00 PM,Towson Tigers,Campbell Fighting Camels,TOW,CAM,,,,,,,,,,,,119,2097,,no_spread
+2027-01-01T15:29-05:00,401927217,Sat 01-02 12:30 PM,Duquesne Dukes,VCU Rams,DUQ,VCU,,,,,,,,,,,,2184,2670,,no_spread
+2027-01-01T15:29-05:00,401902308,Sat 01-02 01:00 PM,Georgia Bulldogs,Ole Miss Rebels,UGA,MISS,DraftKings,8.5,8.5,-110.0,147.5,148.5,314.0,314.0,-398.0,-398.0,,61,145,8.5,ok
+2027-01-01T15:29-05:00,401920781,Sat 01-02 01:00 PM,Colgate Raiders,Lafayette Leopards,COLG,LAF,,,,,,,,,,,,2142,322,,no_spread
+2027-01-01T15:29-05:00,401919835,Sat 01-02 01:00 PM,Mercyhurst Lakers,New Haven Chargers,MERC,NHVN,,,,,,,,,,,,2385,2441,,no_spread
+2027-01-01T15:29-05:00,401918104,Sat 01-02 01:00 PM,Clemson Tigers,NC State Wolfpack,CLEM,NCSU,,,,,,,,,,,,228,152,,no_spread
+2027-01-01T15:29-05:00,401913274,Sat 01-02 01:00 PM,NJIT Highlanders,UMBC Retrievers,NJIT,UMBC,,,,,,,,,,,,2885,2378,,no_spread
+2027-01-01T15:29-05:00,401911967,Sat 01-02 01:00 PM,Louisiana Ragin' Cajuns,Georgia State Panthers,UL,GAST,,,,,,,,,,,,309,2247,,no_spread
+2027-01-01T15:29-05:00,401911965,Sat 01-02 01:00 PM,UL Monroe Warhawks,Coastal Carolina Chanticleers,ULM,CCU,,,,,,,,,,,,2433,324,,no_spread
+2027-01-01T15:29-05:00,401911964,Sat 01-02 01:00 PM,South Alabama Jaguars,App State Mountaineers,USA,APP,,,,,,,,,,,,6,2026,,no_spread
+2027-01-01T15:29-05:00,401911843,Sat 01-02 01:00 PM,VMI Keydets,Western Carolina Catamounts,VMI,WCU,,,,,,,,,,,,2678,2717,,no_spread
+2027-01-01T15:29-05:00,401911839,Sat 01-02 01:00 PM,Chattanooga Mocs,The Citadel Bulldogs,UTC,CIT,,,,,,,,,,,,236,2643,,no_spread
+2027-01-01T15:29-05:00,401922776,Sat 01-02 01:30 PM,West Virginia Mountaineers,Kansas Jayhawks,WVU,KU,DraftKings,8.5,8.5,-119.0,146.5,146.5,267.0,267.0,-334.0,-334.0,,277,2305,8.5,ok
+2027-01-01T15:29-05:00,401921782,Sat 01-02 02:00 PM,USC Trojans,Indiana Hoosiers,USC,IU,DraftKings,6.5,6.5,-110.0,154.5,154.5,222.0,222.0,-274.0,-274.0,,30,84,6.5,ok
+2027-01-01T15:29-05:00,401918103,Sat 01-02 02:00 PM,Miami Hurricanes,Pittsburgh Panthers,MIA,PITT,,,,,,,,,,,,2390,221,,no_spread
+2027-01-01T15:29-05:00,401927638,Sat 01-02 02:00 PM,UTSA Roadrunners,Temple Owls,UTSA,TEM,,,,,,,,,,,,2636,218,,no_spread
+2027-01-01T15:29-05:00,401927637,Sat 01-02 02:00 PM,East Carolina Pirates,UAB Blazers,ECU,UAB,,,,,,,,,,,,151,5,,no_spread
+2027-01-01T15:29-05:00,401925904,Sat 01-02 02:00 PM,North Carolina Central Eagles,Norfolk State Spartans,NCCU,NORF,,,,,,,,,,,,2428,2450,,no_spread
+2027-01-01T15:29-05:00,401923405,Sat 01-02 02:00 PM,Boston University Terriers,Lehigh Mountain Hawks,BU,LEH,,,,,,,,,,,,104,2329,,no_spread
+2027-01-01T15:29-05:00,401922528,Sat 01-02 02:00 PM,Evansville Purple Aces,Northern Iowa Panthers,EVAN,UNI,,,,,,,,,,,,339,2460,,no_spread
+2027-01-01T15:29-05:00,401922246,Sat 01-02 02:00 PM,UT Arlington Mavericks,Stetson Hatters,UTA,STET,,,,,,,,,,,,250,56,,no_spread
+2027-01-01T15:29-05:00,401922238,Sat 01-02 02:00 PM,Eastern Kentucky Colonels,Queens University Royals,EKU,QUC,,,,,,,,,,,,2198,2511,,no_spread
+2027-01-01T15:29-05:00,401921897,Sat 01-02 02:00 PM,Oregon Ducks,Penn State Nittany Lions,ORE,PSU,,,,,,,,,,,,2483,213,,no_spread
+2027-01-01T15:29-05:00,401921895,Sat 01-02 02:00 PM,Washington Huskies,Michigan Wolverines,WASH,MICH,,,,,,,,,,,,264,130,,no_spread
+2027-01-01T15:29-05:00,401921292,Sat 01-02 02:00 PM,Holy Cross Crusaders,American University Eagles,HC,AMER,,,,,,,,,,,,107,44,,no_spread
+2027-01-01T15:29-05:00,401921249,Sat 01-02 02:00 PM,Bucknell Bison,Navy Midshipmen,BUCK,NAVY,,,,,,,,,,,,2083,2426,,no_spread
+2027-01-01T15:29-05:00,401920584,Sat 01-02 02:00 PM,Providence Friars,DePaul Blue Demons,PROV,DEP,,,,,,,,,,,,2507,305,,no_spread
+2027-01-01T15:29-05:00,401919856,Sat 01-02 02:00 PM,Wagner Seahawks,Stonehill Skyhawks,WAG,STO,,,,,,,,,,,,2681,284,,no_spread
+2027-01-01T15:29-05:00,401919793,Sat 01-02 02:00 PM,Le Moyne Dolphins,Long Island University Sharks,LEM,LIU,,,,,,,,,,,,2330,112358,,no_spread
+2027-01-01T15:29-05:00,401919596,Sat 01-02 02:00 PM,Central Connecticut Blue Devils,Chicago State Cougars,CCSU,CHST,,,,,,,,,,,,2115,2130,,no_spread
+2027-01-01T15:29-05:00,401917961,Sat 01-02 02:00 PM,Austin Peay Governors,West Florida Argonauts,APSU,UWF,,,,,,,,,,,,2046,2697,,no_spread
+2027-01-01T15:29-05:00,401917912,Sat 01-02 02:00 PM,West Georgia Wolves,Bellarmine Knights,WGA,BELL,,,,,,,,,,,,2698,91,,no_spread
+2027-01-01T15:29-05:00,401913272,Sat 01-02 02:00 PM,Vermont Catamounts,Binghamton Bearcats,UVM,BING,,,,,,,,,,,,261,2066,,no_spread
+2027-01-01T15:29-05:00,401911970,Sat 01-02 02:00 PM,Louisiana Tech Bulldogs,Old Dominion Monarchs,LT,ODU,,,,,,,,,,,,2348,295,,no_spread
+2027-01-01T15:29-05:00,401911968,Sat 01-02 02:00 PM,Troy Trojans,James Madison Dukes,TROY,JMU,,,,,,,,,,,,2653,256,,no_spread
+2027-01-01T15:29-05:00,401911842,Sat 01-02 02:00 PM,Wofford Terriers,UNC Greensboro Spartans,WOF,UNCG,,,,,,,,,,,,2747,2430,,no_spread
+2027-01-01T15:29-05:00,401911073,Sat 01-02 02:00 PM,Ohio Bobcats,Bowling Green Falcons,OHIO,BGSU,,,,,,,,,,,,195,189,,no_spread
+2027-01-01T15:29-05:00,401911072,Sat 01-02 02:00 PM,Western Michigan Broncos,Akron Zips,WMU,AKR,,,,,,,,,,,,2711,2006,,no_spread
+2027-01-01T15:29-05:00,401911071,Sat 01-02 02:00 PM,Eastern Michigan Eagles,Miami (OH) RedHawks,EMU,M-OH,,,,,,,,,,,,2199,193,,no_spread
+2027-01-01T15:29-05:00,401911070,Sat 01-02 02:00 PM,Buffalo Bulls,Kent State Golden Flashes,BUF,KENT,,,,,,,,,,,,2084,2309,,no_spread
+2027-01-01T15:29-05:00,401911069,Sat 01-02 02:00 PM,Ball State Cardinals,Massachusetts Minutemen,BALL,MASS,,,,,,,,,,,,2050,113,,no_spread
+2027-01-01T15:29-05:00,401905610,Sat 01-02 02:00 PM,Middle Tennessee Blue Raiders,Kennesaw State Owls,MTSU,KENN,,,,,,,,,,,,2393,338,,no_spread
+2027-01-01T15:29-05:00,401905221,Sat 01-02 02:00 PM,Elon Phoenix,William & Mary Tribe,ELON,W&M,,,,,,,,,,,,2210,2729,,no_spread
+2027-01-01T15:29-05:00,401905218,Sat 01-02 02:00 PM,Drexel Dragons,Hampton Pirates,DREX,HAMP,,,,,,,,,,,,2182,2261,,no_spread
+2027-01-01T15:29-05:00,401905217,Sat 01-02 02:00 PM,Stony Brook Seawolves,Hofstra Pride,STBK,HOF,,,,,,,,,,,,2619,2275,,no_spread
+2027-01-01T15:29-05:00,401918100,Sat 01-02 02:15 PM,California Golden Bears,Duke Blue Devils,CAL,DUKE,DraftKings,16.5,16.5,-106.0,145.5,145.5,950.0,,-1460.0,,,25,150,16.5,ok
+2027-01-01T15:29-05:00,401927216,Sat 01-02 02:30 PM,Dayton Flyers,Davidson Wildcats,DAY,DAV,,,,,,,,,,,,2168,2166,,no_spread
+2027-01-01T15:29-05:00,401925668,Sat 01-02 03:00 PM,Mississippi Valley State Delta Devils,Alabama State Hornets,MVSU,ALST,,,,,,,,,,,,2400,2011,,no_spread
+2027-01-01T15:29-05:00,401922530,Sat 01-02 03:00 PM,Southern Illinois Salukis,Valparaiso Beacons,SIU,VAL,,,,,,,,,,,,79,2674,,no_spread
+2027-01-01T15:29-05:00,401921018,Sat 01-02 03:00 PM,Spurgeon Knights,Kansas City Roos,SPGN,KC,,,,,,,,,,,,125330,140,,no_spread
+2027-01-01T15:29-05:00,401920855,Sat 01-02 03:00 PM,St. Olaf Oles,St. Thomas Tommies,OLAF,STMN,,,,,,,,,,,,133,2900,,no_spread
+2027-01-01T15:29-05:00,401911966,Sat 01-02 03:00 PM,Southern Miss Golden Eagles,Georgia Southern Eagles,USM,GASO,,,,,,,,,,,,2572,290,,no_spread
+2027-01-01T15:29-05:00,401911074,Sat 01-02 03:00 PM,Toledo Rockets,Central Michigan Chippewas,TOL,CMU,,,,,,,,,,,,2649,2117,,no_spread
+2027-01-01T15:29-05:00,401902304,Sat 01-02 03:30 PM,South Carolina Gamecocks,LSU Tigers,SC,LSU,DraftKings,12.5,12.5,-110.0,149.5,149.5,650.0,650.0,-920.0,-920.0,,2579,99,12.5,ok
+2027-01-01T15:29-05:00,401925719,Sat 01-02 03:30 PM,Bethune-Cookman Wildcats,Florida A&M Rattlers,BCU,FAMU,,,,,,,,,,,,2065,50,,no_spread
+2027-01-01T15:29-05:00,401920971,Sat 01-02 03:30 PM,Asbury Eagles,Morehead State Eagles,ASB,MORE,,,,,,,,,,,,2036,2413,,no_spread
+2027-01-01T15:29-05:00,401918106,Sat 01-02 03:30 PM,Virginia Tech Hokies,Wake Forest Demon Deacons,VT,WAKE,,,,,,,,,,,,259,154,,no_spread
+2027-01-01T15:29-05:00,401905608,Sat 01-02 03:30 PM,Florida International Panthers,Sam Houston Bearkats,FIU,SHSU,,,,,,,,,,,,2229,2534,,no_spread
+2027-01-01T15:29-05:00,401921896,Sat 01-02 03:45 PM,Michigan State Spartans,Nebraska Cornhuskers,MSU,NEB,DraftKings,2.5,3.5,-109.0,150.5,150.5,116.0,135.0,-140.0,-163.0,,127,158,2.5,ok
+2027-01-01T15:29-05:00,401902306,Sat 01-02 04:00 PM,Kentucky Wildcats,Oklahoma Sooners,UK,OU,DraftKings,-1.5,-1.5,-108.0,141.5,142.5,-120.0,-120.0,-101.0,-101.0,,96,201,-1.5,ok
+2027-01-01T15:29-05:00,401927222,Sat 01-02 04:00 PM,St. Bonaventure Bonnies,Saint Louis Billikens,SBU,SLU,,,,,,,,,,,,179,139,,no_spread
+2027-01-01T15:29-05:00,401927221,Sat 01-02 04:00 PM,Saint Joseph's Hawks,George Washington Revolutionaries,JOES,GW,,,,,,,,,,,,2603,45,,no_spread
+2027-01-01T15:29-05:00,401927218,Sat 01-02 04:00 PM,Fordham Rams,La Salle Explorers,FOR,LAS,,,,,,,,,,,,2230,2325,,no_spread
+2027-01-01T15:29-05:00,401925845,Sat 01-02 04:00 PM,Maryland Eastern Shore Hawks,Morgan State Bears,UMES,MORG,,,,,,,,,,,,2379,2415,,no_spread
+2027-01-01T15:29-05:00,401922775,Sat 01-02 04:00 PM,Utah Utes,UCF Knights,UTAH,UCF,DraftKings,12.5,11.5,-109.0,148.5,148.5,571.0,568.0,-780.0,-780.0,,254,2116,12.5,ok
+2027-01-01T15:29-05:00,401921042,Sat 01-02 04:00 PM,Jackson State Tigers,Alcorn State Braves,JKST,ALCN,,,,,,,,,,,,2296,2016,,no_spread
+2027-01-01T15:29-05:00,401918107,Sat 01-02 04:00 PM,North Carolina Tar Heels,Boston College Eagles,UNC,BC,,,,,,,,,,,,153,103,,no_spread
+2027-01-01T15:29-05:00,401917397,Sat 01-02 04:00 PM,Cal State Northridge Matadors,Utah Valley Wolverines,CSUN,UVU,,,,,,,,,,,,2463,3084,,no_spread
+2027-01-01T15:29-05:00,401917395,Sat 01-02 04:00 PM,UC Santa Barbara Gauchos,UC Riverside Highlanders,UCSB,UCR,,,,,,,,,,,,2540,27,,no_spread
+2027-01-01T15:29-05:00,401913434,Sat 01-02 04:00 PM,Portland State Vikings,Montana Grizzlies,PRST,MONT,,,,,,,,,,,,2502,149,,no_spread
+2027-01-01T15:29-05:00,401913271,Sat 01-02 04:00 PM,Maine Black Bears,Bryant Bulldogs,ME,BRY,,,,,,,,,,,,311,2803,,no_spread
+2027-01-01T15:29-05:00,401911969,Sat 01-02 04:00 PM,Arkansas State Red Wolves,Marshall Thundering Herd,ARST,MRSH,,,,,,,,,,,,2032,276,,no_spread
+2027-01-01T15:29-05:00,401911841,Sat 01-02 04:00 PM,Tennessee Tech Golden Eagles,Furman Paladins,TNTC,FUR,,,,,,,,,,,,2635,231,,no_spread
+2027-01-01T15:29-05:00,401905611,Sat 01-02 04:00 PM,Missouri State Bears,New Mexico State Aggies,MOST,NMSU,,,,,,,,,,,,2623,166,,no_spread
+2027-01-01T15:29-05:00,401905220,Sat 01-02 04:00 PM,North Carolina A&T Aggies,Charleston Cougars,NCAT,COFC,,,,,,,,,,,,2448,232,,no_spread
+2027-01-01T15:29-05:00,401902303,Sat 01-02 04:00 PM,Missouri Tigers,Arkansas Razorbacks,MIZ,ARK,DraftKings,7.5,7.5,-114.0,153.5,153.5,229.0,229.0,-283.0,-283.0,,142,8,7.5,ok
+2027-01-01T15:29-05:00,401927219,Sat 01-02 04:30 PM,George Mason Patriots,Rhode Island Rams,GMU,URI,,,,,,,,,,,,2244,227,,no_spread
+2027-01-01T15:29-05:00,401925929,Sat 01-02 04:30 PM,South Carolina State Bulldogs,Howard Bison,SCST,HOW,,,,,,,,,,,,2569,47,,no_spread
+2027-01-01T15:29-05:00,401925054,Sat 01-02 04:30 PM,LSU New Orleans Privateers,Northwestern State Demons,NOLA,NWST,,,,,,,,,,,,2443,2466,,no_spread
+2027-01-01T15:29-05:00,401924959,Sat 01-02 04:30 PM,Incarnate Word Cardinals,Houston Christian Huskies,UIW,HCU,,,,,,,,,,,,2916,2277,,no_spread
+2027-01-01T15:29-05:00,401911699,Sat 01-02 04:30 PM,Southern Indiana Screaming Eagles,Southeast Missouri State Redhawks,USI,SEMO,,,,,,,,,,,,88,2546,,no_spread
+2027-01-01T15:29-05:00,401911689,Sat 01-02 04:30 PM,SIU Edwardsville Cougars,Western Illinois Leathernecks,SIUE,WIU,,,,,,,,,,,,2565,2710,,no_spread
+2027-01-01T15:29-05:00,401911564,Sat 01-02 04:30 PM,UT Martin Skyhawks,Lindenwood Lions,UTM,LIN,,,,,,,,,,,,2630,2815,,no_spread
+2027-01-01T15:29-05:00,401911548,Sat 01-02 04:30 PM,Tennessee State Tigers,Eastern Illinois Panthers,TNST,EIU,,,,,,,,,,,,2634,2197,,no_spread
+2027-01-01T15:29-05:00,401929408,Sat 01-02 05:00 PM,Ozark Christian Ambassadors,South Dakota Coyotes,OCC,SDAK,,,,,,,,,,,,127162,233,,no_spread
+2027-01-01T15:29-05:00,401928364,Sat 01-02 05:00 PM,Southern Jaguars,Texas Southern Tigers,SOU,TXSO,,,,,,,,,,,,2582,2640,,no_spread
+2027-01-01T15:29-05:00,401925645,Sat 01-02 05:00 PM,Arkansas-Pine Bluff Golden Lions,Alabama A&M Bulldogs,UAPB,AAMU,,,,,,,,,,,,2029,2010,,no_spread
+2027-01-01T15:29-05:00,401925636,Sat 01-02 05:00 PM,Delaware State Hornets,Coppin State Eagles,DSU,COPP,,,,,,,,,,,,2169,2154,,no_spread
+2027-01-01T15:29-05:00,401922529,Sat 01-02 05:00 PM,Indiana State Sycamores,Illinois State Redbirds,INST,ILST,,,,,,,,,,,,282,2287,,no_spread
+2027-01-01T15:29-05:00,401922229,Sat 01-02 05:00 PM,North Florida Ospreys,Tarleton State Texans,UNF,TAR,,,,,,,,,,,,2454,2627,,no_spread
+2027-01-01T15:29-05:00,401921272,Sat 01-02 05:00 PM,Army Black Knights,Loyola Maryland Greyhounds,ARMY,L-MD,,,,,,,,,,,,349,2352,,no_spread
+2027-01-01T15:29-05:00,401920715,Sat 01-02 05:00 PM,North Alabama Lions,Lipscomb Bisons,UNA,LIP,,,,,,,,,,,,2453,288,,no_spread
+2027-01-01T15:29-05:00,401913432,Sat 01-02 05:00 PM,Southern Utah Thunderbirds,Idaho Vandals,SUU,IDHO,,,,,,,,,,,,253,70,,no_spread
+2027-01-01T15:29-05:00,401913431,Sat 01-02 05:00 PM,Utah Tech Trailblazers,Eastern Washington Eagles,UTU,EWU,,,,,,,,,,,,3101,331,,no_spread
+2027-01-01T15:29-05:00,401911840,Sat 01-02 05:00 PM,East Tennessee State Buccaneers,Samford Bulldogs,ETSU,SAM,,,,,,,,,,,,2193,2535,,no_spread
+2027-01-01T15:29-05:00,401911422,Sat 01-02 05:00 PM,Hawai'i Rainbow Warriors,San José State Spartans,HAW,SJSU,,,,,,,,,,,,62,23,,no_spread
+2027-01-01T15:29-05:00,401905609,Sat 01-02 05:00 PM,Western Kentucky Hilltoppers,Jacksonville State Gamecocks,WKU,JXST,,,,,,,,,,,,98,55,,no_spread
+2027-01-01T15:29-05:00,401929436,Sat 01-02 05:30 PM,Dakota Wesleyan Tigers,South Dakota State Jackrabbits,DWU,SDST,,,,,,,,,,,,513,2571,,no_spread
+2027-01-01T15:29-05:00,401926122,Sat 01-02 05:30 PM,Grambling Tigers,Prairie View A&M Panthers,GRAM,PV,,,,,,,,,,,,2755,2504,,no_spread
+2027-01-01T15:29-05:00,401925103,Sat 01-02 05:30 PM,Texas A&M-Corpus Christi Islanders,UT Rio Grande Valley Vaqueros,AMCC,RGV,,,,,,,,,,,,357,292,,no_spread
+2027-01-01T15:29-05:00,401920824,Sat 01-02 05:30 PM,SE Louisiana Lions,Stephen F. Austin Lumberjacks,SELA,SFA,,,,,,,,,,,,2545,2617,,no_spread
+2027-01-01T15:29-05:00,401902310,Sat 01-02 06:00 PM,Florida Gators,Texas Longhorns,FLA,TEX,DraftKings,1.5,2.5,-111.0,152.5,153.5,107.0,112.0,-129.0,-135.0,,57,251,1.5,ok
+2027-01-01T15:29-05:00,401918102,Sat 01-02 06:00 PM,SMU Mustangs,Virginia Cavaliers,SMU,UVA,,,,,,,,,,,,2567,258,,no_spread
+2027-01-01T15:29-05:00,401921894,Sat 01-02 06:00 PM,UCLA Bruins,Maryland Terrapins,UCLA,MD,,,,,,,,,,,,26,120,,no_spread
+2027-01-01T15:29-05:00,401927220,Sat 01-02 06:00 PM,Loyola Chicago Ramblers,Richmond Spiders,LUC,RICH,,,,,,,,,,,,2350,257,,no_spread
+2027-01-01T15:29-05:00,401920988,Sat 01-02 06:00 PM,Nicholls Colonels,East Texas A&M Lions,NICH,ETAM,,,,,,,,,,,,2447,2837,,no_spread
+2027-01-01T15:29-05:00,401918101,Sat 01-02 06:00 PM,Stanford Cardinal,Louisville Cardinals,STAN,LOU,,,,,,,,,,,,24,97,,no_spread
+2027-01-01T15:29-05:00,401913433,Sat 01-02 06:00 PM,Northern Arizona Lumberjacks,Idaho State Bengals,NAU,IDST,,,,,,,,,,,,2464,304,,no_spread
+2027-01-01T15:29-05:00,401905607,Sat 01-02 06:00 PM,Delaware Blue Hens,Liberty Flames,DEL,LIB,,,,,,,,,,,,48,2335,,no_spread
+2027-01-01T15:29-05:00,401902305,Sat 01-02 06:00 PM,Alabama Crimson Tide,Mississippi State Bulldogs,ALA,MSST,DraftKings,-1.5,-1.5,-106.0,164.5,164.5,-125.0,-119.0,104.0,-101.0,,333,344,-1.5,ok
+2027-01-01T15:29-05:00,401929178,Sat 01-02 06:30 PM,CSU Pueblo Thunderwolves,Colorado State Rams,CSUP,CSU,,,,,,,,,,,,49865,36,,no_spread
+2027-01-01T15:29-05:00,401917976,Sat 01-02 07:00 PM,Jacksonville Dolphins,Abilene Christian Wildcats,JAX,ACU,,,,,,,,,,,,294,2000,,no_spread
+2027-01-01T15:29-05:00,401917599,Sat 01-02 07:00 PM,Denver Pioneers,San Francisco Dons,DEN,SF,,,,,,,,,,,,2172,2539,,no_spread
+2027-01-01T15:29-05:00,401917597,Sat 01-02 07:00 PM,Santa Clara Broncos,Pacific Tigers,SCU,PAC,,,,,,,,,,,,2541,279,,no_spread
+2027-01-01T15:29-05:00,401917394,Sat 01-02 07:00 PM,UC Irvine Anteaters,Cal State Fullerton Titans,UCI,CSUF,,,,,,,,,,,,300,2239,,no_spread
+2027-01-01T15:29-05:00,401905216,Sat 01-02 07:00 PM,Northeastern Huskies,UNC Wilmington Seahawks,NE,UNCW,,,,,,,,,,,,111,350,,no_spread
+2027-01-01T15:29-05:00,401921836,Sat 01-02 08:00 PM,Illinois Fighting Illini,Wisconsin Badgers,ILL,WIS,,,,,,,,,,,,356,275,,no_spread
+2027-01-01T15:29-05:00,401922773,Sat 01-02 08:00 PM,TCU Horned Frogs,Houston Cougars,TCU,HOU,DraftKings,13.5,13.5,-110.0,143.5,143.5,,,,,,2628,248,13.5,no_ml
+2027-01-01T15:29-05:00,401902309,Sat 01-02 08:00 PM,Vanderbilt Commodores,Tennessee Volunteers,VAN,TENN,DraftKings,-1.5,-2.5,-115.0,145.5,145.5,-124.0,-147.0,102.0,121.0,,238,2633,-1.5,ok
+2027-01-01T15:29-05:00,401929403,Sat 01-02 08:00 PM,Oklahoma Panhandle PANHANDLE ST,Oral Roberts Golden Eagles,OPSU,ORU,,,,,,,,,,,,2824,198,,no_spread
+2027-01-01T15:29-05:00,401925020,Sat 01-02 08:00 PM,Lamar Cardinals,McNeese Cowboys,LAM,MCN,,,,,,,,,,,,2320,2377,,no_spread
+2027-01-01T15:29-05:00,401924917,Sat 01-02 08:00 PM,North Dakota Fighting Hawks,UNLV Rebels,UND,UNLV,,,,,,,,,,,,155,2439,,no_spread
+2027-01-01T15:29-05:00,401922771,Sat 01-02 08:00 PM,Colorado Buffaloes,Oklahoma State Cowboys,COLO,OKST,DraftKings,12.5,12.5,-110.0,154.5,154.5,,,,,,38,197,12.5,no_ml
+2027-01-01T15:29-05:00,401922217,Sat 01-02 08:00 PM,Florida Gulf Coast Eagles,Little Rock Trojans,FGCU,LR,,,,,,,,,,,,526,2031,,no_spread
+2027-01-01T15:29-05:00,401917598,Sat 01-02 08:00 PM,Pepperdine Waves,Portland Pilots,PEPP,PORT,,,,,,,,,,,,2492,2501,,no_spread
+2027-01-01T15:29-05:00,401917393,Sat 01-02 08:00 PM,Cal Poly Mustangs,California Baptist Lancers,CP,CBU,,,,,,,,,,,,13,2856,,no_spread
+2027-01-01T15:29-05:00,401913435,Sat 01-02 08:00 PM,Northern Colorado Bears,Montana State Bobcats,UNCO,MTST,,,,,,,,,,,,2458,147,,no_spread
+2027-01-01T15:29-05:00,401911537,Sat 01-02 08:00 PM,New Mexico Lobos,UTEP Miners,UNM,UTEP,,,,,,,,,,,,167,2638,,no_spread
+2027-01-01T15:29-05:00,401911403,Sat 01-02 08:00 PM,Grand Canyon Lopes,UC Davis Aggies,GCU,UCD,,,,,,,,,,,,2253,302,,no_spread
+2027-01-01T15:29-05:00,401911438,Sat 01-02 08:15 PM,Nevada Wolf Pack,Wyoming Cowboys,NEV,WYO,,,,,,,,,,,,2440,2751,,no_spread
+2027-01-01T15:29-05:00,401902307,Sat 01-02 08:30 PM,Auburn Tigers,Texas A&M Aggies,AUB,TA&M,,,,,,,,,,,,2,245,,no_spread
+2027-01-01T15:29-05:00,401917396,Sat 01-02 09:00 PM,UC San Diego Tritons,Long Beach State Beach,UCSD,LBSU,,,,,,,,,,,,28,299,,no_spread
+2027-01-01T15:29-05:00,401922770,Sat 01-02 10:00 PM,BYU Cougars,Arizona State Sun Devils,BYU,ASU,DraftKings,-1.5,-1.5,-111.0,151.5,151.5,-126.0,-126.0,104.0,104.0,,252,9,-1.5,ok
+2027-01-01T15:29-05:00,401917596,Sat 01-02 10:00 PM,Loyola Marymount Lions,Seattle U Redhawks,LMU,SEA,,,,,,,,,,,,2351,2547,,no_spread
+2027-01-01T15:29-05:00,401917595,Sat 01-02 10:00 PM,San Diego Toreros,Saint Mary's Gaels,USD,SMC,,,,,,,,,,,,301,2608,,no_spread
+2027-01-01T15:29-05:00,401917392,Sat 01-02 10:00 PM,Cal State Bakersfield Roadrunners,Sacramento State Hornets,CSUB,SAC,,,,,,,,,,,,2934,16,,no_spread
