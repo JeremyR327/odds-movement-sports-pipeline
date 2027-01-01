@@ -1,14 +1,12 @@
 {
- "pulled_et": "2027-01-01 13:44",
+ "pulled_et": "2027-01-01 17:44",
  "date": "2027-01-01",
- "games": 12,
+ "games": 1,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
  "rows_read": 171,
- "slate_teams_not_found": [
-  "South Carolina Upstate"
- ],
+ "slate_teams_not_found": [],
  "slate_teams_mismatch": [],
  "unknown_headings": [
   "Jaguars",

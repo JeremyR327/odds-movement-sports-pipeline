@@ -1,7 +1,7 @@
-# CBB model brief — 2027-01-01 (pulled 15:31 ET)
+# CBB model brief — 2027-01-01 (pulled 17:44 ET)
 
 All numbers are the HOME team's margin (+ = home favored). Edge = fair minus current line; Model flags (Tier 2-3 only): EDGE = edge 3.0-5 pts, CHECK = 5+ (verify names/rosters first). Fair = market weight x opener + the rest x model consensus. MKT = market read from the DraftKings line path + DK splits (RLM, or sharp money with a same-way move); TOTAL = market read on the total (RLM, or sharp money with a same-way move of 1+); FADE = home favorite of 7+ (tracked, not a model call).
-Sources: espn ok 13 games · espn_lines 5/5 priced games have ESPN's DraftKings opener · torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams · tr ok 365 teams (2027-01-01 1529) · bpi ok 365 teams · DK splits ok 22 games, pulled 15:29
+Sources: espn ok 13 games · espn_lines 1/1 priced games have ESPN's DraftKings opener · torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams · tr ok 365 teams (2027-01-01 1529) · bpi ok 365 teams · DK splits ok 39 games, pulled 17:39
 
 ## Bets (pilot: $5 each, max 5 a day)
 
@@ -25,16 +25,12 @@ Books: ok 47 games, pulled 15:31 · Context: ok 829 box scores in view (0 fetche
 
 | Game (ET) | Tier | Open→now (DK) | PIN / FD / NOV | DK h/b | Flags |
 |---|---|---|---|---|---|
-| Charleston Southern @ Longwood 5:00 PM | 3 | +5.5→+4.5 | +4.5 / +4.5 / +4.5 | 6/27 | ROT Charleston Southern: Tito Deng DNP (avg 29) 12-28 |
+| no context flags this pull | | | | | |
 
 ## All games (flags first)
 
 | Game (ET) | Site | Tier | Line src | Open→now | Total open→now | Torvik | TR | BPI | Cons | Fair | Edge | To model | DK h/b | Flag | MKT | TOTAL | FADE |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Charleston Southern @ Longwood 5:00 PM | H | 3 | ESPN/DraftKings open+now | +5.5→+4.5 | 165.5→162.5 | +3.8 | +6.8 | +5.7 | +5.7 | +5.6 | +1.1 | no | 6/27 | — | RLM Charleston Southern (+5.5→+4.5) | FAST | — |
-| Fairfield @ Rider 7:00 PM | H | 3 | ESPN/DraftKings open+now | -9.5→-9.5 | 140.5→138.5 | -6.1 | -7.8 | -6.7 | -7.0 | -8.0 | +1.5 | — | 39/63 | — | — | SLOW | — |
-| Presbyterian @ Radford 4:00 PM | H | 3 | ESPN/DraftKings open+now | +1.5→+1.5 | 139.5→139.5 | +1.9 | +2.9 | +4.0 | +3.2 | +2.5 | +1.0 | — | 64/59 | — | — | — | — |
-| UIC @ Belmont 5:00 PM | H | 2 | ESPN/DraftKings open+now | -1.5→-1.5 | 136.5→136.5 | +1.8 | — | -0.0 | +0.5 | -0.5 | +1.0 | — | 2/22 | — | — | — | — |
-| Drake @ Murray State 4:00 PM | H | 2 | ESPN/DraftKings open+now | +15.5→+15.5 | 151.5→155.5 | +18.3 | +16.3 | +13.0 | +15.2 | +15.4 | -0.1 | — | 21/33 | — | — | CLASH | FADE home fav |
+| Fairfield @ Rider 7:00 PM | H | 3 | ESPN/DraftKings open+now | -9.5→-9.5 | 140.5→138.5 | -6.1 | -7.8 | -6.7 | -7.0 | -8.0 | +1.5 | — | 34/60 | — | — | TOTAL-MKT SHARP Under +17 · SLOW | — |
 
 0 games had no line yet; they are in slate.csv only.
