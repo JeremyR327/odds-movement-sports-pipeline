@@ -1,4 +1,4 @@
-# College basketball injuries for 2026-12-31, pulled 2026-12-31 17:44 ET
+# College basketball injuries for 2027-01-01, pulled 2027-01-01 07:05 ET
 
 Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
@@ -6,13 +6,15 @@ Source: https://www.covers.com/sport/basketball/ncaab/injuries (ok)
 
 | Game | Away | Home |
 |---|---|---|
-| Charlotte @ Florida Atlantic 6:00 PM | none listed | none listed |
-| UC Irvine @ Long Beach State 6:00 PM | none listed | none listed |
-| Northern Colorado @ Montana 6:00 PM | none listed | none listed |
-| Western Kentucky @ Kennesaw State 6:00 PM | none listed | none listed |
-| UConn @ Butler 7:00 PM | N. Hines (C) **Questionable**, Ankle, Mon, Dec 14; S. Ball (G) **Questionable**, Leg, Thu, Dec 3; N. Khamenia (F) **Out**, Foot, Sun, Nov 8 | J. Jackson (G) **Questionable**, Head, Fri, Dec 11 |
-| North Texas @ Wichita State 8:00 PM | M. Holmes (F) **Questionable**, Undisclosed, Fri, Oct 30 | W. Berg (C) **Questionable**, Undisclosed, Sun, Dec 13; N. Hill (F) **Out**, Toe, Mon, Oct 19 |
-| Cornell @ Gonzaga 8:00 PM | none listed | J. Bennett (G) **Out**, Knee, Mon, Nov 23 |
-| Tennessee State @ Southern Indiana 8:30 PM | none listed | none listed |
-| UC Santa Barbara @ California Baptist 9:00 PM | none listed | none listed |
-| Utah Tech @ Idaho 9:00 PM | none listed | none listed |
+| Saint Peter's @ Quinnipiac 2:00 PM | none listed | none listed |
+| Niagara @ Sacred Heart 2:00 PM | none listed | none listed |
+| Merrimack @ Manhattan 2:00 PM | T. Brogna (F) **Questionable**, Undisclosed, Sat, Dec 5 | none listed |
+| UNC Asheville @ South Carolina Upstate 2:00 PM | none listed | not found |
+| Gardner-Webb @ Winthrop 2:00 PM | none listed | none listed |
+| Canisius @ Marist 2:00 PM | none listed | none listed |
+| Iona @ Siena 3:00 PM | none listed | Y. Steger (G) **Out**, Knee, Fri, Oct 23 |
+| Presbyterian @ Radford 4:00 PM | none listed | F. Erichsen (F) **Questionable**, Undisclosed, Sat, Dec 12 |
+| Drake @ Murray State 4:00 PM | none listed | none listed |
+| Charleston Southern @ Longwood 5:00 PM | none listed | none listed |
+| UIC @ Belmont 5:00 PM | none listed | none listed |
+| Fairfield @ Rider 7:00 PM | none listed | none listed |

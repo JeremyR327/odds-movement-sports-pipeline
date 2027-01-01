@@ -1,0 +1,42 @@
+{
+  "date": "2027-01-01",
+  "pulled_et": "2027-01-01T07:04-05:00",
+  "espn": "ok 13 games",
+  "torvik": "ok 365 teams (CollegeBasketballData adjusted efficiency, 68 poss); pace from TeamRankings for 353 teams",
+  "tr": "ok 365 teams (2026-12-31 1529)",
+  "bpi": "ok 365 teams",
+  "espn_lines": "12/12 priced games have ESPN's DraftKings opener",
+  "cbbd_lines": "skipped: ESPN has DraftKings open + current (saves the CBBD monthly quota)",
+  "dk_splits": "ok 12 games, pulled 07:04",
+  "books": "stale (15.5 h old)",
+  "context": "ok 829 box scores in view (3 fetched this run, 0 still to backfill), 503 teams",
+  "games_written": 12,
+  "with_line": 12,
+  "with_espn_open": 12,
+  "flags": 1,
+  "mkt_flags": 1,
+  "tier1_mkt_flags": 0,
+  "total_flags": 5,
+  "fade_flags": 3,
+  "lag_flags": 0,
+  "early_flags": 1,
+  "rot_flags": 2,
+  "fat_flags": 0,
+  "alt_flags": 0,
+  "unmatched": [
+    "Westminster (UT) Griffins @ Utah State Aggies"
+  ],
+  "sources": "espn ok 13 games \u00b7 espn_lines 12/12 priced games have ESPN's DraftKings opener \u00b7 torvik ok 365 teams (CollegeBasketballData adjusted efficiency, 68 poss); pace from TeamRankings for 353 teams \u00b7 tr ok 365 teams (2026-12-31 1529) \u00b7 bpi ok 365 teams",
+  "calibration": {
+    "games": 41,
+    "with_open": 40,
+    "avg_gap_cons_vs_open": 1.64,
+    "avg_gap_cons_vs_close": 1.8,
+    "avg_move_open_to_close": 0.82,
+    "pct_moved_toward_consensus": 54.5,
+    "flagged_games_graded": 1,
+    "flagged_covered": 0
+  },
+  "results": "2026-12-31: 41 finals",
+  "season_graded": 1918
+}
