@@ -53,3 +53,11 @@ pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread
 2027-01-01T19:44-05:00,401874300,Thu 01-14 07:30 PM,TBD,Georgia Bulldogs,TBD,UGA,,,,,,,,,,,neutral,-2,61,,no_spread
 2027-01-01T19:44-05:00,401874301,Fri 01-15 07:30 PM,Notre Dame Fighting Irish,Utah Utes,ND,UTAH,Draft Kings,-7.0,-6.0,-108.0,56.5,56.5,-270.0,-225.0,220.0,185.0,neutral,87,254,-7.0,ok
 2027-01-01T19:44-05:00,401874322,Mon 01-25 07:30 PM,TBD,TBD,TBD,TBD,,,,,,,,,,,neutral,-2,-1,,no_spread
+2027-01-01T22:41-05:00,401874432,Sat 01-02 12:00 PM,Oklahoma Sooners,Wisconsin Badgers,OU,WIS,Draft Kings,-5.5,-1.5,-112.0,37.5,38.5,-225.0,-125.0,185.0,105.0,neutral,201,275,-5.5,ok
+2027-01-01T22:41-05:00,401874321,Sat 01-02 04:00 PM,Texas Longhorns,Wake Forest Demon Deacons,TEX,WAKE,Draft Kings,-3.5,-3.5,-102.0,51.5,49.5,-166.0,-185.0,140.0,154.0,neutral,251,154,-3.5,ok
+2027-01-01T22:41-05:00,401874433,Sat 01-02 04:00 PM,Memphis Tigers,Louisiana Tech Bulldogs,MEM,LT,Draft Kings,2.5,-12.5,-112.0,59.5,54.5,114.0,-470.0,-135.0,360.0,neutral,235,2348,2.5,ok
+2027-01-01T22:41-05:00,401923399,Sat 01-02 04:30 PM,Ohio Bobcats,North Dakota State Bison,OHIO,NDSU,Draft Kings,10.0,10.0,-108.0,44.5,43.5,320.0,320.0,-410.0,-410.0,neutral,195,2449,10.0,ok
+2027-01-01T22:41-05:00,401874395,Sat 01-02 07:30 PM,Iowa State Cyclones,LSU Tigers,ISU,LSU,Draft Kings,6.5,6.5,-108.0,52.5,52.5,200.0,210.0,-245.0,-258.0,neutral,66,99,6.5,ok
+2027-01-01T22:41-05:00,401874300,Thu 01-14 07:30 PM,TBD,Georgia Bulldogs,TBD,UGA,,,,,,,,,,,neutral,-2,61,,no_spread
+2027-01-01T22:41-05:00,401874301,Fri 01-15 07:30 PM,Notre Dame Fighting Irish,Utah Utes,ND,UTAH,Draft Kings,-7.0,-6.0,-110.0,56.5,57.5,-270.0,-225.0,220.0,185.0,neutral,87,254,-7.0,ok
+2027-01-01T22:41-05:00,401874322,Mon 01-25 07:30 PM,TBD,TBD,TBD,TBD,,,,,,,,,,,neutral,-2,-1,,no_spread
