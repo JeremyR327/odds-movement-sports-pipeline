@@ -1,15 +1,27 @@
 {
- "pulled_et": "2026-12-31 22:41",
- "date": "2027-01-01",
- "games": 12,
+ "pulled_et": "2027-01-01 22:41",
+ "date": "2027-01-02",
+ "games": 138,
  "state": "ok",
  "teams_on_page": 353,
  "injuries_on_page": 177,
  "rows_read": 171,
  "slate_teams_not_found": [
-  "South Carolina Upstate"
+  "Ole Miss",
+  "UL Monroe",
+  "Miami",
+  "Massachusetts",
+  "Utah",
+  "UT Martin",
+  "Southern",
+  "SE Louisiana",
+  "UNLV"
  ],
- "slate_teams_mismatch": [],
+ "slate_teams_mismatch": [
+  "UAB",
+  "Michigan",
+  "South Carolina"
+ ],
  "unknown_headings": [
   "Jaguars",
   "Minutemen",

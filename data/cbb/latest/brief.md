@@ -1,7 +1,7 @@
-# CBB model brief — 2027-01-01 (pulled 19:44 ET)
+# CBB model brief — 2027-01-01 (pulled 22:41 ET)
 
 All numbers are the HOME team's margin (+ = home favored). Edge = fair minus current line; Model flags (Tier 2-3 only): EDGE = edge 3.0-5 pts, CHECK = 5+ (verify names/rosters first). Fair = market weight x opener + the rest x model consensus. MKT = market read from the DraftKings line path + DK splits (RLM, or sharp money with a same-way move); TOTAL = market read on the total (RLM, or sharp money with a same-way move of 1+); FADE = home favorite of 7+ (tracked, not a model call).
-Sources: espn ok 13 games · espn_lines 0/0 priced games have ESPN's DraftKings opener · torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams · tr ok 365 teams (2027-01-01 1529) · bpi ok 365 teams · DK splits ok 50 games, pulled 19:44
+Sources: espn ok 13 games · espn_lines 0/0 priced games have ESPN's DraftKings opener · torvik ok 365 teams (saved copy from today); pace from TeamRankings for 353 teams · tr ok 365 teams (2027-01-01 1529) · bpi ok 365 teams · DK splits ok 50 games, pulled 22:41
 
 ## Bets (pilot: $5 each, max 5 a day)
 

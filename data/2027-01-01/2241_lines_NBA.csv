@@ -1,0 +1,11 @@
+pulled_et,espn_id,start_et,away,home,away_abbr,home_abbr,book,spread_open,spread_now,spread_odds_now,total_open,total_now,ml_away_open,ml_away_now,ml_home_open,ml_home_now,status,away_team_id,home_team_id,spread_open_raw,open_check
+2027-01-01T22:41-05:00,401910241,Sat 01-02 01:00 PM,Cleveland Cavaliers,Charlotte Hornets,CLE,CHA,Draft Kings,-2.5,-2.5,-115.0,220.5,218.5,-142.0,-147.0,120.0,124.0,,5,30,-2.5,ok
+2027-01-01T22:41-05:00,401910242,Sat 01-02 05:00 PM,New York Knicks,Denver Nuggets,NY,DEN,Draft Kings,4.5,4.5,-108.0,222.5,225.5,147.0,160.0,-176.0,-191.0,,18,7,4.5,ok
+2027-01-01T22:41-05:00,401910243,Sat 01-02 07:00 PM,Minnesota Timberwolves,Indiana Pacers,MIN,IND,Draft Kings,-2.5,-3.5,-103.0,227.5,226.5,-131.0,-147.0,111.0,124.0,,16,11,-2.5,ok
+2027-01-01T22:41-05:00,401910244,Sat 01-02 07:00 PM,Miami Heat,New Orleans Pelicans,MIA,NO,Draft Kings,-5.5,-5.5,-118.0,231.5,231.5,-230.0,-225.0,190.0,186.0,,14,3,-5.5,ok
+2027-01-01T22:41-05:00,401910245,Sat 01-02 07:30 PM,Dallas Mavericks,Atlanta Hawks,DAL,ATL,,,,,,,,,,,,6,1,,no_spread
+2027-01-01T22:41-05:00,401910246,Sat 01-02 08:00 PM,Los Angeles Lakers,Chicago Bulls,LAL,CHI,Draft Kings,-6.5,-7.5,-105.0,232.5,232.5,-315.0,-295.0,255.0,240.0,,13,4,-6.5,ok
+2027-01-01T22:41-05:00,401910247,Sat 01-02 08:00 PM,Utah Jazz,Oklahoma City Thunder,UTAH,OKC,,,,,,,,,,,,26,25,,no_spread
+2027-01-01T22:41-05:00,401910248,Sat 01-02 08:30 PM,Brooklyn Nets,Golden State Warriors,BKN,GS,Draft Kings,8.5,8.5,-109.0,225.5,226.5,278.0,260.0,-347.0,-322.0,,17,9,8.5,ok
+2027-01-01T22:41-05:00,401910249,Sat 01-02 09:00 PM,Sacramento Kings,Phoenix Suns,SAC,PHX,Draft Kings,12.5,13.5,-116.0,224.5,225.5,519.0,483.0,-730.0,-670.0,,23,21,12.5,ok
+2027-01-01T22:41-05:00,401910250,Sat 01-02 10:00 PM,Boston Celtics,Portland Trail Blazers,BOS,POR,,,,,,,,,,,,2,22,,no_spread
